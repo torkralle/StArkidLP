@@ -1,0 +1,36 @@
+{
+  "name": "漢字合体バトル - Kanji Fusion",
+  "short_name": "漢字合体バトル",
+  "description": "部首カードを合体させて漢字を作り、モンスターと戦う漢字カードバトル。12 ステージ・漢字図鑑 226 字。広告なし・登録不要の Web 版。",
+  "lang": "ja",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#2C398B",
+  "theme_color": "#2C398B",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icons/Icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/Icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
