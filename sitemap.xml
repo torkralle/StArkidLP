@@ -1211,4 +1211,26 @@
     <loc>https://st.arkid.jp/apps/game-hitofude/app/</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/kanji-fusion/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/kanji-fusion/privacy</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/kanji-fusion/support</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/kanji-fusion/terms</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/kanji-fusion/app/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
 </urlset>
