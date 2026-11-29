@@ -32,8 +32,77 @@
 
   <title>九九・計算ドリル</title>
   <link rel="manifest" href="manifest.json">
+<!-- starkid-splash:css -->
+  <style>
+    #sk-splash {
+      position: fixed; inset: 0; z-index: 2147483000;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px;
+      background: radial-gradient(120% 80% at 50% 0%, #bd7759 0%, #aa512a 48%, #472724 100%);
+      color: #fff; font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", "Segoe UI", Roboto, sans-serif;
+      transition: opacity .5s ease, visibility .5s; overflow: hidden;
+    }
+    #sk-splash.sk-hide { opacity: 0; visibility: hidden; pointer-events: none; }
+    #sk-splash::before { content: ""; position: absolute; width: 140vmax; height: 140vmax; left: 50%; top: 50%;
+      margin: -70vmax 0 0 -70vmax; background: conic-gradient(from 0deg, transparent 0 70%, rgba(255,255,255,.07) 80%, transparent 90%);
+      animation: sk-spin 9s linear infinite; }
+    #sk-splash .sk-icon { position: relative; width: 104px; height: 104px; }
+    #sk-splash .sk-icon::before { content: ""; position: absolute; inset: -14px; border-radius: 34px;
+      background: radial-gradient(closest-side, rgba(208,159,138,.75), rgba(208,159,138,0)); animation: sk-glow 2.2s ease-in-out infinite; }
+    #sk-splash .sk-icon img { position: relative; width: 104px; height: 104px; border-radius: 24px; display: block;
+      box-shadow: 0 12px 32px rgba(0,0,0,.35), 0 0 0 1px rgba(255,255,255,.18) inset; animation: sk-bob 2.2s ease-in-out infinite; }
+    #sk-splash h1 { position: relative; margin: 6px 0 0; padding: 0 24px; font-size: 26px; font-weight: 800; letter-spacing: .03em;
+      text-align: center; text-shadow: 0 2px 12px rgba(0,0,0,.25); animation: sk-in .7s ease-out both; }
+    #sk-splash .sk-sub { position: relative; margin: -6px 0 0; padding: 0 24px; font-size: 13px; opacity: .78; text-align: center;
+      animation: sk-in .7s .1s ease-out both; }
+    #sk-splash .sk-dots { position: relative; display: flex; gap: 8px; margin-top: 10px; }
+    #sk-splash .sk-dots i { width: 9px; height: 9px; border-radius: 50%; background: #e6cbbf; opacity: .35;
+      animation: sk-dot 1.2s ease-in-out infinite; }
+    #sk-splash .sk-dots i:nth-child(2) { animation-delay: .15s } #sk-splash .sk-dots i:nth-child(3) { animation-delay: .3s }
+    #sk-splash .sk-bar { position: relative; width: 180px; height: 3px; border-radius: 2px; background: rgba(255,255,255,.16); overflow: hidden; }
+    #sk-splash .sk-bar i { position: absolute; inset: 0 auto 0 0; width: 38%; border-radius: 2px;
+      background: linear-gradient(90deg, rgba(255,255,255,0), #e6cbbf, rgba(255,255,255,0)); animation: sk-run 1.3s ease-in-out infinite; }
+    @keyframes sk-spin { to { transform: rotate(360deg) } }
+    @keyframes sk-bob { 50% { transform: translateY(-6px) } }
+    @keyframes sk-glow { 0%, 100% { opacity: .55; transform: scale(.94) } 50% { opacity: 1; transform: scale(1.06) } }
+    @keyframes sk-dot { 0%, 100% { opacity: .35; transform: translateY(0) } 40% { opacity: 1; transform: translateY(-5px) } }
+    @keyframes sk-run { from { transform: translateX(-100%) } to { transform: translateX(270%) } }
+    @keyframes sk-in { from { opacity: 0; transform: translateY(6px) } to { opacity: 1; transform: none } }
+    @media (prefers-reduced-motion: reduce) { #sk-splash, #sk-splash *, #sk-splash::before, #sk-splash .sk-icon::before { animation: none !important; } }
+  </style>
+  <!-- /starkid-splash:css -->
 </head>
 <body>
+  <!-- starkid-splash:body -->
+  <div id="sk-splash" role="status" aria-live="polite" aria-label="Loading 九九ドリル">
+    <div class="sk-icon"><img src="icons/Icon-192.png" alt="" width="104" height="104"></div>
+    <h1>九九ドリル</h1>
+    <p class="sk-sub">九九・計算ドリル</p>
+    <div class="sk-dots"><i></i><i></i><i></i></div>
+    <div class="sk-bar"><i></i></div>
+  </div>
+  <script>
+    (function () {
+      var done = false, mo = null;
+      function hide() {
+        if (done) return; done = true;
+        if (mo) mo.disconnect();
+        var s = document.getElementById('sk-splash');
+        if (!s) return;
+        s.classList.add('sk-hide');
+        setTimeout(function () { if (s.parentNode) s.parentNode.removeChild(s); }, 600);
+      }
+      window.addEventListener('flutter-first-frame', hide);
+      // flutter-first-frame を取り逃しても、描画面の出現で消す（2 フレーム＋少し待って白画面を見せない）
+      function seen() { return document.querySelector('flutter-view, flt-glass-pane'); }
+      function later() { requestAnimationFrame(function () { requestAnimationFrame(function () { setTimeout(hide, 700); }); }); }
+      if ('MutationObserver' in window) {
+        mo = new MutationObserver(function () { if (seen()) { mo.disconnect(); later(); } });
+        mo.observe(document.documentElement, { childList: true, subtree: true });
+      }
+      setTimeout(hide, 8000); // 安全タイムアウト：何があっても 8 秒で消える
+    })();
+  </script>
+  <!-- /starkid-splash:body -->
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader
