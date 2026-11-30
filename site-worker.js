@@ -40,6 +40,16 @@ function feedbackJson(body, status) {
   return new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json', ...FEEDBACK_CORS } });
 }
 
+const recentByIp = new Map();
+function overLocalLimit(ip) {
+  const now = Date.now();
+  const hits = (recentByIp.get(ip) || []).filter(t => now - t < 60000);
+  hits.push(now);
+  recentByIp.set(ip, hits);
+  if (recentByIp.size > 5000) recentByIp.clear();
+  return hits.length > 5;
+}
+
 // 文字列に限り、前後の空白を落として上限で切る
 function clip(v, max) {
   return typeof v === 'string' ? v.trim().slice(0, max) : '';
@@ -63,11 +73,13 @@ async function handleFeedback(request, env) {
   const email = clip(body.email, 200);
   if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return feedbackJson({ ok: false, error: 'invalid_email' }, 400);
 
-  // 同じ IP から 1 分に 5 件まで
+  // 同じ IP から 1 分に 5 件まで（st.arkid.jp を配る Pages には Rate Limit の束縛が無いので、そのときは isolate 内の数え上げで代える）
   const ip = request.headers.get('CF-Connecting-IP') || 'unknown';
   if (env.FEEDBACK_LIMITER) {
     const { success } = await env.FEEDBACK_LIMITER.limit({ key: ip });
     if (!success) return feedbackJson({ ok: false, error: 'rate_limited' }, 429);
+  } else if (overLocalLimit(ip)) {
+    return feedbackJson({ ok: false, error: 'rate_limited' }, 429);
   }
   if (!env.FEEDBACK_WEBHOOK_URL) return feedbackJson({ ok: false, error: 'not_configured' }, 500);
 
