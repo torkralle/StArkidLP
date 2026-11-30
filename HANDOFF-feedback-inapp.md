@@ -13,7 +13,6 @@
 
 - 2C（10 本）: anger-log impulse-cooldown(wait) interval-timer(interval) posture-reminder urge-surf komemi meal-log(platelog) one-line-diary futari-mahjong game-kanji-battle(kanji-fusion)。括弧は LP の slug
   - CalmHero 5 本は gomi-no-hi と同じ actions 引数を追加。meal-log・one-line-diary・futari は見出し Row 右端、kanji-battle は _Hero を Stack にして右上。analyze 指摘 0・test 全通過
-
 ## 残り（Phase 2D）
 - 要注意: game-tower・woradi は feat ブランチ中、offline-eigo・sleep-sound・subscription-tracker は未コミットの変更が多い → main で clean か確かめてから
 - Kannou は LP に無く l10n も無い（公開前？）ので後回し。kotowaza-kids は Kids カテゴリなので見送り（入れるなら保護者ゲートの奥）
