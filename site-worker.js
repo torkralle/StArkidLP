@@ -46,7 +46,7 @@ function clip(v, max) {
 }
 
 async function handleFeedback(request, env) {
-  if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: FEEDBACK_CORS });
+  if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: { ...FEEDBACK_CORS, 'X-Feedback-Ready': env.FEEDBACK_WEBHOOK_URL ? '1' : '0' } });
   if (request.method !== 'POST') return feedbackJson({ ok: false, error: 'method_not_allowed' }, 405);
 
   let body;
@@ -119,6 +119,9 @@ async function handleFeedback(request, env) {
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(payload),
   });
-  if (!res.ok) return feedbackJson({ ok: false, error: 'notify_failed' }, 502);
+  if (!res.ok) {
+    console.log('feedback discord error', res.status, (await res.text()).slice(0, 500));
+    return feedbackJson({ ok: false, error: 'notify_failed', status: res.status }, 502);
+  }
   return feedbackJson({ ok: true }, 200);
 }
