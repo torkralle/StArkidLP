@@ -1,0 +1,29 @@
+/* バグ報告・要望フォーム（/feedback/widget.js が描く）。サポートページの暗い配色に合わせる */
+.stfb-badge { display: block; background: linear-gradient(135deg, rgba(45,212,191,0.16), rgba(245,158,11,0.12)); border: 1px solid rgba(45,212,191,0.45); border-radius: 14px; padding: 16px 20px; margin: 16px 0 28px; text-decoration: none; color: #fff; }
+.stfb-badge-pill { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; background: #2dd4bf; color: #0b1f1c; border-radius: 999px; padding: 2px 12px; margin-bottom: 6px; }
+.stfb-badge-title { display: block; font-size: 16px; font-weight: 700; line-height: 1.6; }
+.stfb-badge-promise { display: block; font-size: 15px; color: #c7c7c7; margin-top: 2px; }
+.stfb-badge-promise strong { color: #2dd4bf; }
+.stfb-badge-cta { display: inline-block; margin-top: 10px; font-size: 14px; font-weight: 700; color: #2dd4bf; }
+.stfb { background: #1c1c1c; border: 1px solid rgba(45,212,191,0.35); border-radius: 14px; padding: 20px; margin: 12px 0; scroll-margin-top: 16px; }
+.stfb-head { font-size: 17px; font-weight: 700; margin-bottom: 4px; color: #fff; }
+.stfb-promise { font-size: 14px; color: #c7c7c7; margin-bottom: 14px; }
+.stfb-promise strong { color: #2dd4bf; }
+.stfb-types { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; border: 0; padding: 0; }
+.stfb-types label { cursor: pointer; }
+.stfb-types input { position: absolute; opacity: 0; pointer-events: none; }
+.stfb-types span { display: inline-block; border: 1px solid rgba(255,255,255,0.18); border-radius: 999px; padding: 6px 14px; font-size: 14px; color: #c7c7c7; }
+.stfb-types input:checked + span { background: #2dd4bf; border-color: #2dd4bf; color: #0b1f1c; font-weight: 700; }
+.stfb-types input:focus-visible + span { outline: 2px solid #fff; outline-offset: 2px; }
+.stfb label.stfb-field { display: block; font-size: 13px; color: #c7c7c7; margin: 10px 0 4px; }
+.stfb textarea, .stfb input[type="email"], .stfb input[type="text"] { width: 100%; background: #121212; color: #fff; border: 1px solid rgba(255,255,255,0.18); border-radius: 10px; padding: 10px 12px; font: inherit; font-size: 16px; line-height: 1.6; }
+.stfb textarea { min-height: 120px; resize: vertical; }
+.stfb textarea:focus, .stfb input:focus { outline: none; border-color: #2dd4bf; }
+.stfb-hint { font-size: 12px; color: #9a9a9a; margin-top: 4px; }
+.stfb-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.stfb-submit { margin-top: 14px; width: 100%; background: #2dd4bf; color: #0b1f1c; border: 0; border-radius: 10px; padding: 12px; font: inherit; font-size: 16px; font-weight: 700; cursor: pointer; }
+.stfb-submit:disabled { opacity: 0.6; cursor: wait; }
+.stfb-status { font-size: 14px; margin-top: 10px; min-height: 1em; }
+.stfb-status.ok { color: #2dd4bf; }
+.stfb-status.err { color: #f87171; }
+.stfb-alt { font-size: 13px; color: #9a9a9a; margin-top: 10px; }
