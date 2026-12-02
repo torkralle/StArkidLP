@@ -9,6 +9,11 @@ export default {
       return Response.redirect(url.toString(), 301);
     }
     // ルートの arkid.jp（AdSense に登録したサイト）は ads.txt だけ返し、ほかは st.arkid.jp へ 301
+    // workers.dev の既定ホストは同じ内容の重複になるので、正規の st.arkid.jp へ 301
+    if (url.hostname.endsWith('.workers.dev')) {
+      url.hostname = 'st.arkid.jp';
+      return Response.redirect(url.toString(), 301);
+    }
     if (url.hostname === 'arkid.jp' || url.hostname === 'www.arkid.jp') {
       if (url.pathname === '/ads.txt') return env.ASSETS.fetch(request);
       url.hostname = 'st.arkid.jp';
