@@ -816,5 +816,23 @@
     <loc>https://st.arkid.jp/apps/kanji-fusion/app/</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/butaiura/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/butaiura/support</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/butaiura/delete</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
   <url><loc>https://st.arkid.jp/feedback/</loc></url>
 </urlset>
