@@ -77,6 +77,8 @@ async function handleFeedback(request, env) {
   if (!message) return feedbackJson({ ok: false, error: 'message_required' }, 400);
   const email = clip(body.email, 200);
   if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return feedbackJson({ ok: false, error: 'invalid_email' }, 400);
+  // Google Play 審査の自動テスト（test@example.com）は成功を装って捨て、#💬バグ要望 へは送らない
+  if (email.toLowerCase() === 'test@example.com') return feedbackJson({ ok: true }, 200);
 
   // 同じ IP から 1 分に 5 件まで（st.arkid.jp を配る Pages には Rate Limit の束縛が無いので、そのときは isolate 内の数え上げで代える）
   const ip = request.headers.get('CF-Connecting-IP') || 'unknown';

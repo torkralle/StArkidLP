@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- 利用規約（/apps/*/terms）・プライバシーポリシー（/apps/*/privacy）は載せない（ページ自体は残す） -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
@@ -37,41 +38,6 @@
   </url>
 
   <url>
-    <loc>https://st.arkid.jp/apps/gmail-mcp/privacy</loc>
-    <lastmod>2026-10-24</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
-  <url>
-    <loc>https://st.arkid.jp/apps/mechanic-exam/privacy</loc>
-    <lastmod>2026-11-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-
-  <url>
-    <loc>https://st.arkid.jp/apps/dopagaki/privacy</loc>
-    <lastmod>2026-11-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-
-  <url>
-    <loc>https://st.arkid.jp/apps/ad-alarm/privacy</loc>
-    <lastmod>2026-11-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-
-  <url>
-    <loc>https://st.arkid.jp/apps/ippon-board/terms</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-
-  <url>
     <loc>https://st.arkid.jp/apps/kyotecount/</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
@@ -84,10 +50,6 @@
 
   <url>
     <loc>https://st.arkid.jp/apps/kyotecount/support</loc>
-  </url>
-
-  <url>
-    <loc>https://st.arkid.jp/apps/kyotecount/privacy</loc>
   </url>
 
   <url>
@@ -109,13 +71,6 @@
   </url>
 
   <url>
-    <loc>https://st.arkid.jp/apps/ippon-board/privacy</loc>
-    <lastmod>2026-11-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
-  <url>
     <loc>https://st.arkid.jp/apps/temoto-crm/</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
@@ -134,20 +89,6 @@
   </url>
 
   <url>
-    <loc>https://st.arkid.jp/apps/temoto-crm/privacy</loc>
-    <lastmod>2026-11-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
-  <url>
-    <loc>https://st.arkid.jp/apps/temoto-crm/terms</loc>
-    <lastmod>2026-11-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
-  <url>
     <loc>https://st.arkid.jp/apps/komemi/</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
@@ -163,20 +104,6 @@
     <lastmod>2026-11-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-  </url>
-
-  <url>
-    <loc>https://st.arkid.jp/apps/komemi/privacy</loc>
-    <lastmod>2026-11-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
-  <url>
-    <loc>https://st.arkid.jp/apps/komemi/terms</loc>
-    <lastmod>2026-11-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
   </url>
 
   <url>
@@ -252,13 +179,6 @@
   </url>
 
   <url>
-    <loc>https://st.arkid.jp/apps/shuchu/privacy</loc>
-    <lastmod>2026-11-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
-  <url>
     <loc>https://st.arkid.jp/apps/medical-wordbook/</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
@@ -294,13 +214,6 @@
   </url>
 
   <url>
-    <loc>https://st.arkid.jp/apps/woradi/privacy</loc>
-    <lastmod>2026-11-18</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
-  <url>
     <loc>https://st.arkid.jp/apps/offline-eigo/</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
@@ -316,20 +229,6 @@
     <lastmod>2026-11-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-  </url>
-
-  <url>
-    <loc>https://st.arkid.jp/apps/offline-eigo/privacy</loc>
-    <lastmod>2026-11-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
-  <url>
-    <loc>https://st.arkid.jp/apps/offline-eigo/terms</loc>
-    <lastmod>2026-11-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
   </url>
 
   <url>
@@ -351,37 +250,11 @@
   </url>
 
   <url>
-    <loc>https://st.arkid.jp/apps/silent-camera/privacy</loc>
-    <lastmod>2026-11-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
-  <url>
     <loc>https://st.arkid.jp/apps/nemurimix/support</loc>
   </url>
 
   <url>
-    <loc>https://st.arkid.jp/apps/nemurimix/privacy</loc>
-  </url>
-
-  <url>
     <loc>https://st.arkid.jp/apps/otoate/support</loc>
-  </url>
-
-  <url>
-    <loc>https://st.arkid.jp/apps/otoate/privacy</loc>
-  </url>
-
-  <url>
-    <loc>https://st.arkid.jp/apps/otoate/terms</loc>
-  </url>
-
-  <url>
-    <loc>https://st.arkid.jp/apps/carquiz/privacy</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
   </url>
 
   <url>
@@ -392,38 +265,10 @@
   </url>
 
   <url>
-    <loc>https://st.arkid.jp/apps/carquiz/terms</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
-  <url>
-    <loc>https://st.arkid.jp/apps/daihon/privacy</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
-  <url>
     <loc>https://st.arkid.jp/apps/daihon/support</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-  </url>
-
-  <url>
-    <loc>https://st.arkid.jp/apps/daihon/terms</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
-  <url>
-    <loc>https://st.arkid.jp/apps/fp3Drill/privacy</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
   </url>
 
   <url>
@@ -434,24 +279,10 @@
   </url>
 
   <url>
-    <loc>https://st.arkid.jp/apps/kanjiDrill/privacy</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
-  <url>
     <loc>https://st.arkid.jp/apps/kanjiDrill/support</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-  </url>
-
-  <url>
-    <loc>https://st.arkid.jp/apps/kikenbutsuOtsu4/privacy</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
   </url>
 
   <url>
@@ -462,24 +293,10 @@
   </url>
 
   <url>
-    <loc>https://st.arkid.jp/apps/menkyoGakka/privacy</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
-  <url>
     <loc>https://st.arkid.jp/apps/menkyoGakka/support</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-  </url>
-
-  <url>
-    <loc>https://st.arkid.jp/apps/study-dopagaki/privacy</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
   </url>
 
   <url>
@@ -490,24 +307,10 @@
   </url>
 
   <url>
-    <loc>https://st.arkid.jp/apps/takkenDrill/privacy</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
-  <url>
     <loc>https://st.arkid.jp/apps/takkenDrill/support</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-  </url>
-
-  <url>
-    <loc>https://st.arkid.jp/apps/tourokuHanbaisha/privacy</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
   </url>
 
   <url>
@@ -525,27 +328,6 @@
   </url>
 
   <url>
-    <loc>https://st.arkid.jp/apps/platelog/privacy</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
-  <url>
-    <loc>https://st.arkid.jp/apps/platelog/terms</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
-  <url>
-    <loc>https://st.arkid.jp/apps/rekishiGoro/privacy</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
-  <url>
     <loc>https://st.arkid.jp/apps/rekishiGoro/support</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -553,168 +335,61 @@
   </url>
 
   <url>
-    <loc>https://st.arkid.jp/apps/rekishiGoro/terms</loc>
+    <loc>https://st.arkid.jp/apps/one-line-diary/support</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
 
   <url>
-    <loc>https://st.arkid.jp/apps/one-line-diary/privacy</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://st.arkid.jp/apps/one-line-diary/terms</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://st.arkid.jp/apps/one-line-diary/support</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://st.arkid.jp/apps/urge-surf/privacy</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://st.arkid.jp/apps/urge-surf/terms</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
     <loc>https://st.arkid.jp/apps/urge-surf/support</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
-  <url>
-    <loc>https://st.arkid.jp/apps/eitangoDrill/privacy</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://st.arkid.jp/apps/eitangoDrill/terms</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
+
   <url>
     <loc>https://st.arkid.jp/apps/eitangoDrill/support</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
-  <url>
-    <loc>https://st.arkid.jp/apps/kangoKokushi/privacy</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://st.arkid.jp/apps/kangoKokushi/terms</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
+
   <url>
     <loc>https://st.arkid.jp/apps/kangoKokushi/support</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
-  <url>
-    <loc>https://st.arkid.jp/apps/kuku-keisan/privacy</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://st.arkid.jp/apps/kuku-keisan/terms</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
+
   <url>
     <loc>https://st.arkid.jp/apps/kuku-keisan/support</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
-  <url>
-    <loc>https://st.arkid.jp/apps/wait/privacy</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://st.arkid.jp/apps/wait/terms</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
+
   <url>
     <loc>https://st.arkid.jp/apps/wait/support</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
-  <url>
-    <loc>https://st.arkid.jp/apps/todofukenKokki/privacy</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://st.arkid.jp/apps/todofukenKokki/terms</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
+
   <url>
     <loc>https://st.arkid.jp/apps/todofukenKokki/support</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
-  <url>
-    <loc>https://st.arkid.jp/apps/igakuAnki/privacy</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://st.arkid.jp/apps/igakuAnki/terms</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
+
   <url>
     <loc>https://st.arkid.jp/apps/igakuAnki/support</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
-  <url>
-    <loc>https://st.arkid.jp/apps/interval/privacy</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://st.arkid.jp/apps/interval/terms</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
+
   <url>
     <loc>https://st.arkid.jp/apps/interval/support</loc>
     <lastmod>2026-11-25</lastmod>
@@ -811,12 +486,6 @@
     <loc>https://st.arkid.jp/apps/rekishiGoro/</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
-  <url>
-    <loc>https://st.arkid.jp/apps/ai-kakeibo/privacy</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
 
   <url>
     <loc>https://st.arkid.jp/apps/ai-kakeibo/support</loc>
@@ -870,21 +539,7 @@
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://st.arkid.jp/apps/rekishiGoro/app/</loc>
-    <lastmod>2026-11-25</lastmod>
-    <loc>https://st.arkid.jp/apps/gomi-no-hi/privacy</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://st.arkid.jp/apps/gomi-no-hi/support</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://st.arkid.jp/apps/gomi-no-hi/terms</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -952,19 +607,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://st.arkid.jp/apps/futari-mahjong/privacy</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://st.arkid.jp/apps/futari-mahjong/support</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://st.arkid.jp/apps/futari-mahjong/terms</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -980,19 +623,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://st.arkid.jp/apps/nanikiru/privacy</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://st.arkid.jp/apps/nanikiru/support</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://st.arkid.jp/apps/nanikiru/terms</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -1108,15 +739,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://st.arkid.jp/apps/wobble-tower/privacy</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
     <loc>https://st.arkid.jp/apps/wobble-tower/support</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://st.arkid.jp/apps/wobble-tower/terms</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
@@ -1130,15 +753,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://st.arkid.jp/apps/typing-run/privacy</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
     <loc>https://st.arkid.jp/apps/typing-run/support</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://st.arkid.jp/apps/typing-run/terms</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
@@ -1152,15 +767,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://st.arkid.jp/apps/idle-lab/privacy</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
     <loc>https://st.arkid.jp/apps/idle-lab/support</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://st.arkid.jp/apps/idle-lab/terms</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
@@ -1174,15 +781,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://st.arkid.jp/apps/toride/privacy</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
     <loc>https://st.arkid.jp/apps/toride/support</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://st.arkid.jp/apps/toride/terms</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
@@ -1196,15 +795,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://st.arkid.jp/apps/game-hitofude/privacy</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
     <loc>https://st.arkid.jp/apps/game-hitofude/support</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://st.arkid.jp/apps/game-hitofude/terms</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
@@ -1218,15 +809,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://st.arkid.jp/apps/kanji-fusion/privacy</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
     <loc>https://st.arkid.jp/apps/kanji-fusion/support</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://st.arkid.jp/apps/kanji-fusion/terms</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
