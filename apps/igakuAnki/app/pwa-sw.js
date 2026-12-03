@@ -1,5 +1,5 @@
 // 自動生成（gen_sw.py）。手で直さない。
-const VERSION = 'cdba8fb032a4';
+const VERSION = '3214e512dfd0';
 const CACHE = 'pwa-' + VERSION;
 const CDN_CACHE = 'pwa-cdn';
 const FILES = ["./", "assets/AssetManifest.bin", "assets/AssetManifest.bin.json", "assets/FontManifest.json", "assets/NOTICES", "assets/assets/content/content.json", "assets/assets/figures/brain_lateral.webp", "assets/assets/figures/cell_organelles.webp", "assets/assets/figures/ecg.webp", "assets/assets/figures/endocrine_body.webp", "assets/assets/figures/eye.webp", "assets/assets/figures/gi_tract.webp", "assets/assets/figures/heart_blocks.webp", "assets/assets/figures/heart_conduction.webp", "assets/assets/figures/long_bone.webp", "assets/assets/figures/nephron.webp", "assets/assets/figures/nerve_ap.webp", "assets/assets/figures/o2_curve.webp", "assets/assets/figures/sarcomere.webp", "assets/assets/figures/spinal_cross.webp", "assets/assets/figures/spirogram.webp", "assets/fonts/MaterialIcons-Regular.otf", "assets/packages/cupertino_icons/assets/CupertinoIcons.ttf", "assets/shaders/ink_sparkle.frag", "assets/shaders/stretch_effect.frag", "drift_worker.js", "favicon.png", "flutter.js", "flutter_bootstrap.js", "icons/Icon-192.png", "icons/Icon-512.png", "icons/Icon-maskable-192.png", "icons/Icon-maskable-512.png", "index.html", "main.dart.js", "manifest.json", "sqlite3.wasm", "version.json"];
