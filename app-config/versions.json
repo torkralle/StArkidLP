@@ -1,0 +1,854 @@
+{
+  "schema": 1,
+  "updated_at": "2026-12-06",
+  "apps": {
+    "AdAlarm": {
+      "ios": {
+        "bundle_id": "com.st.arkid.adalarm",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6833302532"
+      },
+      "android": {
+        "package": "com.st.arkid.adalarm",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.adalarm"
+      }
+    },
+    "Kannou": {
+      "ios": {
+        "bundle_id": "jp.kannou.novel",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": ""
+      },
+      "android": {
+        "package": "jp.kannou.novel",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=jp.kannou.novel"
+      }
+    },
+    "ai-kakeibo": {
+      "ios": {
+        "bundle_id": "com.st.arkid.aiKakeibo",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6839097845"
+      },
+      "android": {
+        "package": "com.st.arkid.aikakeibo",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.aikakeibo"
+      }
+    },
+    "anger-log": {
+      "ios": {
+        "bundle_id": "com.st.arkid.angerLog",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": ""
+      },
+      "android": {
+        "package": "com.st.arkid.angerLog",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.angerLog"
+      }
+    },
+    "car-quiz": {
+      "ios": {
+        "bundle_id": "com.st.arkid.carquiz",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6837959761"
+      },
+      "android": {
+        "package": "com.st.arkid.carquiz",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.carquiz"
+      }
+    },
+    "card-list": {
+      "ios": {
+        "bundle_id": "com.st.arkid.cardList",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6842385895"
+      },
+      "android": {
+        "package": "com.st.arkid.cardList",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.cardList"
+      }
+    },
+    "eitango": {
+      "ios": {
+        "bundle_id": "com.st.arkid.eitangoDrill",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6838809855"
+      },
+      "android": {
+        "package": "com.st.arkid.eitangoDrill",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.eitangoDrill"
+      }
+    },
+    "fp3": {
+      "ios": {
+        "bundle_id": "com.st.arkid.fp3Drill",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6837894312"
+      },
+      "android": {
+        "package": "com.st.arkid.fp3Drill",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.fp3Drill"
+      }
+    },
+    "futari-mahjong": {
+      "ios": {
+        "bundle_id": "com.st.arkid.futariMahjong",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6839252361"
+      },
+      "android": {
+        "package": "com.st.arkid.futari_mahjong",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.futari_mahjong"
+      }
+    },
+    "game-hitofude": {
+      "ios": {
+        "bundle_id": "com.st.arkid.hitofude",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6840328088"
+      },
+      "android": {
+        "package": "com.st.arkid.hitofude",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.hitofude"
+      }
+    },
+    "game-idle-lab": {
+      "ios": {
+        "bundle_id": "com.st.arkid.idleLab",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6840296816"
+      },
+      "android": {
+        "package": "com.st.arkid.idleLab",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.idleLab"
+      }
+    },
+    "game-jintori": {
+      "ios": {
+        "bundle_id": "com.st.arkid.toride",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6840315621"
+      },
+      "android": {
+        "package": "com.st.arkid.toride",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.toride"
+      }
+    },
+    "game-kanji-battle": {
+      "ios": {
+        "bundle_id": "com.st.arkid.kanjiFusion",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6840331452"
+      },
+      "android": {
+        "package": "com.st.arkid.kanjiFusion",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.kanjiFusion"
+      }
+    },
+    "game-tower": {
+      "ios": {
+        "bundle_id": "com.st.arkid.stackTower",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6840295438"
+      },
+      "android": {
+        "package": "com.st.arkid.stackTower",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.stackTower"
+      }
+    },
+    "game-typing-run": {
+      "ios": {
+        "bundle_id": "com.st.arkid.typingRun",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6840297354"
+      },
+      "android": {
+        "package": "com.st.arkid.typing_run",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.typing_run"
+      }
+    },
+    "geki-app": {
+      "ios": {
+        "bundle_id": "com.st.arkid.butaiura",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": ""
+      },
+      "android": {
+        "package": "com.st.arkid.butaiura",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.butaiura"
+      }
+    },
+    "gift-draw": {
+      "ios": {
+        "bundle_id": "com.st.arkid.giftdraw",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6842379714"
+      },
+      "android": {
+        "package": "com.st.arkid.giftdraw",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.giftdraw"
+      }
+    },
+    "gomi-no-hi": {
+      "ios": {
+        "bundle_id": "com.st.arkid.gomiNoHi",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6839122123"
+      },
+      "android": {
+        "package": "com.st.arkid.gomiNoHi",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.gomiNoHi"
+      }
+    },
+    "hisho-kentei": {
+      "ios": {
+        "bundle_id": "com.st.arkid.hishoKentei",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6839504350"
+      },
+      "android": {
+        "package": "com.st.arkid.hishoKentei",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.hishoKentei"
+      }
+    },
+    "igaku-anki": {
+      "ios": {
+        "bundle_id": "com.st.arkid.igakuAnki",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6838811171"
+      },
+      "android": {
+        "package": "com.st.arkid.igakuAnki",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.igakuAnki"
+      }
+    },
+    "impulse-cooldown": {
+      "ios": {
+        "bundle_id": "com.st.arkid.impulseCooldown",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6838607352"
+      },
+      "android": {
+        "package": "com.st.arkid.impulseCooldown",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.impulseCooldown"
+      }
+    },
+    "interval-timer": {
+      "ios": {
+        "bundle_id": "com.st.arkid.intervalTimer",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6838606337"
+      },
+      "android": {
+        "package": "com.st.arkid.intervalTimer",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.intervalTimer"
+      }
+    },
+    "intro-quiz": {
+      "ios": {
+        "bundle_id": "com.st.arkid.otoate",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6836852842"
+      },
+      "android": {
+        "package": "com.st.arkid.otoate",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.otoate"
+      }
+    },
+    "ippon-board": {
+      "ios": {
+        "bundle_id": "com.st.arkid.ipponBoard",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6833998263"
+      },
+      "android": {
+        "package": "com.st.arkid.ippon_board",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.ippon_board"
+      }
+    },
+    "iryo-jimu": {
+      "ios": {
+        "bundle_id": "com.st.arkid.iryoJimu",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6839493335"
+      },
+      "android": {
+        "package": "com.st.arkid.iryoJimu",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.iryoJimu"
+      }
+    },
+    "it-passport": {
+      "ios": {
+        "bundle_id": "com.st.arkid.itPassport",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6839501760"
+      },
+      "android": {
+        "package": "com.st.arkid.itPassport",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.itPassport"
+      }
+    },
+    "kaigo-fukushi": {
+      "ios": {
+        "bundle_id": "com.st.arkid.kaigoFukushi",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6839493516"
+      },
+      "android": {
+        "package": "com.st.arkid.kaigoFukushi",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.kaigoFukushi"
+      }
+    },
+    "kango-kokushi": {
+      "ios": {
+        "bundle_id": "com.st.arkid.kangoKokushi",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6838806833"
+      },
+      "android": {
+        "package": "com.st.arkid.kangoKokushi",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.kangoKokushi"
+      }
+    },
+    "kanji-kentei": {
+      "ios": {
+        "bundle_id": "com.st.arkid.kanjiDrill",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6837885055"
+      },
+      "android": {
+        "package": "com.st.arkid.kanjiDrill",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.kanjiDrill"
+      }
+    },
+    "kikenbutsu-otsu4": {
+      "ios": {
+        "bundle_id": "com.st.arkid.kikenbutsuOtsu4",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6837936335"
+      },
+      "android": {
+        "package": "com.st.arkid.kikenbutsuOtsu4",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.kikenbutsuOtsu4"
+      }
+    },
+    "komemi": {
+      "ios": {
+        "bundle_id": "com.torkralle.komemi",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6834823638"
+      },
+      "android": {
+        "package": "com.torkralle.komemi",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.torkralle.komemi"
+      }
+    },
+    "kotowaza-kids": {
+      "ios": {
+        "bundle_id": "com.st.arkid.kotowazaKids",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6839508814"
+      },
+      "android": {
+        "package": "com.st.arkid.kotowazaKids",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.kotowazaKids"
+      }
+    },
+    "kuku-keisan": {
+      "ios": {
+        "bundle_id": "com.st.arkid.kukuKeisan",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6838786968"
+      },
+      "android": {
+        "package": "com.st.arkid.kukuKeisan",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.kukuKeisan"
+      }
+    },
+    "kyotsu-countdown": {
+      "ios": {
+        "bundle_id": "com.torkralle.kyotecount",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6836137883"
+      },
+      "android": {
+        "package": "com.torkralle.kyotecount",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.torkralle.kyotecount"
+      }
+    },
+    "kyotsu-score": {
+      "ios": {
+        "bundle_id": "com.st.arkid.kyotsuScore",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6839566898"
+      },
+      "android": {
+        "package": "com.st.arkid.kyotsu_score",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.kyotsu_score"
+      }
+    },
+    "meal-log": {
+      "ios": {
+        "bundle_id": "com.st.arkid.plateLog",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6838768697"
+      },
+      "android": {
+        "package": "com.st.arkid.plateLog",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.plateLog"
+      }
+    },
+    "mechanic-app": {
+      "ios": {
+        "bundle_id": "com.st.arkid.mechanicExam",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6833055664"
+      },
+      "android": {
+        "package": "com.st.arkid.mechanic_exam",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.mechanic_exam"
+      }
+    },
+    "med-interview": {
+      "ios": {
+        "bundle_id": "com.st.arkid.medInterview",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6839566006"
+      },
+      "android": {
+        "package": "com.st.arkid.medInterview",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.medInterview"
+      }
+    },
+    "medical_wordbook": {
+      "ios": {
+        "bundle_id": "com.st.arkid.medicalWordbook",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6764238737"
+      },
+      "android": {
+        "package": "com.st.arkid.medical_wordbook",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.medical_wordbook"
+      }
+    },
+    "menkyo-gakka": {
+      "ios": {
+        "bundle_id": "com.st.arkid.menkyoGakka",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6837890052"
+      },
+      "android": {
+        "package": "com.st.arkid.menkyoGakka",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.menkyoGakka"
+      }
+    },
+    "nandoku-kanji": {
+      "ios": {
+        "bundle_id": "com.st.arkid.nandokuKanji",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6839510059"
+      },
+      "android": {
+        "package": "com.st.arkid.nandokuKanji",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.nandokuKanji"
+      }
+    },
+    "nanikiru": {
+      "ios": {
+        "bundle_id": "com.st.arkid.nanikiru",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6839536853"
+      },
+      "android": {
+        "package": "com.st.arkid.nanikiru",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.nanikiru"
+      }
+    },
+    "night-film-cam": {
+      "ios": {
+        "bundle_id": "com.st.arkid.yorufilm",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6842360939"
+      },
+      "android": {
+        "package": "com.st.arkid.yorufilm",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.yorufilm"
+      }
+    },
+    "offline-eigo": {
+      "ios": {
+        "bundle_id": "com.st.arkid.offlineEigo",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6835656839"
+      },
+      "android": {
+        "package": "com.st.arkid.offline_eigo",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.offline_eigo"
+      }
+    },
+    "one-line-diary": {
+      "ios": {
+        "bundle_id": "com.st.arkid.oneLineDiary",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6839120225"
+      },
+      "android": {
+        "package": "com.st.arkid.oneLineDiary",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.oneLineDiary"
+      }
+    },
+    "pill-log": {
+      "ios": {
+        "bundle_id": "com.st.arkid.pillLog",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": ""
+      },
+      "android": {
+        "package": "com.st.arkid.pillLog",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.pillLog"
+      }
+    },
+    "posture-reminder": {
+      "ios": {
+        "bundle_id": "com.st.arkid.postureReminder",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6839178491"
+      },
+      "android": {
+        "package": "com.st.arkid.postureReminder",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.postureReminder"
+      }
+    },
+    "quit-smoke": {
+      "ios": {
+        "bundle_id": "com.st.arkid.quitSmoke",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6839570949"
+      },
+      "android": {
+        "package": "com.st.arkid.quitSmoke",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.quitSmoke"
+      }
+    },
+    "rekishi-goro": {
+      "ios": {
+        "bundle_id": "com.st.arkid.rekishiGoro",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6838785805"
+      },
+      "android": {
+        "package": "com.st.arkid.rekishiGoro",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.rekishiGoro"
+      }
+    },
+    "retro-desk": {
+      "ios": {
+        "bundle_id": "com.st.arkid.retrodesk",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6842368542"
+      },
+      "android": {
+        "package": "com.st.arkid.retrodesk",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.retrodesk"
+      }
+    },
+    "script-app": {
+      "ios": {
+        "bundle_id": "com.st.arkid.daihon",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6836862336"
+      },
+      "android": {
+        "package": "com.st.arkid.daihon",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.daihon"
+      }
+    },
+    "shoronbun": {
+      "ios": {
+        "bundle_id": "com.st.arkid.shoronbun",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6839566346"
+      },
+      "android": {
+        "package": "com.st.arkid.shoronbun",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.shoronbun"
+      }
+    },
+    "silent_camera": {
+      "ios": {
+        "bundle_id": "com.torkralle.silentCamera",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6832873286"
+      }
+    },
+    "sleep-sound": {
+      "ios": {
+        "bundle_id": "com.torkralle.nemurimix",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6836207093"
+      },
+      "android": {
+        "package": "com.torkralle.nemurimix",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.torkralle.nemurimix"
+      }
+    },
+    "subscription-tracker": {
+      "ios": {
+        "bundle_id": "com.st.arkid.subsKakeibo",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": ""
+      },
+      "android": {
+        "package": "com.st.arkid.subsKakeibo",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.subsKakeibo"
+      }
+    },
+    "takken": {
+      "ios": {
+        "bundle_id": "com.st.arkid.takkenDrill",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6837893871"
+      },
+      "android": {
+        "package": "com.st.arkid.takkenDrill",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.takkenDrill"
+      }
+    },
+    "temoto-crm": {
+      "ios": {
+        "bundle_id": "com.st.arkid.temotoCrm",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6834715426"
+      },
+      "android": {
+        "package": "com.st.arkid.temoto_crm",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.temoto_crm"
+      }
+    },
+    "todofuken-kokki": {
+      "ios": {
+        "bundle_id": "com.st.arkid.todofukenKokki",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6838788324"
+      },
+      "android": {
+        "package": "com.st.arkid.todofukenKokki",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.todofukenKokki"
+      }
+    },
+    "tourokuhanbaisha": {
+      "ios": {
+        "bundle_id": "com.st.arkid.tourokuHanbaisha",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6837894938"
+      },
+      "android": {
+        "package": "com.st.arkid.tourokuHanbaisha",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.tourokuHanbaisha"
+      }
+    },
+    "urge-surf": {
+      "ios": {
+        "bundle_id": "com.st.arkid.urgeSurf",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6838606892"
+      },
+      "android": {
+        "package": "com.st.arkid.urgeSurf",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.st.arkid.urgeSurf"
+      }
+    },
+    "woradi": {
+      "ios": {
+        "bundle_id": "com.app.wordbook",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://apps.apple.com/app/id6743064679"
+      },
+      "android": {
+        "package": "com.arkid.app.wordbook",
+        "min_version": "0.0.0",
+        "recommended_version": "0.0.0",
+        "store_url": "https://play.google.com/store/apps/details?id=com.arkid.app.wordbook"
+      }
+    }
+  }
+}
