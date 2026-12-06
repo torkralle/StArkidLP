@@ -19,3 +19,4 @@
 2. アプリ内に support リンクが無いもの（lib に st.arkid.jp/apps が無い、目安）: anger-log futari-mahjong game-hitofude game-jintori game-kanji-battle gomi-no-hi impulse-cooldown interval-timer komemi kyotsu-countdown meal-log offline-eigo one-line-diary posture-reminder silent_camera subscription-tracker urge-surf woradi（ドリル系など pubspec が深い所は要再確認）
 3. iMac `~/.config/store-reviews-discord/config.json` の `play_packages` に公開済み Play アプリを追加（今は空に近い）
 4. 返信運用: Discord で届いたら 24h 以内にメール返信（info@st.arkid.jp）。メール無しなら投稿のスレッドで `!reply 本文`（アプリ内に届く）
+- Web フォームの匿名返信（2026-12-06）: widget.js が送信時に localStorage `st_feedback_device_id`（32 桁 16 進）を作って `device_id` を付け、次に開いたとき `/api/feedback/replies` の返信をフォーム上に表示（未読は「新着」、既読は `st_feedback_seen_reply_id`）。短文はサーバーと同じ重み規則で送信前に止める。プライバシーポリシー 60 ページに「ご要望・不具合の送信」節（本文は返信のため保存、メールは保存しない）を追加（id `st-feedback-policy`、追記スクリプト ~/WorkSpace/feedback-reply/privacy_add.py）
