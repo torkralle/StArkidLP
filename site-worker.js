@@ -4,6 +4,8 @@ export default {
     const url = new URL(request.url);
     // アプリ・サポートページからのバグ報告／要望を Discord #💬バグ要望 へ送る（アプリからも直接 POST できるよう CORS 全許可）
     if (url.pathname === '/api/feedback') return handleFeedback(request, env);
+    if (url.pathname === '/api/feedback/replies') return handleFeedbackReplies(request, env);
+    if (url.pathname === '/api/feedback/reply') return handleFeedbackReply(request, env);
     if (url.protocol === 'http:') {
       url.protocol = 'https:';
       return Response.redirect(url.toString(), 301);
@@ -31,7 +33,7 @@ export default {
 
 const FEEDBACK_CORS = {
   'Access-Control-Allow-Origin': '*',
-  'Access-Control-Allow-Methods': 'POST, OPTIONS',
+  'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
   'Access-Control-Allow-Headers': 'Content-Type',
   'Access-Control-Max-Age': '86400',
 };
@@ -46,13 +48,13 @@ function feedbackJson(body, status) {
 }
 
 const recentByIp = new Map();
-function overLocalLimit(ip) {
+function overLocalLimit(key, max = 5) {
   const now = Date.now();
-  const hits = (recentByIp.get(ip) || []).filter(t => now - t < 60000);
+  const hits = (recentByIp.get(key) || []).filter(t => now - t < 60000);
   hits.push(now);
-  recentByIp.set(ip, hits);
+  recentByIp.set(key, hits);
   if (recentByIp.size > 5000) recentByIp.clear();
-  return hits.length > 5;
+  return hits.length > max;
 }
 
 // 文字列に限り、前後の空白を落として上限で切る
@@ -71,6 +73,15 @@ export function feedbackWeight(text) {
     w += CJK_RE.test(c) ? 3 : 1;
   }
   return w;
+}
+
+// 匿名の返信用: アプリが作るランダムな端末 ID と、フィードバックごとの管理用 ID（FB-XXXXXX、紛らわしい 0/O/1/I は使わない）
+const DEVICE_ID_RE = /^[A-Za-z0-9_-]{16,64}$/;
+const TICKET_RE = /^FB-[2-9A-HJ-NP-Z]{6}$/;
+function newTicket() {
+  const abc = '23456789ABCDEFGHJKLMNPQRSTUVWXYZ';
+  const b = crypto.getRandomValues(new Uint8Array(6));
+  return 'FB-' + Array.from(b, x => abc[x & 31]).join('');
 }
 
 async function handleFeedback(request, env) {
@@ -120,6 +131,22 @@ async function handleFeedback(request, env) {
   const lang = clip(body.lang, 20);
   const country = request.cf && request.cf.country ? request.cf.country : '';
   const isTest = message.includes('[テスト送信]');
+  const deviceId = DEVICE_ID_RE.test(clip(body.device_id, 64)) ? clip(body.device_id, 64) : '';
+
+  // D1 に控える（返信の受け取りに使う）。D1 が使えなくても Discord への通知は続ける
+  let ticket = '';
+  if (env.FEEDBACK_DB) {
+    for (let i = 0; i < 3 && !ticket; i++) {
+      const t = newTicket();
+      try {
+        await env.FEEDBACK_DB.prepare('INSERT INTO feedback (id, device_id, app, type, message, lang, platform, app_version, has_email, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)')
+          .bind(t, deviceId || null, app, type, message, lang, platform, appVersion, email ? 1 : 0, Date.now()).run();
+        ticket = t;
+      } catch (e) {
+        console.log('feedback db insert error', String(e).slice(0, 300));
+      }
+    }
+  }
 
   const fields = [
     { name: 'アプリ', value: appName ? `${appName}（${app}）` : app, inline: true },
@@ -127,6 +154,7 @@ async function handleFeedback(request, env) {
     { name: '返信先', value: email || '（なし）', inline: true },
     { name: '内容', value: message.slice(0, 1024), inline: false },
   ];
+  if (ticket) fields.push({ name: 'ID', value: `${ticket}${deviceId ? '（アプリ内に返信できます）' : '（旧版アプリ・アプリ内返信不可）'}`, inline: false });
   const env1 = [
     platform && `送信元: ${platform}`,
     appVersion && `バージョン: ${appVersion}`,
@@ -146,12 +174,15 @@ async function handleFeedback(request, env) {
       description: message.length > 1024 ? message.slice(0, 4000) : undefined,
       color: FEEDBACK_TYPES[type].color,
       fields,
-      footer: { text: email ? '⏰ 24時間以内に返信・1週間以内に修正' : '⏰ 1週間以内に修正（返信先なし）' },
+      footer: { text: email ? '⏰ 24時間以内に返信・1週間以内に修正' : ticket && deviceId ? '⏰ 1週間以内に修正（アプリへの返信: この投稿のスレッドか返信で「!reply 本文」）' : '⏰ 1週間以内に修正（返信先なし）' },
       timestamp: new Date().toISOString(),
     }],
     allowed_mentions: { parse: [] },
   };
-  const res = await fetch(env.FEEDBACK_WEBHOOK_URL, {
+  // wait=true で投稿の ID を受け取り、Discord での返信（スレッド・Reply）とフィードバックを結び付ける
+  const hook = new URL(env.FEEDBACK_WEBHOOK_URL);
+  hook.searchParams.set('wait', 'true');
+  const res = await fetch(hook.toString(), {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(payload),
@@ -160,5 +191,79 @@ async function handleFeedback(request, env) {
     console.log('feedback discord error', res.status, (await res.text()).slice(0, 500));
     return feedbackJson({ ok: false, error: 'notify_failed', status: res.status }, 502);
   }
-  return feedbackJson({ ok: true }, 200);
+  if (ticket) {
+    try {
+      const posted = await res.json();
+      if (posted && posted.id) await env.FEEDBACK_DB.prepare('UPDATE feedback SET discord_message_id = ? WHERE id = ?').bind(String(posted.id), ticket).run();
+    } catch (e) {
+      console.log('feedback db update error', String(e).slice(0, 300));
+    }
+  }
+  return feedbackJson(ticket ? { ok: true, ticket } : { ok: true }, 200);
+}
+
+// アプリが返信を取りに来る: GET /api/feedback/replies?device_id=...&app=<slug 任意>
+// 返信が付いたフィードバックだけを新しい順に返す（既読はアプリ側で reply の id を覚えて判定）
+async function handleFeedbackReplies(request, env) {
+  if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: FEEDBACK_CORS });
+  if (request.method !== 'GET') return feedbackJson({ ok: false, error: 'method_not_allowed' }, 405);
+  const url = new URL(request.url);
+  const deviceId = url.searchParams.get('device_id') || '';
+  if (!DEVICE_ID_RE.test(deviceId)) return feedbackJson({ ok: false, error: 'invalid_device_id' }, 400);
+  const app = clip(url.searchParams.get('app'), 60);
+  const ip = request.headers.get('CF-Connecting-IP') || 'unknown';
+  if (overLocalLimit('r:' + ip, 30)) return feedbackJson({ ok: false, error: 'rate_limited' }, 429);
+  if (!env.FEEDBACK_DB) return feedbackJson({ ok: true, items: [] }, 200);
+
+  const q = 'SELECT f.id AS ticket, f.app, f.type, substr(f.message, 1, 300) AS message, f.created_at, r.id AS reply_id, r.body, r.created_at AS reply_at'
+    + ' FROM feedback f JOIN feedback_reply r ON r.feedback_id = f.id WHERE f.device_id = ?' + (app ? ' AND f.app = ?' : '')
+    + ' ORDER BY r.id DESC LIMIT 50';
+  const stmt = env.FEEDBACK_DB.prepare(q);
+  const { results } = await (app ? stmt.bind(deviceId, app) : stmt.bind(deviceId)).all();
+  const byTicket = new Map();
+  for (const row of results) {
+    if (!byTicket.has(row.ticket)) byTicket.set(row.ticket, { ticket: row.ticket, app: row.app, type: row.type, message: row.message, created_at: row.created_at, replies: [] });
+    byTicket.get(row.ticket).replies.unshift({ id: row.reply_id, body: row.body, created_at: row.reply_at });
+  }
+  const items = [...byTicket.values()];
+  const latest = results.length ? results[0].reply_id : 0;
+  return new Response(JSON.stringify({ ok: true, latest_reply_id: latest, items }), {
+    status: 200, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store', ...FEEDBACK_CORS },
+  });
+}
+
+// 開発者の返信を登録する（Mac mini の discord-claude が #💬バグ要望 の「!reply 本文」から呼ぶ）
+// POST /api/feedback/reply  Authorization: Bearer <FEEDBACK_ADMIN_TOKEN>
+// JSON: { ticket | discord_message_id, body, reply_message_id?, action?: 'add'(既定) | 'delete_last' }
+async function handleFeedbackReply(request, env) {
+  if (request.method !== 'POST') return feedbackJson({ ok: false, error: 'method_not_allowed' }, 405);
+  const token = env.FEEDBACK_ADMIN_TOKEN || '';
+  const auth = request.headers.get('Authorization') || '';
+  if (token.length < 32 || auth !== `Bearer ${token}`) return feedbackJson({ ok: false, error: 'unauthorized' }, 401);
+  if (!env.FEEDBACK_DB) return feedbackJson({ ok: false, error: 'not_configured' }, 500);
+  let body;
+  try {
+    body = await request.json();
+  } catch {
+    return feedbackJson({ ok: false, error: 'invalid_json' }, 400);
+  }
+  const ticket = clip(body.ticket, 20).toUpperCase();
+  const msgId = clip(body.discord_message_id, 30);
+  let fb = null;
+  if (TICKET_RE.test(ticket)) fb = await env.FEEDBACK_DB.prepare('SELECT id, device_id, has_email, app FROM feedback WHERE id = ?').bind(ticket).first();
+  if (!fb && /^\d{5,25}$/.test(msgId)) fb = await env.FEEDBACK_DB.prepare('SELECT id, device_id, has_email, app FROM feedback WHERE discord_message_id = ?').bind(msgId).first();
+  if (!fb) return feedbackJson({ ok: false, error: 'not_found' }, 404);
+  const info = { ticket: fb.id, app: fb.app, deliverable: !!fb.device_id, has_email: !!fb.has_email };
+
+  if (body.action === 'delete_last') {
+    const last = await env.FEEDBACK_DB.prepare('SELECT id, body FROM feedback_reply WHERE feedback_id = ? ORDER BY id DESC LIMIT 1').bind(fb.id).first();
+    if (!last) return feedbackJson({ ok: false, error: 'no_reply', ...info }, 404);
+    await env.FEEDBACK_DB.prepare('DELETE FROM feedback_reply WHERE id = ?').bind(last.id).run();
+    return feedbackJson({ ok: true, deleted: last.id, deleted_body: last.body.slice(0, 200), ...info }, 200);
+  }
+  const text = clip(body.body, 2000);
+  if (!text) return feedbackJson({ ok: false, error: 'body_required' }, 400);
+  const r = await env.FEEDBACK_DB.prepare('INSERT INTO feedback_reply (feedback_id, body, discord_message_id, created_at) VALUES (?, ?, ?, ?)')
+    .bind(fb.id, text, clip(body.reply_message_id, 30) || null, Date.now()).run();
+  return feedbackJson({ ok: true, reply_id: r.meta.last_row_id, ...info }, 200);
 }

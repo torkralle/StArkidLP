@@ -7,6 +7,10 @@
     "binding": "ASSETS",
     "run_worker_first": true
   },
+  // フィードバックと開発者の返信（site-worker.js の handleFeedback / handleFeedbackReplies / handleFeedbackReply、表は migrations-feedback/）
+  "d1_databases": [
+    { "binding": "FEEDBACK_DB", "database_name": "st-arkid-feedback", "database_id": "953cb951-f905-4c40-9837-90b756c9c772", "migrations_dir": "migrations-feedback" }
+  ],
   // /api/feedback のレート制限（site-worker.js の handleFeedback）
   "ratelimits": [
     { "name": "FEEDBACK_LIMITER", "namespace_id": "1001", "simple": { "limit": 5, "period": 60 } }
