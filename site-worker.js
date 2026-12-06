@@ -60,6 +60,19 @@ function clip(v, max) {
   return typeof v === 'string' ? v.trim().slice(0, max) : '';
 }
 
+// 予測変換を 1 回タップしただけの短文（「不能」「我」「I'm」「The most」など）は届けない。
+// かな・漢字・ハングルは 1 字 3、ほかの空白以外の文字は 1 と数え、10 未満なら捨てる（アプリの feedback_sheet.dart と同じ規則）
+const FEEDBACK_MIN_WEIGHT = 10;
+const CJK_RE = /[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af\uf900-\ufaff]/;
+export function feedbackWeight(text) {
+  let w = 0;
+  for (const c of text) {
+    if (!c.trim()) continue;
+    w += CJK_RE.test(c) ? 3 : 1;
+  }
+  return w;
+}
+
 async function handleFeedback(request, env) {
   if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: { ...FEEDBACK_CORS, 'X-Feedback-Ready': env.FEEDBACK_WEBHOOK_URL ? '1' : '0' } });
   if (request.method !== 'POST') return feedbackJson({ ok: false, error: 'method_not_allowed' }, 405);
@@ -75,6 +88,11 @@ async function handleFeedback(request, env) {
 
   const message = clip(body.message, 3000);
   if (!message) return feedbackJson({ ok: false, error: 'message_required' }, 400);
+  // 古いアプリには下限が無いので、エラーにせず成功を装って捨てる（審査中のビルドでエラー表示を出さないため）
+  if (feedbackWeight(message) < FEEDBACK_MIN_WEIGHT) {
+    console.log('feedback dropped (too short)', clip(body.app, 60), JSON.stringify(message));
+    return feedbackJson({ ok: true, dropped: 'too_short' }, 200);
+  }
   const email = clip(body.email, 200);
   if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return feedbackJson({ ok: false, error: 'invalid_email' }, 400);
   // Google Play 審査の自動テスト（test@example.com）は成功を装って捨て、#💬バグ要望 へは送らない
