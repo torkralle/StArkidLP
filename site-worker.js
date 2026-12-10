@@ -75,6 +75,25 @@ export function feedbackWeight(text) {
   return w;
 }
 
+// 実ユーザー以外（ストア審査・Firebase Test Lab・開発のテスト送信）を見分けて、Discord で一目で分かるようにする。
+// 送信元の回線（request.cf の ASN・組織名）が Google／Apple 自身のもの、既知の Test Lab の OS ビルド、テストの印のどれかで判定する。
+// 届けること自体は止めない（誤判定でも実ユーザーの声を失わないため）。印と色を変えるだけ
+const GOOGLE_ASNS = new Set([15169, 396982, 36040, 36384, 36492, 43515, 19527, 139070, 139190]);
+const APPLE_ASNS = new Set([714, 6185]);
+const TEST_LAB_OS_RE = /\bQKR1\.191246\.002\b/;
+export const REVIEW_COLOR = 0x95a5a6;
+export function classifyReviewer({ cf, os, message, body }) {
+  const flag = body && (body.is_test === true || body.is_test === 1 || body.is_test === '1' || body.is_test === 'true');
+  if (flag) return { tag: '🤖 [テスト端末]', reason: 'アプリから is_test が送られた' };
+  if (message && message.includes('[テスト送信]')) return { tag: '🤖 [テスト送信]', reason: '本文に [テスト送信]' };
+  const asn = cf && Number(cf.asn);
+  const org = (cf && typeof cf.asOrganization === 'string') ? cf.asOrganization : '';
+  if (GOOGLE_ASNS.has(asn) || /\bgoogle\b/i.test(org)) return { tag: '🤖 [Google審査/TestLab]', reason: `回線が Google（AS${asn || '?'} ${org}）`.trim() };
+  if (APPLE_ASNS.has(asn) || /\bapple\b/i.test(org)) return { tag: '🤖 [Apple審査]', reason: `回線が Apple（AS${asn || '?'} ${org}）`.trim() };
+  if (os && TEST_LAB_OS_RE.test(os)) return { tag: '🤖 [テスト端末]', reason: `既知の Test Lab の OS ビルド（${os}）` };
+  return null;
+}
+
 // 匿名の返信用: アプリが作るランダムな端末 ID と、フィードバックごとの管理用 ID（FB-XXXXXX、紛らわしい 0/O/1/I は使わない）
 const DEVICE_ID_RE = /^[A-Za-z0-9_-]{16,64}$/;
 const TICKET_RE = /^FB-[2-9A-HJ-NP-Z]{6}$/;
@@ -130,7 +149,7 @@ async function handleFeedback(request, env) {
   const ua = clip(body.ua, 300) || clip(request.headers.get('User-Agent'), 300);
   const lang = clip(body.lang, 20);
   const country = request.cf && request.cf.country ? request.cf.country : '';
-  const isTest = message.includes('[テスト送信]');
+  const reviewer = classifyReviewer({ cf: request.cf, os, message, body });
   const deviceId = DEVICE_ID_RE.test(clip(body.device_id, 64)) ? clip(body.device_id, 64) : '';
 
   // D1 に控える（返信の受け取りに使う）。D1 が使えなくても Discord への通知は続ける
@@ -162,17 +181,19 @@ async function handleFeedback(request, env) {
     screen && `画面: ${screen}`,
     lang && `言語: ${lang}`,
     country && `国: ${country}`,
+    request.cf && request.cf.asn && `回線: AS${request.cf.asn}${request.cf.asOrganization ? ' ' + clip(request.cf.asOrganization, 80) : ''}`,
     pageUrl && `URL: ${pageUrl}`,
     ua && `UA: ${ua}`,
   ].filter(Boolean).join('\n');
   if (env1) fields.push({ name: '環境', value: env1.slice(0, 1024), inline: false });
+  if (reviewer) fields.push({ name: '判定', value: `${reviewer.tag} 実ユーザーではない見込み — ${reviewer.reason}`.slice(0, 1024), inline: false });
 
   const payload = {
     username: 'St.Arkid フィードバック',
     embeds: [{
-      title: `${isTest ? '[テスト送信] ' : ''}${FEEDBACK_TYPES[type].label}が届きました — ${appName || app}`,
+      title: `${reviewer ? reviewer.tag + ' ' : ''}${FEEDBACK_TYPES[type].label}が届きました — ${appName || app}`,
       description: message.length > 1024 ? message.slice(0, 4000) : undefined,
-      color: FEEDBACK_TYPES[type].color,
+      color: reviewer ? REVIEW_COLOR : FEEDBACK_TYPES[type].color,
       fields,
       footer: { text: email ? '⏰ 24時間以内に返信・1週間以内に修正' : ticket && deviceId ? '⏰ 1週間以内に修正（アプリへの返信: この投稿のスレッドか返信で「!reply 本文」）' : '⏰ 1週間以内に修正（返信先なし）' },
       timestamp: new Date().toISOString(),
