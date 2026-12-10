@@ -13,3 +13,7 @@ functions/
 site-worker.js
 wrangler.jsonc
 tests/
+*.md
+tmp-*/
+logo-preview.html
+scripts/

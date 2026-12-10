@@ -27,9 +27,19 @@ export default {
       const res = await env.ASSETS.fetch(new Request(url.toString(), request));
       return new Response(res.body, { status: res.status, headers: { 'content-type': 'text/html; charset=utf-8' } });
     }
-    return env.ASSETS.fetch(request);
+    const res = await env.ASSETS.fetch(request);
+    // 中身の薄いページ（Flutter の Web 版・サポート・規約・プライバシー・削除案内など）は検索結果に出さない。
+    // 同じ型のページが大量にあるとサイト全体の評価が薄まり、トップ（社名検索）が落ちるため
+    if (NOINDEX_PATH.test(url.pathname)) {
+      const out = new Response(res.body, res);
+      out.headers.set('X-Robots-Tag', 'noindex, follow');
+      return out;
+    }
+    return res;
   },
 };
+
+const NOINDEX_PATH = /^\/apps\/[^/]+\/app(\/|$)|\/(support|privacy|terms|delete)(\.html)?$|^\/feedback(\/|$)|^\/meishi(\.html)?$|^\/logo-preview(\.html)?$/;
 
 const FEEDBACK_CORS = {
   'Access-Control-Allow-Origin': '*',
