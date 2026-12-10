@@ -37,12 +37,22 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://st.arkid.jp/apps/ai-kakeibo/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://st.arkid.jp/apps/anniday/</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://st.arkid.jp/apps/butaiura/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/cardList/</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.6</priority>
   </url>
@@ -78,6 +88,16 @@
   </url>
   <url>
     <loc>https://st.arkid.jp/apps/game-hitofude/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/gift-draw/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/gomi-no-hi/</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.6</priority>
   </url>
@@ -207,12 +227,27 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://st.arkid.jp/apps/one-line-diary/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://st.arkid.jp/apps/otoate/</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://st.arkid.jp/apps/pillLog/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://st.arkid.jp/apps/platelog/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/posture-reminder/</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.6</priority>
   </url>
@@ -298,6 +333,11 @@
   </url>
   <url>
     <loc>https://st.arkid.jp/apps/woradi/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/yoru-film/</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.6</priority>
   </url>
