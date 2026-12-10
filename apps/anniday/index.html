@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anniday（アニデイ）- 記念日カウント・あと何日・何日目＆マイルストーン｜iPhone・iPad・Android — St.Arkid</title>
+  <meta name="description" content="記念日を「あと○日」「○日目」で数える記念日カウントアプリ。節目（100日・1周年など）を自動計算、当日・前日・1週間前の通知、ホーム画面ウィジェット、写真背景、テーマ、JSONバックアップに対応。登録不要・データは端末内のみ。基本無料。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://st.arkid.jp/apps/anniday/">
+  <meta property="og:title" content="Anniday（アニデイ）- 記念日カウント・あと何日・何日目＆マイルストーン｜iPhone・iPad・Android — St.Arkid">
+  <meta property="og:description" content="記念日を「あと○日」「○日目」で数える記念日カウントアプリ。節目（100日・1周年など）を自動計算、当日・前日・1週間前の通知、ホーム画面ウィジェット、写真背景、テーマ、JSONバックアップに対応。登録不要・データは端末内のみ。基本無料。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://st.arkid.jp/apps/anniday/">
+  <meta property="og:image" content="https://st.arkid.jp/ogp.png">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="St.Arkid">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "@id": "https://st.arkid.jp/apps/anniday/#app",
+      "name": "Anniday",
+      "alternateName": "アニデイ",
+      "description": "記念日を「あと○日」「○日目」で数える記念日カウントアプリ。節目（100日・1周年など）を自動計算、当日・前日・1週間前の通知、ホーム画面ウィジェット、写真背景、テーマ、JSONバックアップに対応。登録不要・データは端末内のみ。基本無料。",
+      "url": "https://st.arkid.jp/apps/anniday/",
+      "image": "https://st.arkid.jp/apps/anniday/icon.webp",
+      "operatingSystem": "iOS, Android",
+      "applicationCategory": "LifestyleApplication",
+      "inLanguage": [
+        "ja",
+        "en",
+        "es",
+        "pt",
+        "de",
+        "ko",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "JPY"
+      },
+      "publisher": {
+        "@id": "https://st.arkid.jp/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "料金はかかりますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "基本無料です。バナー広告が 1 枠表示されます。Premium（自動更新サブスクリプション、7 日間の無料体験つき）に登録すると、広告オフ・プレミアムテーマ・写真背景の明るさ調整が使えます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "データはどこに保存されますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "記念日・写真・設定は端末の中だけに保存し、当社のサーバーには送りません。アカウント登録も不要です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "通知はいつ届きますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "記念日ごとに「当日」「1 日前」「1 週間前」を選べます。通知時刻は設定で変えられます。"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "St.Arkid",
+          "item": "https://st.arkid.jp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "自社アプリ",
+          "item": "https://st.arkid.jp/apps/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Anniday",
+          "item": "https://st.arkid.jp/apps/anniday/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://st.arkid.jp/#organization",
+      "name": "株式会社St.Arkid",
+      "url": "https://st.arkid.jp/"
+    }
+  ]
+}
+  </script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --black: #121212;
+      --gray: #757575;
+      --gray-light: #c7c7c7;
+      --line: rgba(255,255,255,0.08);
+      --card: #1c1c1c;
+      --white: #ffffff;
+      --accent: #2dd4bf;
+      --font-jp: 'Noto Sans JP', 'Yu Gothic UI', 'Yu Gothic', '游ゴシック体', sans-serif;
+      --font-en: 'Jost', sans-serif;
+    }
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: var(--black); color: var(--white); font-family: var(--font-jp); line-height: 1.9; overflow-x: hidden; }
+    a { color: var(--accent); }
+    header { height: 64px; padding: 0 48px; display: flex; align-items: center; border-bottom: 1px solid var(--line); }
+    .header-logo { font-family: var(--font-en); font-size: 20px; font-weight: 500; letter-spacing: 0.08em; color: var(--white); text-decoration: none; }
+    .header-logo span { color: var(--accent); }
+    .header-logo-sub { font-family: var(--font-en); font-size: 11px; letter-spacing: 0.12em; color: var(--gray); margin-left: 10px; text-transform: uppercase; }
+    main { max-width: 760px; margin: 0 auto; padding: 64px 24px 96px; }
+    .eyebrow { font-family: var(--font-en); font-size: 12px; letter-spacing: 0.2em; color: var(--accent); text-transform: uppercase; }
+    h1 { font-size: 28px; font-weight: 700; line-height: 1.5; margin: 8px 0 12px; }
+    .meta, .lead { color: var(--gray-light); font-size: 15px; }
+    h2 { font-size: 18px; font-weight: 700; margin: 48px 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+    p { color: var(--gray-light); font-size: 15px; margin: 8px 0; }
+    ul { color: var(--gray-light); font-size: 15px; padding-left: 1.4em; margin: 8px 0; }
+    details { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; margin: 12px 0; }
+    summary { font-weight: 500; cursor: pointer; }
+    details[open] summary { color: var(--accent); }
+    .contact { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; margin-top: 12px; }
+    footer { border-top: 1px solid var(--line); padding: 40px 48px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+    .footer-logo { font-family: var(--font-en); font-size: 16px; font-weight: 500; letter-spacing: 0.08em; color: var(--gray); text-decoration: none; }
+    .footer-logo span { color: var(--accent); }
+    .footer-nav { display: flex; gap: 24px; flex-wrap: wrap; }
+    .footer-nav a { font-family: var(--font-en); font-size: 12px; letter-spacing: 0.08em; color: var(--gray); text-decoration: none; }
+    .footer-nav a:hover { color: var(--gray-light); }
+    .footer-copy { width: 100%; text-align: center; font-family: var(--font-en); font-size: 11px; color: var(--gray); letter-spacing: 0.05em; padding-top: 24px; }
+    @media (max-width: 768px) {
+      header, footer { padding-left: 16px; padding-right: 16px; }
+      main { padding: 40px 16px 72px; }
+      h1 { font-size: 24px; }
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; color: var(--gray-light); margin: 12px 0; }
+    th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+    th { background: var(--card); color: var(--white); }
+    .table-wrap { overflow-x: auto; }
+    ol { color: var(--gray-light); font-size: 15px; padding-left: 1.6em; margin: 8px 0; }
+    .app-links { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px; }
+    .app-links a, .app-links span { font-size: 13px; border: 1px solid var(--line); border-radius: 999px; padding: 4px 14px; text-decoration: none; }
+    .app-links span { color: var(--gray); }
+  
+    header { justify-content: space-between; }
+    .header-nav a { font-size: 13px; color: var(--gray-light); text-decoration: none; margin-left: 20px; }
+    .header-nav a:hover { color: var(--white); }
+    .crumbs { font-size: 12px; color: var(--gray); margin-bottom: 32px; }
+    .crumbs a { color: var(--gray); text-decoration: none; }
+    .crumbs a:hover { color: var(--gray-light); }
+    .app-hero { display: flex; gap: 20px; align-items: center; }
+    .app-icon { font-size: 44px; width: 80px; height: 80px; flex: none; display: flex; align-items: center; justify-content: center; background: var(--card); border: 1px solid var(--line); border-radius: 20px; }
+    h1 small { display: block; font-size: 15px; font-weight: 400; color: var(--gray-light); margin-top: 4px; }
+    .stores { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 8px; }
+    .store-btn { display: inline-flex; align-items: baseline; gap: 2px; background: var(--white); color: var(--black); text-decoration: none; border-radius: 10px; padding: 10px 18px; font-family: var(--font-en); }
+    .store-btn:hover { opacity: 0.85; }
+    .store-small { font-size: 11px; letter-spacing: 0.04em; }
+    .store-big { font-size: 17px; font-weight: 500; }
+    .store-soon { display: inline-flex; align-items: center; border: 1px solid var(--line); color: var(--gray); border-radius: 10px; padding: 10px 18px; font-size: 14px; }
+    .facts { font-size: 13px; color: var(--gray); margin-top: 8px; }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 16px; }
+    .feature { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+    .feature-icon { font-size: 24px; }
+    .feature h3 { font-size: 16px; font-weight: 700; margin: 8px 0 4px; line-height: 1.5; }
+    .feature p { font-size: 14px; margin: 0; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px; }
+    .tag { font-size: 12px; color: var(--accent); border: 1px solid rgba(45,212,191,0.35); border-radius: 999px; padding: 2px 12px; }
+    .note { font-size: 13px; color: var(--gray); }
+    .others { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px; margin-top: 12px; }
+    .others a { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; color: var(--white); text-decoration: none; font-size: 14px; }
+    .others a:hover { border-color: var(--accent); }
+    .others span { display: block; font-size: 12px; color: var(--gray); }
+    img.app-icon { object-fit: cover; padding: 0; }
+    .stores { align-items: center; }
+    .store-badge { display: inline-block; line-height: 0; }
+    .store-badge img { height: 40px; width: auto; }
+    .store-badge-play img { height: 60px; margin: -10px -10px; }
+    .store-badge:hover { opacity: 0.85; }
+    .shots { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; margin-top: 16px; }
+    .shots img { flex: none; width: 200px; height: auto; border-radius: 16px; border: 1px solid var(--line); scroll-snap-align: start; background: var(--card); }
+    .for-whom li { margin: 4px 0; }
+  
+    .coming { display: inline-block; font-size: 13px; color: var(--gray-light); border: 1px dashed var(--line); border-radius: 8px; padding: 9px 14px; }
+    .notice { margin: 24px 0 0; padding: 14px 18px; border-left: 3px solid var(--accent); background: var(--card); border-radius: 8px; font-size: 14px; }
+</style>
+  <meta name="google-adsense-account" content="ca-pub-1468496302380146">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1468496302380146" crossorigin="anonymous"></script>
+</head>
+<body>
+<header>
+  <a href="../" class="header-logo">St<span>.</span>Arkid<span class="header-logo-sub">/ Apps</span></a>
+  <nav class="header-nav"><a href="../">アプリ一覧</a><a href="support">サポート</a><a href="support#feedback">バグ報告・要望</a></nav>
+</header>
+<main>
+  <nav class="crumbs" aria-label="パンくずリスト"><a href="../../">St.Arkid</a> › <a href="../">自社アプリ</a> › Anniday</nav>
+  <p class="eyebrow">Anniday</p>
+  <div class="app-hero">
+    <img class="app-icon" src="icon.webp" width="80" height="80" alt="Anniday のアプリアイコン">
+    <h1>Anniday（アニデイ）<small>記念日を「あと○日」「○日目」で数える</small></h1>
+  </div>
+  <p class="lead" style="margin-top:20px">「Anniday（アニデイ）」は、大切な記念日を「あと○日」「○日目」で数える記念日カウントアプリです。付き合って○日、結婚記念日、家族や友人の誕生日、ペットのお迎え記念日、推しの記念日などを登録しておくと、100 日・1000 日・1 周年といった節目を自動で数えて、通知とウィジェットでお知らせします。</p>
+  <div class="stores">
+      <span class="coming">App Store / Google Play: 近日公開</span>
+  </div>
+  <p class="facts">状態: 近日公開 ／ 対応: iPhone・iPad・Android ／ 価格: 基本無料（バナー広告あり。Premium サブスクリプションで広告オフ） ／ 言語: 日本語・英語・韓国語・中国語（簡体字・繁体字）・スペイン語・フランス語 ／ 提供: 株式会社St.Arkid</p>
+  <div class="tags"><span class="tag">記念日</span><span class="tag">カウントダウン</span><span class="tag">経過日数</span><span class="tag">マイルストーン</span><span class="tag">ウィジェット</span><span class="tag">通知</span><span class="tag">登録不要</span></div>
+  <p class="notice"><a href="#languages">English・Español・Português・Deutsch・한국어・繁體中文</a></p>
+  <h2>こんな人におすすめ</h2>
+  <ul class="for-whom"><li>付き合って何日目か、結婚して何年かをさっと確認したい恋人・夫婦</li><li>100 日・1000 日・1 周年などの節目を逃さずお祝いしたい人</li><li>家族・友人・ペットの記念日をまとめて管理したい人</li><li>推しのデビュー日や出会った日を数えたい人</li><li>ホーム画面に「あと○日」を置いておきたい人</li><li>アカウント登録なしで、写真も含めて端末の中だけで使いたい人</li></ul>
+  <h2>主な特徴</h2>
+  <div class="features">
+    <div class="feature"><div class="feature-icon">📅</div><h3>あと○日・○日目</h3><p>未来の日付は「あと○日」、過去の日付は「○日目」。毎年くり返す記念日にも対応。1 日目から数えるか、0 日目から数えるかも選べます。</p></div>
+    <div class="feature"><div class="feature-icon">🎉</div><h3>マイルストーン自動計算</h3><p>100 日ごと、ゾロ目、1〜10 周年など節目の日を自動で計算。達成済み・次の節目・今後を一覧できます。</p></div>
+    <div class="feature"><div class="feature-icon">🔔</div><h3>通知</h3><p>記念日ごとに「当日」「前日」「1 週間前」を選べます。通知する時刻は設定で変更できます。</p></div>
+    <div class="feature"><div class="feature-icon">📱</div><h3>ホーム画面ウィジェット</h3><p>アプリを開かなくても、ホーム画面で日数を確認。表示する記念日はウィジェットの設定で選べます。</p></div>
+    <div class="feature"><div class="feature-icon">🗂️</div><h3>カテゴリ・ピン留め・並び替え</h3><p>恋人・家族・友人・ペット・推し・その他に分類。ピン留め、並び替え、絞り込みに対応。画面は勝手に並び替わりません。</p></div>
+    <div class="feature"><div class="feature-icon">🖼️</div><h3>写真背景・テーマ</h3><p>記念日の背景に写真または色を設定。テーマも切り替えられます（ライト／ダーク対応）。</p></div>
+    <div class="feature"><div class="feature-icon">💾</div><h3>JSON バックアップ</h3><p>記念日のデータを JSON ファイルで書き出し・読み込み。機種変更の前に控えておけます。</p></div>
+    <div class="feature"><div class="feature-icon">🔒</div><h3>登録不要・端末内だけ</h3><p>アカウントは不要。記念日も選んだ写真も端末の外へ出しません。7 言語対応。</p></div>
+  </div>
+  <h2>使い方の例</h2>
+  <ul><li>付き合った日を「カテゴリ: 恋人」で登録して、「○日目」と次の節目（あと何日で 1000 日か）を確認する</li><li>結婚記念日を毎年くり返しで登録し、1 週間前と前日に通知してもらう</li><li>ペットのお迎え日を登録して、写真を背景にホーム画面ウィジェットに置く</li><li>一番大事な記念日をピン留めして、ホームの先頭に表示する</li></ul>
+  <h2>料金と広告</h2>
+  <ul><li>基本無料で使えます。一覧画面の下に Google AdMob のバナー広告が 1 枠表示されます（詳細・登録画面には表示しません）。</li><li>任意の自動更新サブスクリプション「Premium」（月額・年額、7 日間の無料体験つき）に登録すると、広告オフ・プレミアムテーマ・写真背景の明るさ調整が使えます。購入・解約・復元は App Store / Google Play で管理します。</li><li>EEA・英国では、広告の同意確認（UMP）を表示します。iPhone・iPad ではトラッキング許可の画面は出さず、非パーソナライズ広告で配信します。</li></ul>
+  <p class="note">通知と、写真（選んだ写真のみ）の利用許可をお願いする場合があります。詳しくは<a href="privacy">プライバシーポリシー</a>をご覧ください。</p>
+  <h2>よくある質問</h2>
+  <details><summary>料金はかかりますか？</summary><p>基本無料です。バナー広告が 1 枠表示されます。Premium（自動更新サブスクリプション、7 日間の無料体験つき）に登録すると、広告オフ・プレミアムテーマ・写真背景の明るさ調整が使えます。価格は購入画面に表示されます。</p></details>
+  <details><summary>アカウント登録は必要ですか？データはどこに保存されますか？</summary><p>アカウント登録は不要です。記念日・写真・設定は端末の中だけに保存し、当社のサーバーには送りません。</p></details>
+  <details><summary>通知はいつ届きますか？</summary><p>記念日ごとに「当日」「1 日前」「1 週間前」のオン・オフを選べます。通知する時刻は設定で変更できます。通知を受け取るには、端末の通知を許可してください。</p></details>
+  <details><summary>写真はどこかに送られますか？</summary><p>いいえ。記念日の背景に使う写真は、写真ライブラリから選んだものだけを使い、端末の外へは出しません。</p></details>
+  <details><summary>機種変更するときはどうすればいいですか？</summary><p>設定から記念日のデータを JSON ファイルで書き出し、新しい端末で読み込んでください。クラウドでの自動同期はありません。</p></details>
+  <details><summary>Premium はどうやって解約しますか？</summary><p>App Store（iPhone・iPad）または Google Play（Android）の購読管理から解約できます。無料体験中に解約すれば課金されません。詳しくは<a href="support">サポート</a>をご覧ください。</p></details>
+  <h2>サポート</h2>
+  <p>使い方や不具合のご連絡は、サポートページをご覧ください。</p>
+  <p><a href="support#feedback">バグ報告・ご要望（24時間以内に返信）</a> ・ <a href="support">サポート・お問い合わせ</a> ・ <a href="privacy">プライバシーポリシー</a> ・ <a href="terms">利用規約</a></p>
+<h2 id="languages">Other languages</h2>
+  <div lang="en" class="contact" style="margin-top:12px"><p><strong>Anniday</strong>（English）<br>A memorial-day counter app by St.Arkid. Register anniversaries and see "days left" or "day N" at a glance (choose whether the first day counts as day 1); milestones such as 100 days, 1,000 days, repeating-number days and yearly anniversaries are calculated automatically. Local notifications on the day, one day before and one week before (you choose the time), Home Screen widgets, categories (partner, family, friends, pets, idol, other), pinning, sorting and filtering, photo or color backgrounds, themes, and JSON backup. 7 languages. No account needed and everything stays on your device, including photos. Free with one Google AdMob banner ad; the optional Premium auto-renewing subscription (7-day free trial, managed in the App Store / Google Play) turns ads off and adds premium themes and photo-brightness adjustment. iPhone, iPad and Android.</p><p>App Store / Google Play: coming soon<br><a href="support">Support & contact</a> ・ <a href="privacy">Privacy policy</a> ・ <a href="terms">Terms of use</a></p></div>
+  <div lang="es" class="contact" style="margin-top:12px"><p><strong>Anniday</strong>（Español）<br>Una app de contador de aniversarios de St.Arkid. Registra tus fechas especiales y mira "faltan N días" o "día N" de un vistazo; los hitos (100 días, 1.000 días, números repetidos, aniversarios anuales) se calculan automáticamente. Notificaciones locales el mismo día, el día anterior y una semana antes, widgets en la pantalla de inicio, categorías, fijar, ordenar, fondo de foto o color, temas y copia de seguridad en JSON. 7 idiomas. Sin cuenta y todo se queda en tu dispositivo, incluidas las fotos. Gratis con un banner de Google AdMob; la suscripción opcional Premium (renovación automática, 7 días de prueba gratuita, gestionada en App Store / Google Play) quita los anuncios y añade temas premium y ajuste del brillo de la foto. iPhone, iPad y Android.</p><p>App Store / Google Play: próximamente<br><a href="support">Soporte y contacto</a> ・ <a href="privacy">Política de privacidad</a> ・ <a href="terms">Términos de uso</a></p></div>
+  <div lang="pt" class="contact" style="margin-top:12px"><p><strong>Anniday</strong>（Português）<br>Um app de contagem de datas especiais da St.Arkid. Cadastre suas datas e veja "faltam N dias" ou "dia N" de relance; marcos (100 dias, 1.000 dias, números repetidos, aniversários anuais) são calculados automaticamente. Notificações locais no dia, na véspera e uma semana antes, widgets na tela inicial, categorias, fixar, ordenar, fundo de foto ou cor, temas e backup em JSON. 7 idiomas. Sem conta e tudo fica no seu dispositivo, inclusive as fotos. Gratuito com um banner do Google AdMob; a assinatura opcional Premium (renovação automática, 7 dias de teste grátis, gerenciada na App Store / Google Play) remove os anúncios e adiciona temas premium e ajuste de brilho da foto. iPhone, iPad e Android.</p><p>App Store / Google Play: em breve<br><a href="support">Suporte e contato</a> ・ <a href="privacy">Política de privacidade</a> ・ <a href="terms">Termos de uso</a></p></div>
+  <div lang="de" class="contact" style="margin-top:12px"><p><strong>Anniday</strong>（Deutsch）<br>Eine Jahrestag-Zähler-App von St.Arkid. Trage besondere Tage ein und sieh auf einen Blick "noch N Tage" oder "Tag N"; Meilensteine (100 Tage, 1.000 Tage, Schnapszahlen, Jahrestage) werden automatisch berechnet. Lokale Benachrichtigungen am Tag selbst, einen Tag und eine Woche vorher, Widgets für den Home-Bildschirm, Kategorien, Anheften, Sortieren, Foto- oder Farbhintergrund, Themes und JSON-Backup. 7 Sprachen. Kein Konto nötig, alles bleibt auf deinem Gerät, auch Fotos. Kostenlos mit einem Google-AdMob-Banner; das optionale Premium-Abo (automatische Verlängerung, 7 Tage kostenlos testen, Verwaltung im App Store / Google Play) schaltet Werbung ab und bietet Premium-Themes und Foto-Helligkeitsregelung. iPhone, iPad und Android.</p><p>App Store / Google Play: bald verfügbar<br><a href="support">Support & Kontakt</a> ・ <a href="privacy">Datenschutzerklärung</a> ・ <a href="terms">Nutzungsbedingungen</a></p></div>
+  <div lang="ko" class="contact" style="margin-top:12px"><p><strong>Anniday</strong>（한국어）<br>St.Arkid의 기념일 카운트 앱. 기념일을 등록하면 "D-N" 또는 "N일째"를 한눈에 확인할 수 있고, 100일·1000일·반복 숫자·주년 같은 기념일 마일스톤을 자동으로 계산합니다. 당일·전날·1주 전 로컬 알림, 홈 화면 위젯, 카테고리, 고정, 정렬, 사진·색상 배경, 테마, JSON 백업을 지원합니다. 7개 언어. 계정 불필요, 사진을 포함한 모든 데이터는 기기에만 저장됩니다. 구글 애드몹 배너 광고 1개가 표시되는 무료 앱이며, 선택 사항인 Premium 자동 갱신 구독(7일 무료 체험, App Store / Google Play에서 관리)으로 광고 제거, 프리미엄 테마, 사진 밝기 조절을 이용할 수 있습니다. iPhone, iPad, Android.</p><p>App Store / Google Play: 곧 출시<br><a href="support">지원 및 문의</a> ・ <a href="privacy">개인정보 처리방침</a> ・ <a href="terms">이용약관</a></p></div>
+  <div lang="zh-Hant" class="contact" style="margin-top:12px"><p><strong>Anniday</strong>（繁體中文）<br>St.Arkid 的紀念日倒數計日應用程式。登錄紀念日後，一眼就能看到「還有 N 天」或「第 N 天」，100 天、1000 天、重複數字與週年等里程碑會自動計算。支援當天、前一天、一週前的本機通知、主畫面小工具、分類、釘選、排序、照片或顏色背景、主題與 JSON 備份。支援 7 種語言。無需帳號，包含照片在內的所有資料僅儲存在裝置中。免費使用，顯示 1 個 Google AdMob 橫幅廣告；可選的 Premium 自動續訂訂閱（7 天免費試用，於 App Store / Google Play 管理）可關閉廣告，並提供進階主題與照片亮度調整。支援 iPhone、iPad 與 Android。</p><p>App Store / Google Play：即將推出<br><a href="support">支援與聯絡</a> ・ <a href="privacy">隱私權政策</a> ・ <a href="terms">使用條款</a></p></div>
+
+  <h2>St.Arkid のほかのアプリ</h2>
+  <div class="others">
+    <a href="../toride/">とりで陣取り<span>6×6 の盤で砦を建てて奪い合う</span></a>
+    <a href="../futari-mahjong/">サシ麻雀<span>CPU と 1 対 1 の 2 人麻雀</span></a>
+    <a href="../platelog/">PlateLog<span>撮るだけでカロリーとPFCを推定</span></a>
+    <a href="../ippon-board/">大喜利IPPON!<span>みんなのスマホで大喜利を審査</span></a>
+    <a href="../temoto-crm/">てもとCRM<span>ノーコードで作る、手元の顧客管理</span></a>
+    <a href="../komemi/">Comemi<span>機内でもコメントと一緒に動画を</span></a>
+    <a href="../dopagaki/">歩いてドパガキ<span>歩いた分だけスマホが使えるアプリ制限</span></a>
+    <a href="../mechanic-exam/">整備士3級 合格ドリル<span>三級自動車整備士（総合）の学科対策</span></a>
+    <a href="../ad-alarm/">強制起床 - 広告を見ないと止まらない目覚まし<span>動画を1本見るまで鳴り続ける二度寝防止アラーム</span></a>
+    <a href="../shuchu/">集中。<span>気が散るアプリをブロックして集中</span></a>
+    <a href="../kyotecount/">共テカウント<span>共通テストまでの残り日数と勉強法</span></a>
+    <a href="../medical-wordbook/">医療英単語<span>医療系の英単語を効率よく学ぶ</span></a>
+    <a href="../woradi/">WORaDi<span>単語帳 × AI</span></a>
+    <a href="../offline-eigo/">オフライン英語<span>機内でも使える端末内AIの英会話</span></a>
+    <a href="../silent-camera/">板書ノート<span>授業ごとに自動でノート整理・Face ID保護</span></a>
+    <a href="../interval/">インターバル。<span>筋トレ・HIIT・タバタ用タイマー</span></a>
+    <a href="../nemurimix/">ねむりミックス<span>睡眠音を重ねて、やさしく起きる</span></a>
+    <a href="../menkyoGakka/">普通免許 学科ドリル<span>仮免・本免の学科を○×で対策</span></a>
+    <a href="../kikenbutsuOtsu4/">危険物乙4 合格ドリル<span>乙4の3科目155問を演習・模試</span></a>
+    <a href="../kanjiDrill/">漢字ドリル<span>級別4択で毎日練習できる漢字ドリル</span></a>
+    <a href="../fp3Drill/">FP3級 合格ドリル<span>3級FP学科を一問一答と模試で対策</span></a>
+    <a href="../takkenDrill/">宅建 一問一答ドリル<span>○×で覚える宅建士の試験対策</span></a>
+    <a href="../tourokuHanbaisha/">登録販売者 試験ドリル<span>登録販売者試験の対策・模試・復習</span></a>
+    <a href="../carquiz/">クルマ通検定<span>車好きのための7ジャンル318問クイズ</span></a>
+    <a href="../otoate/">イントロQ<span>出だし数秒で当てる早押し音楽クイズ</span></a>
+    <a href="../daihon/">ダイホン<span>台本を読み上げて台詞を覚える</span></a>
+    <a href="../study-dopagaki/">勉強してドパガキ<span>勉強するまでSNSも動画も開けない</span></a>
+    <a href="../wait/">待った。<span>衝動買いを冷却期間で防ぐ</span></a>
+    <a href="../urge-surf/">ひと呼吸。<span>衝動を波のようにやり過ごす</span></a>
+    <a href="../igakuAnki/">医学 暗記ドリル<span>解剖学・生理学の4択一問一答</span></a>
+    <a href="../kangoKokushi/">看護師国試 一問一答ドリル<span>看護師国試を4択の一問一答で</span></a>
+    <a href="../eitangoDrill/">英単語ドリル<span>英単語を4択で覚える。復習つき</span></a>
+    <a href="../todofukenKokki/">都道府県・国旗クイズ<span>県庁所在地・名産・国旗・首都を4択で</span></a>
+    <a href="../kuku-keisan/">九九・計算ドリル<span>小学1〜3年の九九・たし算・ひき算</span></a>
+    <a href="../retro-desk/">レトロデスク<span>ドット風ポモドーロで集中、置き時計にも</span></a>
+    <a href="../rekishiGoro/">歴史の年号 語呂合わせ<span>日本史・世界史の年号を語呂で暗記</span></a>
+  </div>
+</main>
+<footer>
+  <a href="../../" class="footer-logo">St<span>.</span>Arkid</a>
+  <nav class="footer-nav" aria-label="フッターナビゲーション">
+    <a href="support">サポート・お問い合わせ</a> <a href="privacy">プライバシーポリシー</a> <a href="terms">利用規約</a>
+    <a href="../">アプリ一覧</a>
+    <a href="../../">トップへ戻る</a>
+  </nav>
+  <div class="footer-copy">© 2026 St.Arkid. All rights reserved.</div>
+</footer>
+</body>
+</html>
