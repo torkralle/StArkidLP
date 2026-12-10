@@ -1,5 +1,5 @@
 // 自動生成（gen_sw.py）。手で直さない。
-const VERSION = '6693391018e9-cjk1';
+const VERSION = 'dc65db4b6ae1';
 const CACHE = 'pwa-' + VERSION;
 const CDN_CACHE = 'pwa-cdn';
 const FILES = ["./", "assets/AssetManifest.bin", "assets/AssetManifest.bin.json", "assets/FontManifest.json", "assets/NOTICES", "assets/assets/alarm/beep.wav", "assets/assets/alarm/birds.wav", "assets/assets/alarm/chime.wav", "assets/assets/alarm/marimba.wav", "assets/assets/sounds/brown.wav", "assets/assets/sounds/crickets.wav", "assets/assets/sounds/deepsea.wav", "assets/assets/sounds/fan.wav", "assets/assets/sounds/fire.wav", "assets/assets/sounds/heartbeat.wav", "assets/assets/sounds/pink.wav", "assets/assets/sounds/rain.wav", "assets/assets/sounds/river.wav", "assets/assets/sounds/thunder.wav", "assets/assets/sounds/waves.wav", "assets/assets/sounds/white.wav", "assets/assets/sounds/wind.wav", "assets/fonts/MaterialIcons-Regular.otf", "assets/packages/cupertino_icons/assets/CupertinoIcons.ttf", "assets/shaders/ink_sparkle.frag", "assets/shaders/stretch_effect.frag", "favicon.png", "flutter.js", "flutter_bootstrap.js", "icons/Icon-192.png", "icons/Icon-512.png", "icons/Icon-maskable-192.png", "icons/Icon-maskable-512.png", "index.html", "main.dart.js", "manifest.json", "version.json"];
