@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://st.arkid.jp/apps/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -42,13 +42,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://st.arkid.jp/apps/anniday/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <loc>https://st.arkid.jp/apps/anger-log/</loc>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://st.arkid.jp/apps/fridgeInventory/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <loc>https://st.arkid.jp/apps/anniday/</loc>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -83,6 +83,11 @@
   </url>
   <url>
     <loc>https://st.arkid.jp/apps/fp3Drill/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/fridgeInventory/</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.6</priority>
   </url>
@@ -153,7 +158,7 @@
   </url>
   <url>
     <loc>https://st.arkid.jp/apps/kanji-fusion/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -292,6 +297,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://st.arkid.jp/apps/subscription-tracker/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://st.arkid.jp/apps/takkenDrill/</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.6</priority>
@@ -345,5 +355,10 @@
     <loc>https://st.arkid.jp/apps/yoru-film/</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/theater-practice</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.5</priority>
   </url>
 </urlset>
