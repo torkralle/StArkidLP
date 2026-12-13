@@ -17,3 +17,4 @@ tests/
 tmp-*/
 logo-preview.html
 scripts/
+worker-lib/

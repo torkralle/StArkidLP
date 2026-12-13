@@ -1,0 +1,368 @@
+{
+ "ad-alarm": {
+  "project": "starkid-push-1",
+  "kids": false,
+  "android": true
+ },
+ "ai-kakeibo": {
+  "project": "starkid-push-1",
+  "kids": false,
+  "android": true
+ },
+ "anger-log": {
+  "project": "starkid-push-1",
+  "kids": false,
+  "android": true
+ },
+ "anniday": {
+  "project": "starkid-push-1",
+  "kids": false,
+  "android": true
+ },
+ "butaiura": {
+  "project": "starkid-push-1",
+  "kids": false,
+  "android": true
+ },
+ "cardList": {
+  "project": "starkid-push-1",
+  "kids": false,
+  "android": true
+ },
+ "carquiz": {
+  "project": "starkid-push-1",
+  "kids": false,
+  "android": true
+ },
+ "daihon": {
+  "project": "starkid-push-1",
+  "kids": false,
+  "android": true
+ },
+ "dayvoice": {
+  "project": "starkid-push-1",
+  "kids": false,
+  "android": false
+ },
+ "dopagaki": {
+  "project": "starkid-push-1",
+  "kids": false,
+  "android": false
+ },
+ "eitango": {
+  "project": "starkid-push-1",
+  "kids": false,
+  "android": true
+ },
+ "fiveAmShift": {
+  "project": "starkid-push-1",
+  "kids": false,
+  "android": true,
+  "aliases": [
+   "five-am-shift"
+  ]
+ },
+ "fp3": {
+  "project": "starkid-push-1",
+  "kids": false,
+  "android": true
+ },
+ "fridge-inventory": {
+  "project": "starkid-push-1",
+  "kids": false,
+  "android": true
+ },
+ "futari-mahjong": {
+  "project": "starkid-push-2",
+  "kids": false,
+  "android": true
+ },
+ "game-hitofude": {
+  "project": "starkid-push-2",
+  "kids": false,
+  "android": true
+ },
+ "gift-draw": {
+  "project": "starkid-push-2",
+  "kids": false,
+  "android": true
+ },
+ "gomi-no-hi": {
+  "project": "starkid-push-2",
+  "kids": false,
+  "android": true
+ },
+ "gozakura": {
+  "project": "starkid-push-2",
+  "kids": false,
+  "android": true
+ },
+ "hisho": {
+  "project": "starkid-push-2",
+  "kids": false,
+  "android": true
+ },
+ "idle-lab": {
+  "project": "starkid-push-2",
+  "kids": false,
+  "android": true
+ },
+ "igaku": {
+  "project": "starkid-push-2",
+  "kids": false,
+  "android": true
+ },
+ "interval": {
+  "project": "starkid-push-2",
+  "kids": false,
+  "android": true
+ },
+ "ippon-board": {
+  "project": "starkid-push-2",
+  "kids": false,
+  "android": true
+ },
+ "iryo": {
+  "project": "starkid-push-2",
+  "kids": false,
+  "android": true
+ },
+ "it": {
+  "project": "starkid-push-2",
+  "kids": false,
+  "android": true
+ },
+ "kaigo": {
+  "project": "starkid-push-2",
+  "kids": false,
+  "android": true
+ },
+ "kango": {
+  "project": "starkid-push-3",
+  "kids": false,
+  "android": true
+ },
+ "kanji": {
+  "project": "starkid-push-3",
+  "kids": false,
+  "android": true
+ },
+ "kanji-fusion": {
+  "project": "starkid-push-3",
+  "kids": false,
+  "android": true
+ },
+ "kikenbutsu": {
+  "project": "starkid-push-3",
+  "kids": false,
+  "android": true
+ },
+ "komemi": {
+  "project": "starkid-push-3",
+  "kids": false,
+  "android": true
+ },
+ "kotowazaKids": {
+  "project": null,
+  "kids": true,
+  "android": true
+ },
+ "kuku-keisan": {
+  "project": null,
+  "kids": true,
+  "android": true
+ },
+ "kyotecount": {
+  "project": "starkid-push-3",
+  "kids": false,
+  "android": true
+ },
+ "kyotsuScore": {
+  "project": "starkid-push-3",
+  "kids": false,
+  "android": true
+ },
+ "mechanic-exam": {
+  "project": "starkid-push-3",
+  "kids": false,
+  "android": true
+ },
+ "medInterview": {
+  "project": "starkid-push-3",
+  "kids": false,
+  "android": true
+ },
+ "medical-wordbook": {
+  "project": "starkid-push-3",
+  "kids": false,
+  "android": true
+ },
+ "menkyo": {
+  "project": "starkid-push-3",
+  "kids": false,
+  "android": true
+ },
+ "nandoku": {
+  "project": "starkid-push-3",
+  "kids": false,
+  "android": true
+ },
+ "nanikiru": {
+  "project": "starkid-push-3",
+  "kids": false,
+  "android": true
+ },
+ "nemurimix": {
+  "project": "starkid-push-4",
+  "kids": false,
+  "android": true,
+  "aliases": [
+   "sleep-sound"
+  ]
+ },
+ "offline-eigo": {
+  "project": "starkid-push-4",
+  "kids": false,
+  "android": true
+ },
+ "one-line-diary": {
+  "project": "starkid-push-4",
+  "kids": false,
+  "android": true
+ },
+ "otoate": {
+  "project": "starkid-push-4",
+  "kids": false,
+  "android": true
+ },
+ "pillLog": {
+  "project": "starkid-push-4",
+  "kids": false,
+  "android": true
+ },
+ "platelog": {
+  "project": "starkid-push-4",
+  "kids": false,
+  "android": true
+ },
+ "pocket-lifelog": {
+  "project": "starkid-push-1",
+  "kids": false,
+  "android": false
+ },
+ "posture-reminder": {
+  "project": "starkid-push-4",
+  "kids": false,
+  "android": true
+ },
+ "quitSmoke": {
+  "project": "starkid-push-4",
+  "kids": false,
+  "android": true
+ },
+ "rekishi": {
+  "project": "starkid-push-4",
+  "kids": false,
+  "android": true
+ },
+ "retrodesk": {
+  "project": "starkid-push-4",
+  "kids": false,
+  "android": true,
+  "aliases": [
+   "retro-desk"
+  ]
+ },
+ "shoronbun": {
+  "project": "starkid-push-4",
+  "kids": false,
+  "android": true
+ },
+ "shuchu": {
+  "project": "starkid-push-2",
+  "kids": false,
+  "android": false
+ },
+ "silent-camera": {
+  "project": "starkid-push-3",
+  "kids": false,
+  "android": false
+ },
+ "soramiru": {
+  "project": "starkid-push-4",
+  "kids": false,
+  "android": true
+ },
+ "study-dopagaki": {
+  "project": "starkid-push-4",
+  "kids": false,
+  "android": false
+ },
+ "subscription-tracker": {
+  "project": "starkid-push-4",
+  "kids": false,
+  "android": true
+ },
+ "takken": {
+  "project": "starkid-push-5",
+  "kids": false,
+  "android": true
+ },
+ "temoto-crm": {
+  "project": "starkid-push-5",
+  "kids": false,
+  "android": true
+ },
+ "todofuken": {
+  "project": null,
+  "kids": true,
+  "android": true
+ },
+ "toride": {
+  "project": "starkid-push-5",
+  "kids": false,
+  "android": true
+ },
+ "touroku": {
+  "project": "starkid-push-5",
+  "kids": false,
+  "android": true
+ },
+ "typing-run": {
+  "project": "starkid-push-5",
+  "kids": false,
+  "android": true
+ },
+ "urge-surf": {
+  "project": "starkid-push-5",
+  "kids": false,
+  "android": true
+ },
+ "wait": {
+  "project": "starkid-push-5",
+  "kids": false,
+  "android": true
+ },
+ "wobble-tower": {
+  "project": "starkid-push-5",
+  "kids": false,
+  "android": true,
+  "aliases": [
+   "stack-tower"
+  ]
+ },
+ "woradi": {
+  "project": "starkid-push-5",
+  "kids": false,
+  "android": true
+ },
+ "yoru-film": {
+  "project": "starkid-push-5",
+  "kids": false,
+  "android": true,
+  "aliases": [
+   "yorufilm",
+   "night-film-cam"
+  ]
+ }
+}

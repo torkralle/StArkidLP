@@ -1,3 +1,5 @@
+import { handlePushRegister, handlePushUnregister, handlePushSend, pushFeedbackReply } from './worker-lib/push.js';
+
 // st.arkid.jp の静的配信の前段。http を https へ 301 し（正規 URL を 1 つに絞る）、それ以外は静的ファイルを返す
 export default {
   async fetch(request, env) {
@@ -6,6 +8,14 @@ export default {
     if (url.pathname === '/api/feedback') return handleFeedback(request, env);
     if (url.pathname === '/api/feedback/replies') return handleFeedbackReplies(request, env);
     if (url.pathname === '/api/feedback/reply') return handleFeedbackReply(request, env);
+    // プッシュ通知（worker-lib/push.js）。register は同じ IP から 1 分 30 回まで
+    if (url.pathname === '/api/push/register' || url.pathname === '/api/push/unregister') {
+      const ip = request.headers.get('CF-Connecting-IP') || '';
+      const limited = env.PUSH_LIMITER ? !(await env.PUSH_LIMITER.limit({ key: ip })).success : overLocalLimit('push:' + ip, 30);
+      if (limited) return new Response('{"ok":false,"error":"rate_limited"}', { status: 429, headers: { 'Content-Type': 'application/json' } });
+      return url.pathname.endsWith('/register') ? handlePushRegister(request, env) : handlePushUnregister(request, env);
+    }
+    if (url.pathname === '/api/push/send') return handlePushSend(request, env);
     if (url.protocol === 'http:') {
       url.protocol = 'https:';
       return Response.redirect(url.toString(), 301);
@@ -329,8 +339,8 @@ async function handleFeedbackReply(request, env) {
   const ticket = clip(body.ticket, 20).toUpperCase();
   const msgId = clip(body.discord_message_id, 30);
   let fb = null;
-  if (TICKET_RE.test(ticket)) fb = await env.FEEDBACK_DB.prepare('SELECT id, device_id, has_email, app FROM feedback WHERE id = ?').bind(ticket).first();
-  if (!fb && /^\d{5,25}$/.test(msgId)) fb = await env.FEEDBACK_DB.prepare('SELECT id, device_id, has_email, app FROM feedback WHERE discord_message_id = ?').bind(msgId).first();
+  if (TICKET_RE.test(ticket)) fb = await env.FEEDBACK_DB.prepare('SELECT id, device_id, has_email, app, lang FROM feedback WHERE id = ?').bind(ticket).first();
+  if (!fb && /^\d{5,25}$/.test(msgId)) fb = await env.FEEDBACK_DB.prepare('SELECT id, device_id, has_email, app, lang FROM feedback WHERE discord_message_id = ?').bind(msgId).first();
   if (!fb) return feedbackJson({ ok: false, error: 'not_found' }, 404);
   const info = { ticket: fb.id, app: fb.app, deliverable: !!fb.device_id, has_email: !!fb.has_email };
 
@@ -344,5 +354,7 @@ async function handleFeedbackReply(request, env) {
   if (!text) return feedbackJson({ ok: false, error: 'body_required' }, 400);
   const r = await env.FEEDBACK_DB.prepare('INSERT INTO feedback_reply (feedback_id, body, discord_message_id, created_at) VALUES (?, ?, ?, ?)')
     .bind(fb.id, text, clip(body.reply_message_id, 30) || null, Date.now()).run();
-  return feedbackJson({ ok: true, reply_id: r.meta.last_row_id, ...info }, 200);
+  // 返信をプッシュでも知らせる（通知 OFF・旧版は false。discord-claude は 🔔／🔕 を出し分ける）
+  const pushed = await pushFeedbackReply(env, fb, text);
+  return feedbackJson({ ok: true, reply_id: r.meta.last_row_id, pushed, ...info }, 200);
 }
