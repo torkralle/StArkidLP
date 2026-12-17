@@ -33676,7 +33676,7 @@ _.w=f
 _.a=g},
 aPs(a,b,c,d,e){return new A.Oe(d,c,b,a,e)},
 b1L(a){var s=A.q6(1,a,B.Z,!0)
-return"https://www.amazon.co.jp/s?k="+s+"&tag=starkidapps-22"},
+return"https://www.amazon.co.jp/s?k="+s+"&tag=starkid-web-22"},
 Oe:function Oe(a,b,c,d,e){var _=this
 _.a=a
 _.b=b

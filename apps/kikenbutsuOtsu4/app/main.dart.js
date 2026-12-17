@@ -119781,7 +119781,7 @@ if(n!=null)B.b.F(o,A.b([B.j_,A.ad(n,r,r,r,q.Q,r,r)],p))
 return A.k1(r,A.cA(o,B.b9,r,B.w,B.F),r,s.f,B.co)}}
 A.S7.prototype={}
 A.CB.prototype={
-L(a){var s,r,q,p,o,n,m,l,k,j,i,h=null,g="https://www.amazon.co.jp/s?k=",f="&tag=starkidapps-22",e=A.Q(a),d=t.J,c=A.af(a,B.l,d)
+L(a){var s,r,q,p,o,n,m,l,k,j,i,h=null,g="https://www.amazon.co.jp/s?k=",f="&tag=starkid-web-22",e=A.Q(a),d=t.J,c=A.af(a,B.l,d)
 c.toString
 c=A.hV(h,h,h,!0,!0,h,h,1,h,h,h,!1,h,!1,h,h,h,h,!0,h,h,h,h,h,A.ad(c.gpW(),h,h,h,h,h,h),h,h,h,1,h,!0)
 s=t.p

@@ -116111,7 +116111,7 @@ if(n!=null)B.b.N(o,A.b([B.lD,A.ac(n,r,r,r,q.Q,r,r)],p))
 return A.jj(r,A.cy(o,B.b9,B.u,B.E),r,s.f,B.ct)}}
 A.Dj.prototype={}
 A.A5.prototype={
-K(a2){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c=null,b="https://www.amazon.co.jp/s?k=",a="&tag=starkidapps-22",a0=A.T(a2),a1=A.cl(a2,B.aU,t.c)
+K(a2){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c=null,b="https://www.amazon.co.jp/s?k=",a="&tag=starkid-web-22",a0=A.T(a2),a1=A.cl(a2,B.aU,t.c)
 a1.toString
 s=A.hn(c,c,c,!0,!0,c,c,1,c,c,c,!1,c,!1,c,c,c,c,!0,c,c,c,c,c,A.ac(a1.goK(),c,c,c,c,c,c),c,c,c,1,c,!0)
 r=t.p

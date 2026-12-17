@@ -32682,7 +32682,7 @@ Zx:function Zx(a){this.a=a},
 asa:function asa(a){this.a=a},
 b7B(a,b,c,d,e){return new A.adS(d,c,b,a,e)},
 b7R(a){var s=A.rc(1,a,B.a0,!0)
-return"https://www.amazon.co.jp/s?k="+s+"&tag=starkidapps-22"},
+return"https://www.amazon.co.jp/s?k="+s+"&tag=starkid-web-22"},
 adS:function adS(a,b,c,d,e){var _=this
 _.a=a
 _.b=b

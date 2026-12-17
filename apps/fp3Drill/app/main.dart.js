@@ -30438,7 +30438,7 @@ _.w=f
 _.a=g},
 b7l(a,b,c,d,e){return new A.ae2(d,c,b,a,e)},
 b7B(a){var s=A.rb(1,a,B.Z,!0)
-return"https://www.amazon.co.jp/s?k="+s+"&tag=starkidapps-22"},
+return"https://www.amazon.co.jp/s?k="+s+"&tag=starkid-web-22"},
 ae2:function ae2(a,b,c,d,e){var _=this
 _.a=a
 _.b=b

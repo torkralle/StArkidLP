@@ -113136,7 +113136,7 @@ if(n!=null)B.b.N(o,A.b([B.lD,A.ab(n,r,r,r,q.Q,r,r)],p))
 return A.iD(r,A.cu(o,B.b0,B.t,B.D),r,s.f,B.ce)}}
 A.Dt.prototype={}
 A.Aa.prototype={
-K(a3){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b=null,a="https://www.amazon.co.jp/s?k=",a0="&tag=starkidapps-22",a1=A.U(a3),a2=A.ck(a3,B.aU,t.J)
+K(a3){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b=null,a="https://www.amazon.co.jp/s?k=",a0="&tag=starkid-web-22",a1=A.U(a3),a2=A.ck(a3,B.aU,t.J)
 a2.toString
 s=A.hn(b,b,b,!0,!0,b,b,1,b,b,b,!1,b,!1,b,b,b,b,!0,b,b,b,b,b,A.ab(a2.goJ(),b,b,b,b,b,b),b,b,b,1,b,!0)
 r=t.p
