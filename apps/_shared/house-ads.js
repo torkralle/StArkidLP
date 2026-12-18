@@ -4,7 +4,7 @@
  *       出すのは 1 日 1 回まで。× で閉じたら 7 日出さない。いま開いているアプリ自身は出さない。
  *       iPhone/iPad は App Store、Android は Google Play、それ以外は両方のボタン。Android に無いアプリは Android で出さない。
  * 止め方: window.SK_HOUSE_ADS_OFF = true、または ?skads=off。確認用: ?skads=now（待たずに出す・回数制限なし）、&skos=ios|android|other、&sklang=ja|en
- * 文言の注意: 「広告なし」「課金なし」「完全無料」など料金・広告の有無には触れない。
+ * 文言の注意: 料金・広告の有無には触れない。
  */
 (function () {
   'use strict';
