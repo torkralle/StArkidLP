@@ -43,11 +43,20 @@ export default {
     if (NOINDEX_PATH.test(url.pathname)) {
       const out = new Response(res.body, res);
       out.headers.set('X-Robots-Tag', 'noindex, follow');
+      // Web 版（/apps/<slug>/app/）の HTML に自社アプリ紹介カードを差し込む（apps/_shared/house-ads.js、止めるときは HOUSE_ADS を false に）
+      if (HOUSE_ADS && APP_PWA_PATH.test(url.pathname) && (out.headers.get('content-type') || '').includes('text/html')) {
+        return new HTMLRewriter().on('body', {
+          element(el) { el.append('<script src="/apps/_shared/house-ads.js" defer></script>', { html: true }); },
+        }).transform(out);
+      }
       return out;
     }
     return res;
   },
 };
+
+const HOUSE_ADS = true;
+const APP_PWA_PATH = /^\/apps\/[^/]+\/app(\/|\/index\.html)?$/;
 
 const NOINDEX_PATH = /^\/apps\/[^/]+\/app(\/|$)|\/(support|privacy|terms|delete)(\.html)?$|^\/feedback(\/|$)|^\/meishi(\.html)?$|^\/logo-preview(\.html)?$/;
 
