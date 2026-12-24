@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """sitemap.xml を作り直す（中身のあるページだけ）。
 
-載せるのは トップ・会社概要・事業ページ・アプリ一覧・各アプリの紹介ページ（apps/<名前>/index.html）だけ。
+載せるのは トップ・会社概要・事業ページ・アプリ一覧・各アプリの紹介ページ（apps/<名前>/index.html）・学習ガイド（apps/guide/<分野>/）だけ。
 Web 版（apps/*/app/）・サポート・利用規約・プライバシー・削除案内・フィードバックは載せない
 （site-worker.js の NOINDEX_PATH で noindex にしている）。アプリを足したらこれを流し直す。
 使い方: python3 scripts/gen-sitemap.py
@@ -24,6 +24,9 @@ def lastmod(path):
 entries = [(p, pr, ROOT / p / 'index.html') for p, pr in FIXED]
 for f in sorted((ROOT / 'apps').glob('*/index.html')):
     entries.append((f'apps/{f.parent.name}/', '0.6', f))
+for f in sorted((ROOT / 'apps/guide').glob('*/index.html')):
+    entries.append((f'apps/guide/{f.parent.name}/', '0.6', f))
+entries.append(('apps/theater-practice', '0.6', ROOT / 'apps/theater-practice.html'))
 
 lines = ['<?xml version="1.0" encoding="UTF-8"?>',
          '<!-- scripts/gen-sitemap.py で生成。中身のあるページだけ載せる（手で行を足さない） -->',
