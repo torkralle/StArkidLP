@@ -10,3 +10,4 @@ Allow: /ads.txt
 Disallow: /
 
 Sitemap: https://st.arkid.jp/sitemap.xml
+Sitemap: https://st.arkid.jp/sitemap-en.xml
