@@ -1,0 +1,25 @@
+{
+ "updated": "2026-12-25",
+ "apps": {
+  "interval-timer": {"name": "Interval Timer – HIIT & Tabata", "short": "Interval Timer", "bundle": "intervalTimer", "ios": 6838606337, "play": "com.st.arkid.intervalTimer", "cat": "HealthApplication", "ja": "apps/interval/", "tag": "Work and rest countdowns for HIIT, Tabata and strength training"},
+  "shuchu-app-blocker": {"name": "Shuchu - Focus & App Blocker", "short": "Shuchu", "bundle": "focusblock", "ios": 6824512751, "play": "com.starkid.focusblock", "cat": "ProductivityApplication", "ja": "apps/shuchu/", "tag": "Block distracting apps and websites now, on a schedule or after a daily limit"},
+  "retro-desk": {"name": "Retro Desk: Clock & Pomodoro", "short": "Retro Desk", "bundle": "retrodesk", "ios": 6842368542, "play": "com.st.arkid.retrodesk", "cat": "ProductivityApplication", "ja": "apps/retro-desk/", "tag": "A desk clock, Pomodoro timer and sticky notes in an old-school computer window"},
+  "step-unlock": {"name": "Step Unlock: Screen Time Limit", "short": "Step Unlock", "bundle": "stepscreentime", "ios": 6833058321, "play": null, "cat": "HealthApplication", "ja": "apps/dopagaki/", "tag": "Earn screen time by walking"},
+  "one-line-a-day": {"name": "One Line a Day: Daily Diary", "short": "One Line a Day", "bundle": "oneLineDiary", "ios": 6839120225, "play": "com.st.arkid.oneLineDiary", "cat": "LifestyleApplication", "ja": "apps/one-line-diary/", "tag": "A diary where you write just one line a day"},
+  "dayvoice": {"name": "DayVoice - AI Lifelog", "short": "DayVoice", "bundle": "dayvoice", "ios": 6846430495, "play": null, "cat": "LifestyleApplication", "ja": null, "tag": "Record your day and turn it into a searchable lifelog, transcribed on your iPhone"},
+  "tip-jar-log": {"name": "Tip Jar Log", "short": "Tip Jar Log", "bundle": "tipjarlog", "ios": 6848940080, "play": null, "cat": "FinanceApplication", "ja": null, "tag": "Log tips by shift and see your real hourly rate"},
+  "shifts-and-pay": {"name": "Shifts & Pay", "short": "Shifts & Pay", "bundle": "shiftboard", "ios": 6848940769, "play": "com.st.arkid.shiftboard", "cat": "BusinessApplication", "ja": null, "tag": "Plan day, late and night shifts and estimate your pay"},
+  "real-hourly-for-delivery": {"name": "Real Hourly for Delivery", "short": "Real Hourly", "bundle": "gignet", "ios": 6848940556, "play": "com.st.arkid.gignet", "cat": "FinanceApplication", "ja": null, "tag": "Your delivery hourly rate after fuel and upkeep, plus a mileage log"},
+  "night-film-camera": {"name": "Night Film Camera: Retro Cam", "short": "Night Film Camera", "bundle": "yorufilm", "ios": 6842360939, "play": "com.st.arkid.yorufilm", "cat": "MultimediaApplication", "ja": "apps/yoru-film/", "tag": "Shoot a roll at night, see it developed the next morning"},
+  "board-notes": {"name": "Board Notes: Lecture Scanner", "short": "Board Notes", "bundle": "silentCamera", "ios": 6832873286, "play": null, "cat": "EducationalApplication", "ja": "apps/silent-camera/", "tag": "Photograph slides and whiteboards, straightened and sorted by class"},
+  "wait-impulse-buying": {"name": "Wait. Impulse Buying Blocker", "short": "Wait.", "bundle": "impulseCooldown", "ios": 6838607352, "play": "com.st.arkid.impulseCooldown", "cat": "FinanceApplication", "ja": "apps/wait/", "tag": "Put purchases on a cooling-off timer before you pay"},
+  "sleep-sound-mixer": {"name": "Sleep Sound Mixer & Alarm", "short": "Sleep Sound Mixer", "bundle": "nemurimix", "ios": 6836207093, "play": "com.torkralle.nemurimix", "cat": "HealthApplication", "ja": "apps/nemurimix/", "tag": "Layer rain, waves and noise, then wake to a gentle alarm"}
+ },
+ "guides": {
+  "tabata-timer-settings": "Fitness", "emom-vs-amrap-vs-tabata-vs-hiit": "Fitness", "rest-time-between-sets": "Fitness",
+  "how-to-block-distracting-apps": "Focus", "pomodoro-25-5-vs-50-10": "Focus", "how-to-stop-doomscrolling": "Focus",
+  "voice-diary-vs-written-journal": "Journaling", "lifelogging-for-beginners": "Journaling", "one-line-a-day-journal-prompts": "Journaling",
+  "how-to-track-tips": "Work & money", "delivery-driver-real-hourly-pay": "Work & money", "rotating-shift-schedules": "Work & money", "subscription-audit": "Work & money",
+  "night-photography-film-look": "Camera", "photograph-whiteboards-and-slides": "Camera"
+ }
+}
