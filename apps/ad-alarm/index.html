@@ -77,7 +77,7 @@
           "name": "iPhone のロック画面の停止ボタンで止めたら？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "止めることはできますが、二度寝を防ぐため2分ごとに最大10分まで鳴り直します。アプリで広告を見る（または計算問題に答える）と鳴り直しも止まります。"
+            "text": "止めることはできますが、二度寝を防ぐため1〜2分ごとに最大2時間まで鳴り直します。アプリで広告を見る（または計算問題に答える）と鳴り直しも止まります。"
           }
         },
         {
@@ -86,6 +86,30 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "広告が読み込めないときは、計算問題3問に正解すると止まります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "iPhone がマナーモードでも鳴りますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 26 以降の iPhone では標準のアラームの仕組みを使うため、アプリを閉じていても、マナーモードや集中モードでも鳴ります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "登録したアラームを削除するには？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "アラーム一覧で、消したいアラームを右から左へスワイプすると削除できます。一時的に止めたいだけのときは、削除せずにスイッチをオフにします。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "アプリを削除したら、アラームはどうなりますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "アプリを削除すると、登録したアラームも鳴らなくなります。機種の整理などで削除するときは、別の目覚ましを用意してください。"
           }
         }
       ]
@@ -131,7 +155,7 @@
     }
   ]
 }
-  </script>
+</script>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -268,15 +292,37 @@
     <img src="ss-3.webp" width="440" height="956" loading="lazy" decoding="async" alt="強制起床 - 広告を見ないと止まらない目覚まし のアプリ画面（3）">
   </div>
 
+  <h2>使い方</h2>
+  <ol style="color:var(--gray-light);font-size:15px;padding-left:1.6em;margin:8px 0">
+    <li>右下の＋で時刻を選び、必要なら曜日の繰り返しとラベルを設定して「保存」を押します。</li>
+    <li>画面に許可を求める表示が出たら、「アラームを許可」などのボタンを押して、アラームが鳴るように設定します。</li>
+    <li>右上のメニューの「1分後に鳴らして試す」で、鳴り方と止め方を寝る前に確かめておきます。</li>
+    <li>鳴ったら「広告を見て止める」を押し、動画を最後まで見て止めます。使わない日は一覧のスイッチでオフにできます。</li>
+  </ol>
   <h2>よくある質問</h2>
   <details><summary>スヌーズ機能はありますか？</summary><p>ありません。</p></details>
-  <details><summary>iPhone のロック画面の停止ボタンで止めたら？</summary><p>止めることはできますが、二度寝を防ぐため2分ごとに最大10分まで鳴り直します。アプリで広告を見る（または計算問題に答える）と鳴り直しも止まります。</p></details>
+  <details><summary>iPhone のロック画面の停止ボタンで止めたら？</summary><p>止めることはできますが、二度寝を防ぐため1〜2分ごとに最大2時間まで鳴り直します。アプリで広告を見る（または計算問題に答える）と鳴り直しも止まります。</p></details>
   <details><summary>電波がない場所では止められますか？</summary><p>広告が読み込めないときは、計算問題3問に正解すると止まります。</p></details>
+  <details><summary>iPhone がマナーモードでも鳴りますか？</summary><p>iOS 26 以降の iPhone では標準のアラームの仕組みを使うため、アプリを閉じていても、マナーモードや集中モードでも鳴ります。</p></details>
+  <details><summary>登録したアラームを削除するには？</summary><p>アラーム一覧で、消したいアラームを右から左へスワイプすると削除できます。一時的に止めたいだけのときは、削除せずにスイッチをオフにします。</p></details>
+  <details><summary>アプリを削除したら、アラームはどうなりますか？</summary><p>アプリを削除すると、登録したアラームも鳴らなくなります。機種の整理などで削除するときは、別の目覚ましを用意してください。</p></details>
 
   <h2>サポート</h2>
   <p>使い方や不具合のご連絡は、サポートページをご覧ください。</p>
   <p><a href="support#feedback">バグ報告・ご要望（24時間以内に返信）</a> ・ <a href="support">サポート・お問い合わせ</a> ・ <a href="privacy">プライバシーポリシー</a></p>
 
+  <!-- 関連アプリ: scripts/gen-related.py で生成 -->
+  <h2>関連するアプリ</h2>
+  <div class="others">
+    <a href="../pillLog/">のんだ記録<span>薬・サプリの飲み忘れ防止</span></a>
+    <a href="../platelog/">PlateLog<span>撮るだけでカロリーとPFCを推定</span></a>
+    <a href="../quitSmoke/">1本まって<span>吸いたい時にひと息・本数を記録</span></a>
+    <a href="../anger-log/">6秒まって<span>怒りに気づいてひと息おく・記録</span></a>
+    <a href="../urge-surf/">ひと呼吸。<span>衝動を波のようにやり過ごす</span></a>
+    <a href="../interval/">インターバル。<span>筋トレ・HIIT・タバタ用タイマー</span></a>
+    <a href="../posture-reminder/">せのび<span>姿勢・ストレッチの休憩通知</span></a>
+    <a href="../nemurimix/">ねむりミックス<span>睡眠音を重ねて、やさしく起きる</span></a>
+  </div>
   <h2>St.Arkid のほかのアプリ</h2>
   <div class="others">
     <a href="../ippon-board/">大喜利IPPON!<span>みんなのスマホで大喜利を審査</span></a>
@@ -290,7 +336,53 @@
     <a href="../woradi/">WORaDi<span>単語帳 × AI</span></a>
     <a href="../offline-eigo/">オフライン英語<span>機内でも使える端末内AIの英会話</span></a>
     <a href="../silent-camera/">板書ノート<span>授業ごとに自動でノート整理・Face ID保護</span></a>
+    <a href="../menkyoGakka/">普通免許 学科ドリル<span>仮免・本免の学科を○×で対策</span></a>
+    <a href="../kikenbutsuOtsu4/">危険物乙4 合格ドリル<span>乙4の3科目155問を演習・模試</span></a>
+    <a href="../kanjiDrill/">漢字ドリル<span>級別4択で毎日練習できる漢字ドリル</span></a>
+    <a href="../fp3Drill/">FP3級 合格ドリル<span>3級FP学科を一問一答と模試で対策</span></a>
+    <a href="../takkenDrill/">宅建 一問一答ドリル<span>○×で覚える宅建士の試験対策</span></a>
+    <a href="../tourokuHanbaisha/">登録販売者 試験ドリル<span>登録販売者試験の対策・模試・復習</span></a>
+    <a href="../carquiz/">クルマ通検定<span>車好きのための7ジャンル318問クイズ</span></a>
+    <a href="../otoate/">イントロQ<span>出だし数秒で当てる早押し音楽クイズ</span></a>
+    <a href="../daihon/">ダイホン<span>台本を読み上げて台詞を覚える</span></a>
+    <a href="../study-dopagaki/">勉強してドパガキ<span>勉強するまでSNSも動画も開けない</span></a>
+    <a href="../wait/">待った。<span>衝動買いを冷却期間で防ぐ</span></a>
+    <a href="../igakuAnki/">医学 暗記ドリル<span>解剖学・生理学の4択一問一答</span></a>
+    <a href="../kangoKokushi/">看護師国試 一問一答ドリル<span>看護師国試を4択の一問一答で</span></a>
+    <a href="../eitangoDrill/">英単語ドリル<span>英単語を4択で覚える。復習つき</span></a>
+    <a href="../rekishiGoro/">歴史の年号 語呂合わせ<span>日本史・世界史の年号を語呂で暗記</span></a>
+    <a href="../kaigoFukushi/">介護福祉士 国試ドリル<span>パート合格対応・5択698問と模試</span></a>
+    <a href="../iryoJimu/">医療事務ドリル<span>レセプト・点数計算の練習問題</span></a>
+    <a href="../itPassport/">ITパスポート ドリル<span>iパス600問・本番形式の模試</span></a>
+    <a href="../hishoKentei/">秘書検定ドリル 2級・3級<span>5択632問と模試・敬語や席次の図つき</span></a>
+    <a href="../nandokuKanji/">難読漢字と四字熟語<span>大人の漢字クイズ・読みと意味</span></a>
+    <a href="../nanikiru/">何切る道場<span>麻雀の何切る問題・牌効率ドリル</span></a>
+    <a href="../kotowazaKids/">ことわざキッズ<span>小学生のことわざ・慣用句クイズ</span></a>
+    <a href="../medInterview/">医学部面接ドリル<span>質問200問と答え方の型で面接練習</span></a>
+    <a href="../kyotsuScore/">共テスコアノート<span>共通テスト模試の点数記録とボーダー比較</span></a>
+    <a href="../shoronbun/">小論文れんしゅう帳<span>お題150・字数カウント・原稿用紙</span></a>
+    <a href="../ai-kakeibo/">AI家計簿<span>レシートを撮るだけで家計簿に</span></a>
+    <a href="../gift-draw/">プレゼント交換くじ<span>誰が誰に贈るかをくじで決める</span></a>
+    <a href="../cardList/">カード送り先リスト<span>年賀状・クリスマスカードの送受信を管理</span></a>
+    <a href="../one-line-diary/">つづり<span>1日1行だけ書く日記</span></a>
+    <a href="../yoru-film/">よるフィルム<span>夜に撮って、朝に現像</span></a>
+    <a href="../gomi-no-hi/">きょうあすゴミ<span>今日と明日のゴミが分かる通知</span></a>
+    <a href="../futari-mahjong/">サシ麻雀<span>CPU と 1 対 1 の 2 人麻雀</span></a>
+    <a href="../wobble-tower/">ぐらぐらタワー<span>30 秒でどこまで高く積める？</span></a>
+    <a href="../typing-run/">タイピングラン<span>単語を打って、障害物をこわせ！</span></a>
+    <a href="../idle-lab/">放置ラボ 論文工場<span>研究者を雇って論文を量産しよう</span></a>
+    <a href="../toride/">とりで陣取り<span>6×6 の盤で砦を建てて奪い合う</span></a>
+    <a href="../game-hitofude/">ひと筆パズル<span>全マスを一筆でなぞる脳トレパズル</span></a>
+    <a href="../kanji-fusion/">漢字合体バトル<span>部首カードを合体して漢字で戦う</span></a>
+    <a href="../kuku-keisan/">九九・計算ドリル<span>小学1〜3年の九九・たし算・ひき算</span></a>
+    <a href="../todofukenKokki/">都道府県・国旗クイズ<span>県庁所在地・名産・国旗・首都を4択で</span></a>
+    <a href="../retro-desk/">レトロデスク<span>ドット風ポモドーロで集中、置き時計にも</span></a>
+    <a href="../butaiura/">ぶたいうら<span>劇団・公演の制作をチームで管理</span></a>
+    <a href="../anniday/">Anniday（アニデイ）<span>記念日を「あと○日」「○日目」で数える</span></a>
+    <a href="../fridgeInventory/">冷蔵庫ノート<span>冷蔵庫の中身と賞味期限がひと目でわかる</span></a>
+    <a href="../subscription-tracker/">サブスク家計簿<span>サブスクの合計と更新日を管理</span></a>
   </div>
+  <!-- /関連アプリ -->
 </main>
 
 <footer>

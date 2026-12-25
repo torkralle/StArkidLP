@@ -3,10 +3,102 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>「ハレルバ」店内の空き壁を広告枠に — St.Arkid</title>
-  <meta name="description" content="店内の空き壁を広告枠にして、広告主に月額で貸し出せるマッチングサービス「ハレルバ」。">
+  <title>ハレルバ - 店内の空き壁を広告枠として貸し出すマッチングサービス — St.Arkid</title>
+  <meta name="description" content="店内の空き壁を広告枠として登録し、広告主に月額で貸し出せるマッチングサービス「ハレルバ」。掲載者（店舗）と広告主それぞれの使い方、審査・契約・解約の流れを紹介します。">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://st.arkid.jp/apps/hareruba/">
+  <meta property="og:title" content="ハレルバ - 店内の空き壁を広告枠として貸し出すマッチングサービス — St.Arkid">
+  <meta property="og:description" content="店内の空き壁を広告枠として登録し、広告主に月額で貸し出せるマッチングサービス「ハレルバ」。掲載者（店舗）と広告主それぞれの使い方、審査・契約・解約の流れを紹介します。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://st.arkid.jp/apps/hareruba/">
+  <meta property="og:image" content="https://st.arkid.jp/ogp.png">
+  <meta property="og:site_name" content="St.Arkid">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://st.arkid.jp/apps/hareruba/#service",
+      "name": "ハレルバ",
+      "serviceType": "屋内広告枠のマッチングサービス",
+      "description": "店内の空き壁を広告枠として登録し、広告主に月額で貸し出せるマッチングサービス「ハレルバ」。掲載者（店舗）と広告主それぞれの使い方、審査・契約・解約の流れを紹介します。",
+      "url": "https://st.arkid.jp/apps/hareruba/",
+      "areaServed": {
+        "@type": "Country",
+        "name": "日本"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "株式会社St.Arkid",
+        "url": "https://st.arkid.jp/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "枠を登録するとすぐに公開されますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "当社の審査後に公開されます。写真・場所・料金の目安などを入力して登録してください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "掲載できない業種を決められますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。枠ごとに、掲載者が掲載できない業種（NG 業種）を定められます。広告主の申込みは、掲載者が内容を見て承認します。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "支払いはどのように行いますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "広告主の料金は月額で、Stripe を通じたカード決済です。カード情報は Stripe に直接入力され、当社は保持しません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "途中で解約できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "契約画面から解約できます。次の更新日で契約が終わり、それまでは掲載が続きます。期間の途中での日割りの返金はありません。"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "St.Arkid",
+          "item": "https://st.arkid.jp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "自社アプリ",
+          "item": "https://st.arkid.jp/apps/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ハレルバ",
+          "item": "https://st.arkid.jp/apps/hareruba/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -72,10 +164,17 @@
   <p class="eyebrow">App</p>
   <h1>ハレルバ</h1>
   <p class="lead">店内の空き壁を広告枠にして、広告主に月額で貸し出せるマッチングサービス（日本国内向け）。</p>
-  <h2>できること</h2>
-  <ul><li>掲載者（店舗）: 空き壁を枠として登録し、広告主の申込みを承認して月額の収入に。募集紙 PDF と QR で募集できます。</li><li>広告主: 枠を探して申込み、契約・支払いをアプリと Web で確認できます。</li><li>広告・トラッキング・アプリ内課金はありません。</li></ul>
+  <h2>掲載者（店舗など）の使い方</h2>
+  <ol><li>メールアドレスに届くリンクからログインし、空き壁の写真・場所・料金の目安を入力して枠を登録します。</li><li>当社の審査が終わると、枠が公開されます。QR つきの募集紙 PDF を出して、店内でも募集できます。</li><li>広告主から申込みが届いたら、内容を確認して承認します。承認すると契約が成立します。</li><li>売上は、当社が手数料を差し引いて Stripe を通じて送金します。手数料はサービス内に表示します。</li></ol>
+  <h2>広告主の使い方</h2>
+  <ol><li>公開中の枠から、場所や料金を見て出したい枠を選びます。</li><li>枠の詳細から申込みを送ります。枠ごとに掲載できない業種があるので、先に確かめてください。</li><li>掲載者が承認すると契約が成立します。Web 上でカードを登録すると、月額の支払いが始まります。</li><li>契約の状況は、アプリと Web で確認できます。契約は毎月の更新日に自動で更新されます。</li></ol>
+  <h2>よくある質問</h2>
+  <details><summary>枠を登録するとすぐに公開されますか？</summary><p>当社の審査後に公開されます。写真・場所・料金の目安などを入力して登録してください。</p></details>
+  <details><summary>掲載できない業種を決められますか？</summary><p>はい。枠ごとに、掲載者が掲載できない業種（NG 業種）を定められます。広告主の申込みは、掲載者が内容を見て承認します。</p></details>
+  <details><summary>支払いはどのように行いますか？</summary><p>広告主の料金は月額で、Stripe を通じたカード決済です。カード情報は Stripe に直接入力され、当社は保持しません。</p></details>
+  <details><summary>途中で解約できますか？</summary><p>契約画面から解約できます。次の更新日で契約が終わり、それまでは掲載が続きます。期間の途中での日割りの返金はありません。</p></details>
   <h2>リンク</h2>
-  <ul><li><a href="https://hareruba-demo.netlify.app" rel="noopener">Web 版を開く</a></li><li><a href="support">サポート</a></li><li><a href="terms">利用規約</a></li><li><a href="privacy">プライバシーポリシー</a></li><li><a href="delete">アカウントの削除</a></li></ul>
+  <ul><li><a href="https://hareruba-demo.netlify.app" rel="noopener">Web 版（デモ）を見る</a></li><li><a href="support">サポート</a></li><li><a href="terms">利用規約</a></li><li><a href="privacy">プライバシーポリシー</a></li><li><a href="delete">アカウントの削除</a></li></ul>
   <p>運営: 株式会社St.Arkid</p>
 </main>
 

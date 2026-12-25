@@ -83,6 +83,30 @@
             "@type": "Answer",
             "text": "AI の出力は間違うことがあります。そのため単語の意味と英作文の判定は収録データで行い、AI は会話・例文・言い換えを担当します。不適切な出力は「報告」から知らせられます。"
           }
+        },
+        {
+          "@type": "Question",
+          "name": "声を出して会話の練習はできますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。「声で英会話」を選び、ボタンを押しながら英語で話すと、AI が短く返事をして読み上げます。音声は端末の中だけで文字にし、外には送りません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "英語の音声認識が使えないと表示されます。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "マイクと音声認識の許可を端末の設定で確認してください。英語の端末内音声認識がない場合は、画面の案内にそって端末の設定から英語を追加してください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ダウンロードした AI モデルは削除できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。「AI設定」で削除して端末の空きを増やせます。また使うときは再ダウンロードが必要です。iPhone では、同じモデルを使う当社のほかのアプリからも消えます。"
+          }
         }
       ]
     },
@@ -127,7 +151,7 @@
     }
   ]
 }
-  </script>
+</script>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -265,15 +289,34 @@
     <img src="ss-3.webp" width="440" height="956" loading="lazy" decoding="async" alt="オフライン英語 のアプリ画面（3）">
   </div>
 
+  <h2>使い方</h2>
+  <ol style="color:var(--gray-light);font-size:15px;padding-left:1.6em;margin:8px 0">
+    <li>最初に「AI設定」タブで AI モデルをダウンロードします。Wi-Fi の利用がおすすめです。</li>
+    <li>「会話」タブで空港やレストランなどの場面を選び、英語で返事をします。困ったら「ヒント」を押します。</li>
+    <li>「単語」は4択で覚えます。間違えた語から順に出るので、苦手な語をくり返し復習できます。</li>
+    <li>「英作文」タブでは和文を英語にして「答え合わせ」を押し、チェックと模範解答を確認します。</li>
+  </ol>
   <h2>よくある質問</h2>
   <details><summary>本当にインターネットなしで使えますか？</summary><p>最初に「AI設定」で AI モデル（約0.5〜1.3GB）をダウンロードすれば、あとは機内モードでも使えます。Apple Intelligence に対応した iPhone では、ダウンロードなしで Apple の端末内 AI を使えます。</p></details>
   <details><summary>会話の内容は送信されますか？</summary><p>いいえ。AI の処理はすべて端末の中で行い、会話の内容はどこにも送りません。学習の記録も端末の中だけに保存します。</p></details>
   <details><summary>AI の答えは正しいですか？</summary><p>AI の出力は間違うことがあります。そのため単語の意味と英作文の判定は収録データで行い、AI は会話・例文・言い換えを担当します。不適切な出力は「報告」から知らせられます。</p></details>
+  <details><summary>声を出して会話の練習はできますか？</summary><p>はい。「声で英会話」を選び、ボタンを押しながら英語で話すと、AI が短く返事をして読み上げます。音声は端末の中だけで文字にし、外には送りません。</p></details>
+  <details><summary>英語の音声認識が使えないと表示されます。</summary><p>マイクと音声認識の許可を端末の設定で確認してください。英語の端末内音声認識がない場合は、画面の案内にそって端末の設定から英語を追加してください。</p></details>
+  <details><summary>ダウンロードした AI モデルは削除できますか？</summary><p>はい。「AI設定」で削除して端末の空きを増やせます。また使うときは再ダウンロードが必要です。iPhone では、同じモデルを使う当社のほかのアプリからも消えます。</p></details>
 
   <h2>サポート</h2>
   <p>使い方や不具合のご連絡は、サポートページをご覧ください。</p>
   <p><a href="support#feedback">バグ報告・ご要望（24時間以内に返信）</a> ・ <a href="support">サポート・お問い合わせ</a> ・ <a href="privacy">プライバシーポリシー</a> ・ <a href="terms">利用規約</a></p>
 
+  <!-- 関連アプリ: scripts/gen-related.py で生成 -->
+  <h2>関連するアプリ</h2>
+  <div class="others">
+    <a href="../eitangoDrill/">英単語ドリル<span>英単語を4択で覚える。復習つき</span></a>
+    <a href="../woradi/">WORaDi<span>単語帳 × AI</span></a>
+    <a href="../medical-wordbook/">医療英単語<span>医療系の英単語を効率よく学ぶ</span></a>
+    <a href="../typing-run/">タイピングラン<span>単語を打って、障害物をこわせ！</span></a>
+  </div>
+  <p>学習ガイド: <a href="../guide/eigo/">英語学習の選び方</a></p>
   <h2>St.Arkid のほかのアプリ</h2>
   <div class="others">
     <a href="../ippon-board/">大喜利IPPON!<span>みんなのスマホで大喜利を審査</span></a>
@@ -284,10 +327,60 @@
     <a href="../ad-alarm/">強制起床 - 広告を見ないと止まらない目覚まし<span>動画を1本見るまで鳴り続ける二度寝防止アラーム</span></a>
     <a href="../shuchu/">集中。<span>気が散るアプリをブロックして集中</span></a>
     <a href="../kyotecount/">共テカウント<span>共通テストまでの残り日数と勉強法</span></a>
-    <a href="../medical-wordbook/">医療英単語<span>医療系の英単語を効率よく学ぶ</span></a>
-    <a href="../woradi/">WORaDi<span>単語帳 × AI</span></a>
     <a href="../silent-camera/">板書ノート<span>授業ごとに自動でノート整理・Face ID保護</span></a>
+    <a href="../interval/">インターバル。<span>筋トレ・HIIT・タバタ用タイマー</span></a>
+    <a href="../nemurimix/">ねむりミックス<span>睡眠音を重ねて、やさしく起きる</span></a>
+    <a href="../menkyoGakka/">普通免許 学科ドリル<span>仮免・本免の学科を○×で対策</span></a>
+    <a href="../kikenbutsuOtsu4/">危険物乙4 合格ドリル<span>乙4の3科目155問を演習・模試</span></a>
+    <a href="../kanjiDrill/">漢字ドリル<span>級別4択で毎日練習できる漢字ドリル</span></a>
+    <a href="../fp3Drill/">FP3級 合格ドリル<span>3級FP学科を一問一答と模試で対策</span></a>
+    <a href="../takkenDrill/">宅建 一問一答ドリル<span>○×で覚える宅建士の試験対策</span></a>
+    <a href="../tourokuHanbaisha/">登録販売者 試験ドリル<span>登録販売者試験の対策・模試・復習</span></a>
+    <a href="../carquiz/">クルマ通検定<span>車好きのための7ジャンル318問クイズ</span></a>
+    <a href="../otoate/">イントロQ<span>出だし数秒で当てる早押し音楽クイズ</span></a>
+    <a href="../daihon/">ダイホン<span>台本を読み上げて台詞を覚える</span></a>
+    <a href="../study-dopagaki/">勉強してドパガキ<span>勉強するまでSNSも動画も開けない</span></a>
+    <a href="../wait/">待った。<span>衝動買いを冷却期間で防ぐ</span></a>
+    <a href="../urge-surf/">ひと呼吸。<span>衝動を波のようにやり過ごす</span></a>
+    <a href="../platelog/">PlateLog<span>撮るだけでカロリーとPFCを推定</span></a>
+    <a href="../igakuAnki/">医学 暗記ドリル<span>解剖学・生理学の4択一問一答</span></a>
+    <a href="../kangoKokushi/">看護師国試 一問一答ドリル<span>看護師国試を4択の一問一答で</span></a>
+    <a href="../rekishiGoro/">歴史の年号 語呂合わせ<span>日本史・世界史の年号を語呂で暗記</span></a>
+    <a href="../kaigoFukushi/">介護福祉士 国試ドリル<span>パート合格対応・5択698問と模試</span></a>
+    <a href="../iryoJimu/">医療事務ドリル<span>レセプト・点数計算の練習問題</span></a>
+    <a href="../itPassport/">ITパスポート ドリル<span>iパス600問・本番形式の模試</span></a>
+    <a href="../hishoKentei/">秘書検定ドリル 2級・3級<span>5択632問と模試・敬語や席次の図つき</span></a>
+    <a href="../nandokuKanji/">難読漢字と四字熟語<span>大人の漢字クイズ・読みと意味</span></a>
+    <a href="../nanikiru/">何切る道場<span>麻雀の何切る問題・牌効率ドリル</span></a>
+    <a href="../kotowazaKids/">ことわざキッズ<span>小学生のことわざ・慣用句クイズ</span></a>
+    <a href="../medInterview/">医学部面接ドリル<span>質問200問と答え方の型で面接練習</span></a>
+    <a href="../kyotsuScore/">共テスコアノート<span>共通テスト模試の点数記録とボーダー比較</span></a>
+    <a href="../shoronbun/">小論文れんしゅう帳<span>お題150・字数カウント・原稿用紙</span></a>
+    <a href="../quitSmoke/">1本まって<span>吸いたい時にひと息・本数を記録</span></a>
+    <a href="../ai-kakeibo/">AI家計簿<span>レシートを撮るだけで家計簿に</span></a>
+    <a href="../gift-draw/">プレゼント交換くじ<span>誰が誰に贈るかをくじで決める</span></a>
+    <a href="../cardList/">カード送り先リスト<span>年賀状・クリスマスカードの送受信を管理</span></a>
+    <a href="../one-line-diary/">つづり<span>1日1行だけ書く日記</span></a>
+    <a href="../yoru-film/">よるフィルム<span>夜に撮って、朝に現像</span></a>
+    <a href="../posture-reminder/">せのび<span>姿勢・ストレッチの休憩通知</span></a>
+    <a href="../pillLog/">のんだ記録<span>薬・サプリの飲み忘れ防止</span></a>
+    <a href="../gomi-no-hi/">きょうあすゴミ<span>今日と明日のゴミが分かる通知</span></a>
+    <a href="../futari-mahjong/">サシ麻雀<span>CPU と 1 対 1 の 2 人麻雀</span></a>
+    <a href="../wobble-tower/">ぐらぐらタワー<span>30 秒でどこまで高く積める？</span></a>
+    <a href="../idle-lab/">放置ラボ 論文工場<span>研究者を雇って論文を量産しよう</span></a>
+    <a href="../toride/">とりで陣取り<span>6×6 の盤で砦を建てて奪い合う</span></a>
+    <a href="../game-hitofude/">ひと筆パズル<span>全マスを一筆でなぞる脳トレパズル</span></a>
+    <a href="../kanji-fusion/">漢字合体バトル<span>部首カードを合体して漢字で戦う</span></a>
+    <a href="../kuku-keisan/">九九・計算ドリル<span>小学1〜3年の九九・たし算・ひき算</span></a>
+    <a href="../todofukenKokki/">都道府県・国旗クイズ<span>県庁所在地・名産・国旗・首都を4択で</span></a>
+    <a href="../retro-desk/">レトロデスク<span>ドット風ポモドーロで集中、置き時計にも</span></a>
+    <a href="../butaiura/">ぶたいうら<span>劇団・公演の制作をチームで管理</span></a>
+    <a href="../anniday/">Anniday（アニデイ）<span>記念日を「あと○日」「○日目」で数える</span></a>
+    <a href="../fridgeInventory/">冷蔵庫ノート<span>冷蔵庫の中身と賞味期限がひと目でわかる</span></a>
+    <a href="../anger-log/">6秒まって<span>怒りに気づいてひと息おく・記録</span></a>
+    <a href="../subscription-tracker/">サブスク家計簿<span>サブスクの合計と更新日を管理</span></a>
   </div>
+  <!-- /関連アプリ -->
 </main>
 
 <footer>
