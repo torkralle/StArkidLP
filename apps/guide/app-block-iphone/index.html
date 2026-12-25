@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- scripts/articles/app-block-iphone.json から scripts/gen-articles.py で生成。直接直さない -->
+  <title>iPhoneでアプリを制限する方法｜スクリーンタイムの設定 — St.Arkid</title>
+  <meta name="description" content="iPhoneのスクリーンタイムでアプリの使用を制限する手順を、iOS 27の「許容時間」とiOS 26の「休止時間」に分けて説明し、ブロックアプリとの違いも整理します。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://st.arkid.jp/apps/guide/app-block-iphone/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="iPhoneでアプリを制限する方法｜スクリーンタイムの設定 — St.Arkid">
+  <meta property="og:description" content="iPhoneのスクリーンタイムでアプリの使用を制限する手順を、iOS 27の「許容時間」とiOS 26の「休止時間」に分けて説明し、ブロックアプリとの違いも整理します。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://st.arkid.jp/apps/guide/app-block-iphone/">
+  <meta property="og:image" content="https://st.arkid.jp/ogp.png">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="St.Arkid">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "iPhoneでアプリを制限する方法｜スクリーンタイムの設定",
+   "description": "iPhoneのスクリーンタイムでアプリの使用を制限する手順を、iOS 27の「許容時間」とiOS 26の「休止時間」に分けて説明し、ブロックアプリとの違いも整理します。",
+   "url": "https://st.arkid.jp/apps/guide/app-block-iphone/",
+   "mainEntityOfPage": "https://st.arkid.jp/apps/guide/app-block-iphone/",
+   "inLanguage": "ja",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "image": "https://st.arkid.jp/ogp.png",
+   "author": {
+    "@type": "Organization",
+    "@id": "https://st.arkid.jp/#organization",
+    "name": "株式会社St.Arkid",
+    "url": "https://st.arkid.jp/"
+   },
+   "publisher": {
+    "@id": "https://st.arkid.jp/#organization"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "スクリーンタイムは無料ですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "iPhoneに入っている標準の機能なので、追加の料金なしで使えます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "パスコードを忘れたらどうすればよいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "復旧を設定していれば、Apple Accountを使ってリセットできます。作成するときに一緒に設定しておくと安心です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "電話もできなくなりますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "通信できる相手は別の項目で管理できます。緊急の連絡に使う相手は「常に許可」などで使える状態にしておき、実際に確かめてください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "スクリーンタイムをオフにするには？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "「設定」の「スクリーンタイム」で操作します。iOS 27では「スクリーンタイムを管理」から「アプリとウェブサイトのアクティビティ」をオフにできます。"
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "St.Arkid",
+     "item": "https://st.arkid.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "自社アプリ",
+     "item": "https://st.arkid.jp/apps/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "学習ガイド",
+     "item": "https://st.arkid.jp/apps/guide/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "iPhoneでアプリを制限する方法｜スクリーンタイムの設定",
+     "item": "https://st.arkid.jp/apps/guide/app-block-iphone/"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+  <style>
+    :root {
+      --black: #121212;
+      --gray: #757575;
+      --gray-light: #c7c7c7;
+      --line: rgba(255,255,255,0.08);
+      --card: #1c1c1c;
+      --white: #ffffff;
+      --accent: #2dd4bf;
+      --font-jp: 'Noto Sans JP', 'Yu Gothic UI', 'Yu Gothic', '游ゴシック体', sans-serif;
+      --font-en: 'Jost', sans-serif;
+    }
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: var(--black); color: var(--white); font-family: var(--font-jp); line-height: 1.9; overflow-x: hidden; }
+    a { color: var(--accent); }
+    header { height: 64px; padding: 0 48px; display: flex; align-items: center; border-bottom: 1px solid var(--line); }
+    .header-logo { font-family: var(--font-en); font-size: 20px; font-weight: 500; letter-spacing: 0.08em; color: var(--white); text-decoration: none; }
+    .header-logo span { color: var(--accent); }
+    .header-logo-sub { font-family: var(--font-en); font-size: 11px; letter-spacing: 0.12em; color: var(--gray); margin-left: 10px; text-transform: uppercase; }
+    main { max-width: 760px; margin: 0 auto; padding: 64px 24px 96px; }
+    .eyebrow { font-family: var(--font-en); font-size: 12px; letter-spacing: 0.2em; color: var(--accent); text-transform: uppercase; }
+    h1 { font-size: 28px; font-weight: 700; line-height: 1.5; margin: 8px 0 12px; }
+    .meta, .lead { color: var(--gray-light); font-size: 15px; }
+    h2 { font-size: 18px; font-weight: 700; margin: 48px 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+    p { color: var(--gray-light); font-size: 15px; margin: 8px 0; }
+    ul { color: var(--gray-light); font-size: 15px; padding-left: 1.4em; margin: 8px 0; }
+    details { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; margin: 12px 0; }
+    summary { font-weight: 500; cursor: pointer; }
+    details[open] summary { color: var(--accent); }
+    .contact { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; margin-top: 12px; }
+    footer { border-top: 1px solid var(--line); padding: 40px 48px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+    .footer-logo { font-family: var(--font-en); font-size: 16px; font-weight: 500; letter-spacing: 0.08em; color: var(--gray); text-decoration: none; }
+    .footer-logo span { color: var(--accent); }
+    .footer-nav { display: flex; gap: 24px; flex-wrap: wrap; }
+    .footer-nav a { font-family: var(--font-en); font-size: 12px; letter-spacing: 0.08em; color: var(--gray); text-decoration: none; }
+    .footer-nav a:hover { color: var(--gray-light); }
+    .footer-copy { width: 100%; text-align: center; font-family: var(--font-en); font-size: 11px; color: var(--gray); letter-spacing: 0.05em; padding-top: 24px; }
+    @media (max-width: 768px) {
+      header, footer { padding-left: 16px; padding-right: 16px; }
+      main { padding: 40px 16px 72px; }
+      h1 { font-size: 24px; }
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; color: var(--gray-light); margin: 12px 0; }
+    th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+    th { background: var(--card); color: var(--white); }
+    .table-wrap { overflow-x: auto; }
+    ol { color: var(--gray-light); font-size: 15px; padding-left: 1.6em; margin: 8px 0; }
+    .app-links { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px; }
+    .app-links a, .app-links span { font-size: 13px; border: 1px solid var(--line); border-radius: 999px; padding: 4px 14px; text-decoration: none; }
+    .app-links span { color: var(--gray); }
+  
+    header { justify-content: space-between; }
+    .header-nav a { font-size: 13px; color: var(--gray-light); text-decoration: none; margin-left: 20px; }
+    .header-nav a:hover { color: var(--white); }
+    .crumbs { font-size: 12px; color: var(--gray); margin-bottom: 32px; }
+    .crumbs a { color: var(--gray); text-decoration: none; }
+    .crumbs a:hover { color: var(--gray-light); }
+    .app-hero { display: flex; gap: 20px; align-items: center; }
+    .app-icon { font-size: 44px; width: 80px; height: 80px; flex: none; display: flex; align-items: center; justify-content: center; background: var(--card); border: 1px solid var(--line); border-radius: 20px; }
+    h1 small { display: block; font-size: 15px; font-weight: 400; color: var(--gray-light); margin-top: 4px; }
+    .stores { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 8px; }
+    .store-btn { display: inline-flex; align-items: baseline; gap: 2px; background: var(--white); color: var(--black); text-decoration: none; border-radius: 10px; padding: 10px 18px; font-family: var(--font-en); }
+    .store-btn:hover { opacity: 0.85; }
+    .store-small { font-size: 11px; letter-spacing: 0.04em; }
+    .store-big { font-size: 17px; font-weight: 500; }
+    .store-soon { display: inline-flex; align-items: center; border: 1px solid var(--line); color: var(--gray); border-radius: 10px; padding: 10px 18px; font-size: 14px; }
+    .facts { font-size: 13px; color: var(--gray); margin-top: 8px; }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 16px; }
+    .feature { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+    .feature-icon { font-size: 24px; }
+    .feature h3 { font-size: 16px; font-weight: 700; margin: 8px 0 4px; line-height: 1.5; }
+    .feature p { font-size: 14px; margin: 0; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px; }
+    .tag { font-size: 12px; color: var(--accent); border: 1px solid rgba(45,212,191,0.35); border-radius: 999px; padding: 2px 12px; }
+    .note { font-size: 13px; color: var(--gray); }
+    .others { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px; margin-top: 12px; }
+    .others a { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; color: var(--white); text-decoration: none; font-size: 14px; }
+    .others a:hover { border-color: var(--accent); }
+    .others span { display: block; font-size: 12px; color: var(--gray); }
+    img.app-icon { object-fit: cover; padding: 0; }
+    .stores { align-items: center; }
+    .store-badge { display: inline-block; line-height: 0; }
+    .store-badge img { height: 40px; width: auto; }
+    .store-badge-play img { height: 60px; margin: -10px -10px; }
+    .store-badge:hover { opacity: 0.85; }
+    .shots { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; margin-top: 16px; }
+    .shots img { flex: none; width: 200px; height: auto; border-radius: 16px; border: 1px solid var(--line); scroll-snap-align: start; background: var(--card); }
+    .for-whom li { margin: 4px 0; }
+  
+    .coming { display: inline-block; font-size: 13px; color: var(--gray-light); border: 1px dashed var(--line); border-radius: 8px; padding: 9px 14px; }
+    .notice { margin: 24px 0 0; padding: 14px 18px; border-left: 3px solid var(--accent); background: var(--card); border-radius: 8px; font-size: 14px; }
+
+    .g-cards { display: grid; gap: 12px; margin: 16px 0; }
+    .g-card { display: flex; gap: 16px; align-items: flex-start; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; color: var(--white); text-decoration: none; }
+    .g-card:hover { border-color: var(--accent); }
+    .g-card img { border-radius: 12px; flex: none; }
+    .g-card b { display: block; font-size: 15px; line-height: 1.6; }
+    .g-card span { display: block; font-size: 13px; line-height: 1.8; color: var(--gray-light); }
+    .g-table { overflow-x: auto; margin: 16px 0; }
+    .g-table table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 14px; line-height: 1.7; }
+    .g-table th, .g-table td { border-bottom: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; color: var(--gray-light); }
+    .g-table th { color: var(--white); font-weight: 500; }
+    .g-src { font-size: 13px; }
+    .g-pr { display: inline-block; font-size: 12px; border: 1px solid currentColor; border-radius: 4px; padding: 0 6px; margin-right: 8px; }
+</style>
+</head>
+<body>
+<header>
+  <a href="/apps/" class="header-logo">St<span>.</span>Arkid<span class="header-logo-sub">/ Apps</span></a>
+  <nav class="header-nav"><a href="/apps/">アプリ一覧</a><a href="/apps/guide/">学習ガイド</a></nav>
+</header>
+<main>
+  <nav class="crumbs" aria-label="パンくずリスト"><a href="/">St.Arkid</a> › <a href="/apps/">自社アプリ</a> › <a href="/apps/guide/">学習ガイド</a> › iPhoneでアプリを制限する方法｜スクリーンタイムの設定</nav>
+  <p class="eyebrow">集中・記録・習慣</p>
+  <h1>iPhoneでアプリを制限する方法｜スクリーンタイムの設定<small>iOS 27とiOS 26で変わる項目名と、ブロックアプリとの違い</small></h1>
+  <p class="lead">SNSや動画の時間を減らしたいとき、iPhoneには追加のアプリなしで使える「スクリーンタイム」があります。iOSの版で項目名が違うので、自分の端末に合う手順を選んで設定してください。</p>
+  <p class="notice">このページに他社の広告リンクはありません。紹介しているアプリは、このサイトを運営する St.Arkid が開発したものです。<br>更新日: 2026-12-25。日程・料金・制度は変わることがあります。申し込む前に公式サイトで確かめてください。</p>
+  <h2>この記事の要点</h2>
+  <ul><li>iOS 27は「スクリーンタイムのスケジュール」と「許容時間」を使う</li><li>iOS 26は「休止時間」と「アプリ使用時間の制限」を使う</li><li>パスコードを設定すると、設定変更に入力が必要になる</li><li>必要な連絡やアプリは「常に許可」に入れておく</li></ul>
+  <h2>先に確認すること</h2>
+  <p>「設定」→「一般」→「情報」でiOSの版を確かめます。Appleのユーザガイドでは、スケジュールと許容時間の最新機能を使うには、同期するすべてのAppleデバイスがiOS 27、iPadOS 27などにアップデートされている必要があると説明されています。</p>
+  <div class="g-table"><table><thead><tr><th scope="col">やりたいこと</th><th scope="col">iOS 27</th><th scope="col">iOS 26</th></tr></thead><tbody><tr><th scope="row">時間帯で使えるアプリを管理</th><td>スクリーンタイムのスケジュール</td><td>休止時間</td></tr><tr><th scope="row">1日に使える長さを管理</th><td>許容時間</td><td>アプリ使用時間の制限</td></tr><tr><th scope="row">いつでも使えるものを指定</th><td>常に許可</td><td>常に許可</td></tr></tbody></table></div>
+  <h2>iOS 27の手順</h2>
+  <p>時間帯を決める場合は次のとおりです。</p>
+  <ol><li>「設定」を開き、「スクリーンタイム」をタップする</li><li>「スクリーンタイムのスケジュール」をタップし、「スケジュール」をオンにする</li><li>「スケジュールを追加」をタップして曜日を選ぶ</li><li>時間枠をタップし、開始・停止の時刻と「許容時間」のカテゴリを選ぶ</li></ol>
+  <p>1日の長さを決めるときは、「スクリーンタイム」→「許容時間」と進みます。「エンターテインメント」「ゲーム」「ソーシャルメディア」などのカテゴリをタップして、スライダで時間を調整します。</p>
+  <!-- AFFILIATE:app-block-iphone:goods 空き枠（scripts/articles/_affiliate.json に足すと出る） -->
+  <h2>iOS 26の手順</h2>
+  <ol><li>「設定」→「スクリーンタイム」で、「アプリとWebサイトのアクティビティ」をオンにする</li><li>決まった時間に止めたい場合は「休止時間」をタップし、「スケジュール」で開始と終了の時刻を設定する</li><li>長さで止めたい場合は「アプリ使用時間の制限」→「制限を追加」でカテゴリやアプリを選び、「次へ」で時間を指定する</li></ol>
+  <p>制限は、初期状態では時間が来ても無視して使い続けられます。パスコードを設定したうえで「休止時間中にブロック」をオンにすると、休止時間中は制限されたアプリが開けなくなります。</p>
+  <h2>パスコードと「常に許可」</h2>
+  <p>パスコードは、「スクリーンタイム」→「パスコードと管理」→「スクリーンタイム設定をロック」で4桁を2回入力して作ります。忘れたときに備える「スクリーンタイムパスコードの復旧」も設定できます。</p>
+  <p>自分で解除してしまう人は、家族に番号を決めてもらう方法があります。その場合は、変更が必要なときに頼める相手にしてください。</p>
+  <p>「スクリーンタイム」→「常に許可」では、スケジュールや時間の制限があっても使いたい連絡先やアプリを追加できます。家族の連絡先、地図、学校からの連絡に使うアプリなどを見直しておきましょう。</p>
+  <p>子どもの端末を管理する場合は手順が異なるため、Appleの家族向けの案内を確認してください。</p>
+  <h2>設定後に確かめたいこと</h2>
+  <ul><li>制限したい時間に実際にアプリを開き、どう表示されるか確かめる</li><li>同じ内容を見られるWebサイトも制限の対象になっているか確かめる</li><li>iPadやMacと「デバイス間で共有」するかを決める</li><li>1週間後に利用時間の記録を見て、時間を調整する</li></ul>
+  <p>受験生なら、たとえば平日の19時から22時は「ソーシャルメディア」と「ゲーム」を使わない時間にし、辞書や学校の連絡アプリは使えるままにする、という決め方があります。最初から厳しくしすぎず、続けられる範囲で調整してください。</p>
+  <h2>標準機能とブロックアプリの違い</h2>
+  <p>アプリによって機能は異なるため、入れる前に説明を読んで確かめます。</p>
+  <div class="g-table"><table><thead><tr><th scope="col">種類</th><th scope="col">向いている人</th><th scope="col">良い点</th><th scope="col">気をつけたい点</th></tr></thead><tbody><tr><th scope="row">スクリーンタイム</th><td>無料の標準機能でまず試したい人</td><td>追加の導入がいらず、端末間で共有もできる</td><td>設定の項目名がiOSの版で変わる</td></tr><tr><th scope="row">ブロックアプリ</th><td>勉強や仕事の前にすぐ止めたい人</td><td>即時のブロックや解除しにくい仕組みを持つものがある</td><td>スクリーンタイムへのアクセス許可が必要なものがあり、料金や広告も確認する</td></tr><tr><th scope="row">勉強や運動を解除の条件にするアプリ</th><td>目標と結びつけたい人</td><td>行動のきっかけになる</td><td>急ぎで使いたいアプリは対象にしない</td></tr><tr><th scope="row">端末を手放す</th><td>設定を何度も外してしまう人</td><td>確実に距離を置ける</td><td>連絡手段をどうするか決めておく</td></tr></tbody></table></div>
+  <h2>この記事に関係する St.Arkid のアプリ</h2>
+  <p>広告や有料プランの有無は、各アプリのページで確かめてください。</p>
+  <div class="g-cards"><a class="g-card" href="/apps/shuchu/"><img src="/apps/shuchu/icon.webp" width="56" height="56" alt="" loading="lazy"><div><b>集中。</b><span>気が散るアプリをブロックして集中</span></div></a><div class="stores"><a class="store-badge" href="https://apps.apple.com/jp/app/id6824512751" rel="noopener"><img src="/apps/badges/app-store.svg" width="109" height="40" alt="集中。 を App Store からダウンロード"></a><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.starkid.focusblock" rel="noopener"><img src="/apps/badges/google-play.png" width="135" height="40" alt="集中。 を Google Play で手に入れよう"></a></div></div>
+  <h2>よくある質問</h2>
+  <details><summary>スクリーンタイムは無料ですか？</summary><p>iPhoneに入っている標準の機能なので、追加の料金なしで使えます。</p></details>
+  <details><summary>パスコードを忘れたらどうすればよいですか？</summary><p>復旧を設定していれば、Apple Accountを使ってリセットできます。作成するときに一緒に設定しておくと安心です。</p></details>
+  <details><summary>電話もできなくなりますか？</summary><p>通信できる相手は別の項目で管理できます。緊急の連絡に使う相手は「常に許可」などで使える状態にしておき、実際に確かめてください。</p></details>
+  <details><summary>スクリーンタイムをオフにするには？</summary><p>「設定」の「スクリーンタイム」で操作します。iOS 27では「スクリーンタイムを管理」から「アプリとウェブサイトのアクティビティ」をオフにできます。</p></details>
+  <h2>参考にした情報</h2>
+  <ul class="g-src"><li><a href="https://support.apple.com/ja-jp/guide/iphone/iphb0c7313c9/ios" rel="noopener" target="_blank">iPhoneのスクリーンタイムにスクリーンタイムのスケジュールと許容時間を設定する（Apple）</a></li><li><a href="https://support.apple.com/ja-jp/guide/iphone/iphbfa595995/ios" rel="noopener" target="_blank">iPhoneで自分のスクリーンタイムを設定する（Apple）</a></li><li><a href="https://support.apple.com/ja-jp/guide/iphone/iphb0c7313c9/26/ios/26" rel="noopener" target="_blank">iOS 26のスクリーンタイムのスケジュール（Apple）</a></li><li><a href="https://support.apple.com/ja-jp/guide/iphone/iph272b4c4bd/ios" rel="noopener" target="_blank">スクリーンタイムパスコードを作成する（Apple）</a></li></ul>
+  <h2>あわせて読みたい記事</h2>
+  <ul><li><a href="/apps/guide/takken-schedule/">宅建の独学スケジュール｜1月・4月・7月開始の月別勉強計画</a></li><li><a href="/apps/guide/smartphone-shuchu/">勉強中にスマホを触ってしまうときの対策と続け方</a></li><li><a href="/apps/guide/tabata-timer/">タバタ式・HIITのやり方とタイマー設定例｜20秒・10秒の回し方</a></li><li><a href="/apps/guide/kintore-kyukei/">筋トレの休憩時間は何分？目的別の決め方と計り方の目安</a></li><li><a href="/apps/guide/tangocho-app/">自分専用の単語帳をアプリで作る方法｜カード作りとAI下書き確認</a></li><li><a href="/apps/guide/kankaku-hanpuku/">間隔反復と思い出す練習で覚える暗記計画の立て方と復習の間隔</a></li><li><a href="/apps/guide/">学習ガイドの一覧</a></li></ul>
+</main>
+<footer>
+  <a href="/" class="footer-logo">St<span>.</span>Arkid</a>
+  <nav class="footer-nav" aria-label="フッターナビゲーション">
+    <a href="/apps/guide/">学習ガイド</a> <a href="/apps/">アプリ一覧</a> <a href="/company/">会社概要</a> <a href="/privacy">プライバシーポリシー</a>
+  </nav>
+  <div class="footer-copy">© 2026 St.Arkid. All rights reserved.</div>
+</footer>
+</body>
+</html>

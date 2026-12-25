@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- scripts/articles/itpass-keisan.json から scripts/gen-articles.py で生成。直接直さない -->
+  <title>ITパスポート計算問題の解き方｜損益分岐点など4つの型を例題で — St.Arkid</title>
+  <meta name="description" content="ITパスポートの計算問題から、損益分岐点・稼働率・2進数・アローダイアグラムの4つの型を選び、自作の例題と解き方を載せました。間違えやすい点と確認の方法も紹介します。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://st.arkid.jp/apps/guide/itpass-keisan/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="ITパスポート計算問題の解き方｜損益分岐点など4つの型を例題で — St.Arkid">
+  <meta property="og:description" content="ITパスポートの計算問題から、損益分岐点・稼働率・2進数・アローダイアグラムの4つの型を選び、自作の例題と解き方を載せました。間違えやすい点と確認の方法も紹介します。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://st.arkid.jp/apps/guide/itpass-keisan/">
+  <meta property="og:image" content="https://st.arkid.jp/ogp.png">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="St.Arkid">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "ITパスポート計算問題の解き方｜損益分岐点など4つの型を例題で",
+   "description": "ITパスポートの計算問題から、損益分岐点・稼働率・2進数・アローダイアグラムの4つの型を選び、自作の例題と解き方を載せました。間違えやすい点と確認の方法も紹介します。",
+   "url": "https://st.arkid.jp/apps/guide/itpass-keisan/",
+   "mainEntityOfPage": "https://st.arkid.jp/apps/guide/itpass-keisan/",
+   "inLanguage": "ja",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "image": "https://st.arkid.jp/ogp.png",
+   "author": {
+    "@type": "Organization",
+    "@id": "https://st.arkid.jp/#organization",
+    "name": "株式会社St.Arkid",
+    "url": "https://st.arkid.jp/"
+   },
+   "publisher": {
+    "@id": "https://st.arkid.jp/#organization"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "電卓は持ち込めますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "持ち込みの可否や画面上の機能は、受験前に公式の受験案内で確認してください。練習では筆算に慣れておくと安心です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "数学が苦手でも解けますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "この記事の4つの型は四則計算とべき乗が中心です。式の意味を言葉で説明できるようにすると解きやすくなります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "2027年4月からの新制度でも役立ちますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "計算の考え方そのものは使えますが、出題範囲と配分は変わります。新制度で受ける人はIPAのシラバス案を確認してください。"
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "St.Arkid",
+     "item": "https://st.arkid.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "自社アプリ",
+     "item": "https://st.arkid.jp/apps/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "学習ガイド",
+     "item": "https://st.arkid.jp/apps/guide/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "ITパスポート計算問題の解き方｜損益分岐点など4つの型を例題で",
+     "item": "https://st.arkid.jp/apps/guide/itpass-keisan/"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+  <style>
+    :root {
+      --black: #121212;
+      --gray: #757575;
+      --gray-light: #c7c7c7;
+      --line: rgba(255,255,255,0.08);
+      --card: #1c1c1c;
+      --white: #ffffff;
+      --accent: #2dd4bf;
+      --font-jp: 'Noto Sans JP', 'Yu Gothic UI', 'Yu Gothic', '游ゴシック体', sans-serif;
+      --font-en: 'Jost', sans-serif;
+    }
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: var(--black); color: var(--white); font-family: var(--font-jp); line-height: 1.9; overflow-x: hidden; }
+    a { color: var(--accent); }
+    header { height: 64px; padding: 0 48px; display: flex; align-items: center; border-bottom: 1px solid var(--line); }
+    .header-logo { font-family: var(--font-en); font-size: 20px; font-weight: 500; letter-spacing: 0.08em; color: var(--white); text-decoration: none; }
+    .header-logo span { color: var(--accent); }
+    .header-logo-sub { font-family: var(--font-en); font-size: 11px; letter-spacing: 0.12em; color: var(--gray); margin-left: 10px; text-transform: uppercase; }
+    main { max-width: 760px; margin: 0 auto; padding: 64px 24px 96px; }
+    .eyebrow { font-family: var(--font-en); font-size: 12px; letter-spacing: 0.2em; color: var(--accent); text-transform: uppercase; }
+    h1 { font-size: 28px; font-weight: 700; line-height: 1.5; margin: 8px 0 12px; }
+    .meta, .lead { color: var(--gray-light); font-size: 15px; }
+    h2 { font-size: 18px; font-weight: 700; margin: 48px 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+    p { color: var(--gray-light); font-size: 15px; margin: 8px 0; }
+    ul { color: var(--gray-light); font-size: 15px; padding-left: 1.4em; margin: 8px 0; }
+    details { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; margin: 12px 0; }
+    summary { font-weight: 500; cursor: pointer; }
+    details[open] summary { color: var(--accent); }
+    .contact { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; margin-top: 12px; }
+    footer { border-top: 1px solid var(--line); padding: 40px 48px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+    .footer-logo { font-family: var(--font-en); font-size: 16px; font-weight: 500; letter-spacing: 0.08em; color: var(--gray); text-decoration: none; }
+    .footer-logo span { color: var(--accent); }
+    .footer-nav { display: flex; gap: 24px; flex-wrap: wrap; }
+    .footer-nav a { font-family: var(--font-en); font-size: 12px; letter-spacing: 0.08em; color: var(--gray); text-decoration: none; }
+    .footer-nav a:hover { color: var(--gray-light); }
+    .footer-copy { width: 100%; text-align: center; font-family: var(--font-en); font-size: 11px; color: var(--gray); letter-spacing: 0.05em; padding-top: 24px; }
+    @media (max-width: 768px) {
+      header, footer { padding-left: 16px; padding-right: 16px; }
+      main { padding: 40px 16px 72px; }
+      h1 { font-size: 24px; }
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; color: var(--gray-light); margin: 12px 0; }
+    th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+    th { background: var(--card); color: var(--white); }
+    .table-wrap { overflow-x: auto; }
+    ol { color: var(--gray-light); font-size: 15px; padding-left: 1.6em; margin: 8px 0; }
+    .app-links { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px; }
+    .app-links a, .app-links span { font-size: 13px; border: 1px solid var(--line); border-radius: 999px; padding: 4px 14px; text-decoration: none; }
+    .app-links span { color: var(--gray); }
+  
+    header { justify-content: space-between; }
+    .header-nav a { font-size: 13px; color: var(--gray-light); text-decoration: none; margin-left: 20px; }
+    .header-nav a:hover { color: var(--white); }
+    .crumbs { font-size: 12px; color: var(--gray); margin-bottom: 32px; }
+    .crumbs a { color: var(--gray); text-decoration: none; }
+    .crumbs a:hover { color: var(--gray-light); }
+    .app-hero { display: flex; gap: 20px; align-items: center; }
+    .app-icon { font-size: 44px; width: 80px; height: 80px; flex: none; display: flex; align-items: center; justify-content: center; background: var(--card); border: 1px solid var(--line); border-radius: 20px; }
+    h1 small { display: block; font-size: 15px; font-weight: 400; color: var(--gray-light); margin-top: 4px; }
+    .stores { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 8px; }
+    .store-btn { display: inline-flex; align-items: baseline; gap: 2px; background: var(--white); color: var(--black); text-decoration: none; border-radius: 10px; padding: 10px 18px; font-family: var(--font-en); }
+    .store-btn:hover { opacity: 0.85; }
+    .store-small { font-size: 11px; letter-spacing: 0.04em; }
+    .store-big { font-size: 17px; font-weight: 500; }
+    .store-soon { display: inline-flex; align-items: center; border: 1px solid var(--line); color: var(--gray); border-radius: 10px; padding: 10px 18px; font-size: 14px; }
+    .facts { font-size: 13px; color: var(--gray); margin-top: 8px; }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 16px; }
+    .feature { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+    .feature-icon { font-size: 24px; }
+    .feature h3 { font-size: 16px; font-weight: 700; margin: 8px 0 4px; line-height: 1.5; }
+    .feature p { font-size: 14px; margin: 0; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px; }
+    .tag { font-size: 12px; color: var(--accent); border: 1px solid rgba(45,212,191,0.35); border-radius: 999px; padding: 2px 12px; }
+    .note { font-size: 13px; color: var(--gray); }
+    .others { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px; margin-top: 12px; }
+    .others a { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; color: var(--white); text-decoration: none; font-size: 14px; }
+    .others a:hover { border-color: var(--accent); }
+    .others span { display: block; font-size: 12px; color: var(--gray); }
+    img.app-icon { object-fit: cover; padding: 0; }
+    .stores { align-items: center; }
+    .store-badge { display: inline-block; line-height: 0; }
+    .store-badge img { height: 40px; width: auto; }
+    .store-badge-play img { height: 60px; margin: -10px -10px; }
+    .store-badge:hover { opacity: 0.85; }
+    .shots { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; margin-top: 16px; }
+    .shots img { flex: none; width: 200px; height: auto; border-radius: 16px; border: 1px solid var(--line); scroll-snap-align: start; background: var(--card); }
+    .for-whom li { margin: 4px 0; }
+  
+    .coming { display: inline-block; font-size: 13px; color: var(--gray-light); border: 1px dashed var(--line); border-radius: 8px; padding: 9px 14px; }
+    .notice { margin: 24px 0 0; padding: 14px 18px; border-left: 3px solid var(--accent); background: var(--card); border-radius: 8px; font-size: 14px; }
+
+    .g-cards { display: grid; gap: 12px; margin: 16px 0; }
+    .g-card { display: flex; gap: 16px; align-items: flex-start; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; color: var(--white); text-decoration: none; }
+    .g-card:hover { border-color: var(--accent); }
+    .g-card img { border-radius: 12px; flex: none; }
+    .g-card b { display: block; font-size: 15px; line-height: 1.6; }
+    .g-card span { display: block; font-size: 13px; line-height: 1.8; color: var(--gray-light); }
+    .g-table { overflow-x: auto; margin: 16px 0; }
+    .g-table table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 14px; line-height: 1.7; }
+    .g-table th, .g-table td { border-bottom: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; color: var(--gray-light); }
+    .g-table th { color: var(--white); font-weight: 500; }
+    .g-src { font-size: 13px; }
+    .g-pr { display: inline-block; font-size: 12px; border: 1px solid currentColor; border-radius: 4px; padding: 0 6px; margin-right: 8px; }
+</style>
+</head>
+<body>
+<header>
+  <a href="/apps/" class="header-logo">St<span>.</span>Arkid<span class="header-logo-sub">/ Apps</span></a>
+  <nav class="header-nav"><a href="/apps/">アプリ一覧</a><a href="/apps/guide/">学習ガイド</a></nav>
+</header>
+<main>
+  <nav class="crumbs" aria-label="パンくずリスト"><a href="/">St.Arkid</a> › <a href="/apps/">自社アプリ</a> › <a href="/apps/guide/">学習ガイド</a> › ITパスポート計算問題の解き方｜損益分岐点など4つの型を例題で</nav>
+  <p class="eyebrow">資格試験</p>
+  <h1>ITパスポート計算問題の解き方｜損益分岐点など4つの型を例題で<small>損益分岐点・稼働率・2進数・アローダイアグラム</small></h1>
+  <p class="lead">計算問題を見ると手が止まる人は、式の意味があいまいなまま覚えていることが多いです。ここでは四則計算だけで解ける4つの型を、例題を一つずつ使って確かめます。</p>
+  <p class="notice">このページに他社の広告リンクはありません。紹介しているアプリは、このサイトを運営する St.Arkid が開発したものです。<br>更新日: 2026-12-25。日程・料金・制度は変わることがあります。申し込む前に公式サイトで確かめてください。</p>
+  <h2>この記事の要点</h2>
+  <ul><li>損益分岐点は固定費を1個あたりのもうけで割る</li><li>稼働率は直列なら掛け、並列なら両方止まる確率を引く</li><li>2進数は右から1、2、4、8の重みを足す</li><li>アローダイアグラムはいちばん長い経路が全体の日数</li></ul>
+  <h2>損益分岐点：固定費を回収する個数</h2>
+  <p><b>例題</b>　固定費が600,000円、販売価格が1個1,500円、変動費が1個900円の商品があります。利益がゼロになる販売個数はいくつですか。</p>
+  <p>1個売るごとに残るのは1,500−900＝600円です。固定費を賄うには600,000÷600＝<b>1,000個</b>、売上高では1,500,000円になります。</p>
+  <p>利益を300,000円出したい場合は、固定費に目標の利益を足してから割ります。(600,000＋300,000)÷600＝1,500個です。</p>
+  <h2>稼働率：つなぎ方で式を選ぶ</h2>
+  <p>稼働率は、MTBF（平均故障間隔）÷(MTBF＋MTTR（平均修復時間）)で求めます。MTBFが90時間、MTTRが10時間なら、90÷100＝0.9です。</p>
+  <p><b>例題</b>　稼働率0.9の装置Aと0.8の装置Bを、直列と並列につなぐとそれぞれいくつになりますか。</p>
+  <div class="g-table"><table><thead><tr><th scope="col">つなぎ方</th><th scope="col">動く条件</th><th scope="col">計算</th><th scope="col">稼働率</th></tr></thead><tbody><tr><th scope="row">直列</th><td>両方が動く</td><td>0.9×0.8</td><td>0.72</td></tr><tr><th scope="row">並列</th><td>どちらかが動く</td><td>1−(0.1×0.2)</td><td>0.98</td></tr></tbody></table></div>
+  <p>答えが出たら大小を確認します。直列は元のどちらよりも低く、並列は高くなります。逆になっていれば式の選び間違いです。</p>
+  <h2>2進数：位の重みを書き出す</h2>
+  <p><b>例題</b>　2進数の1011と0110を足すと、10進数でいくつですか。</p>
+  <p>位の重みは左から8、4、2、1です。1011は8＋2＋1＝11、0110は4＋2＝6なので、合計は<b>17</b>。2進数では10001になります。</p>
+  <div class="g-table"><table><thead><tr><th scope="col">重み</th><th scope="col">16</th><th scope="col">8</th><th scope="col">4</th><th scope="col">2</th><th scope="col">1</th></tr></thead><tbody><tr><th scope="row">25を表す</th><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td></tr></tbody></table></div>
+  <p>10進数を2進数にするときは、大きい重みから引いていきます。25は16、8、1の和なので11001です。あわせて、8ビットで表せる値が2の8乗で256通りになることも覚えておきましょう。</p>
+  <!-- AFFILIATE:itpass-keisan:book 空き枠（scripts/articles/_affiliate.json に足すと出る） -->
+  <h2>アローダイアグラム：最長の経路を探す</h2>
+  <p><b>例題</b>　次の作業を進めます。全体は最短で何日かかりますか。</p>
+  <div class="g-table"><table><thead><tr><th scope="col">作業</th><th scope="col">日数</th><th scope="col">先に終える必要がある作業</th></tr></thead><tbody><tr><th scope="row">A</th><td>3日</td><td>なし</td></tr><tr><th scope="row">B</th><td>4日</td><td>なし</td></tr><tr><th scope="row">C</th><td>4日</td><td>A</td></tr><tr><th scope="row">D</th><td>2日</td><td>B</td></tr><tr><th scope="row">E</th><td>3日</td><td>CとD</td></tr></tbody></table></div>
+  <p>経路はA→C→Eが3＋4＋3＝10日、B→D→Eが4＋2＋3＝9日です。全体は長いほうの<b>10日</b>で、A→C→Eがクリティカルパスです。</p>
+  <p>Bの経路には1日の余裕があります。Bが1日遅れても全体は10日のままですが、Aが1日遅れると11日になります。</p>
+  <h2>本番で時間を使いすぎないコツ</h2>
+  <ul><li>何を聞かれているか（個数か金額か、日数か余裕か）に印を付けるつもりで読む</li><li>単位をそろえてから計算する</li><li>図がない問題は、自分で簡単な図や表にする</li><li>1分ほど考えて式が立たなければ、後回しにする</li></ul>
+  <h2>仕上げの練習問題</h2>
+  <p>式を見ずに解いてから、下の答えと比べてください。</p>
+  <ol><li>固定費400,000円、価格800円、変動費300円のときの損益分岐点の販売個数</li><li>稼働率0.9の装置を2台並列にしたときの稼働率</li><li>2進数1101を10進数で表した値</li><li>上のアローダイアグラムで、Dが2日から4日に延びたときの全体の日数</li></ol>
+  <div class="g-table"><table><thead><tr><th scope="col">問題</th><th scope="col">答え</th><th scope="col">考え方</th></tr></thead><tbody><tr><th scope="row">1</th><td>800個</td><td>400,000÷(800−300)</td></tr><tr><th scope="row">2</th><td>0.99</td><td>1−0.1×0.1</td></tr><tr><th scope="row">3</th><td>13</td><td>8＋4＋1</td></tr><tr><th scope="row">4</th><td>11日</td><td>B→D→Eが4＋4＋3になる</td></tr></tbody></table></div>
+  <p>4問目は、延びる前は余裕のあった経路が、いちばん長い経路に入れ替わる例です。日数が変わる問題では、すべての経路を足し直してください。</p>
+  <p>解き直すときは、答えの数字だけでなく「どの型か」「最初に何を求めたか」を一行で残します。次に同じ型が出たとき、その一行を見れば手順を思い出せます。数字を変えて自分で問題を作るのも、式の意味を確かめるよい練習になります。</p>
+  <h2>計算問題の練習に使う教材</h2>
+  <p>型を理解する段階と、速く解く段階で使い分けます。</p>
+  <div class="g-table"><table><thead><tr><th scope="col">種類</th><th scope="col">向いている人</th><th scope="col">良い点</th><th scope="col">気をつけたい点</th></tr></thead><tbody><tr><th scope="row">解説の詳しい参考書</th><td>式の意味からつまずく人</td><td>図を使って順に理解できる</td><td>読んだあと自分で解き直す</td></tr><tr><th scope="row">問題演習アプリ</th><td>短い時間で反復したい人</td><td>間違えた型をくり返せる</td><td>紙にメモして解く習慣も残す</td></tr><tr><th scope="row">過去問の演習サイト</th><td>出題の形に慣れたい人</td><td>数字や聞き方の違いを多く試せる</td><td>古い制度の分類が混ざる場合がある</td></tr></tbody></table></div>
+  <h2>この記事に関係する St.Arkid のアプリ</h2>
+  <p>広告や有料プランの有無は、各アプリのページで確かめてください。</p>
+  <div class="g-cards"><a class="g-card" href="/apps/itPassport/"><img src="/apps/itPassport/icon.webp" width="56" height="56" alt="" loading="lazy"><div><b>ITパスポート ドリル</b><span>iパス600問・本番形式の模試</span></div></a><div class="stores"><a class="store-badge" href="https://apps.apple.com/jp/app/id6839501760" rel="noopener"><img src="/apps/badges/app-store.svg" width="109" height="40" alt="ITパスポート ドリル を App Store からダウンロード"></a><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.st.arkid.itPassport" rel="noopener"><img src="/apps/badges/google-play.png" width="135" height="40" alt="ITパスポート ドリル を Google Play で手に入れよう"></a></div></div>
+  <!-- AFFILIATE:itpass-keisan:course 空き枠（scripts/articles/_affiliate.json に足すと出る） -->
+  <h2>よくある質問</h2>
+  <details><summary>電卓は持ち込めますか？</summary><p>持ち込みの可否や画面上の機能は、受験前に公式の受験案内で確認してください。練習では筆算に慣れておくと安心です。</p></details>
+  <details><summary>数学が苦手でも解けますか？</summary><p>この記事の4つの型は四則計算とべき乗が中心です。式の意味を言葉で説明できるようにすると解きやすくなります。</p></details>
+  <details><summary>2027年4月からの新制度でも役立ちますか？</summary><p>計算の考え方そのものは使えますが、出題範囲と配分は変わります。新制度で受ける人はIPAのシラバス案を確認してください。</p></details>
+  <h2>参考にした情報</h2>
+  <ul class="g-src"><li><a href="https://www3.jitec.ipa.go.jp/JitesCbt/html/about/range.html" rel="noopener" target="_blank">試験内容・出題範囲（ITパスポート試験）</a></li><li><a href="https://www.ipa.go.jp/shiken/syllabus/henkou/2026/20261222.html" rel="noopener" target="_blank">2027年度以降の試験制度について（IPA）</a></li></ul>
+  <h2>あわせて読みたい記事</h2>
+  <ul><li><a href="/apps/guide/itpass-exam/">ITパスポート2027年の日程｜休止・再開と4月の新制度の注意点</a></li><li><a href="/apps/guide/touroku-exam/">登録販売者試験の合格基準と日程｜2026年度実績と2027年の準備</a></li><li><a href="/apps/guide/touroku-dai3sho/">登録販売者 第3章の覚え方｜主な医薬品とその作用を整理するコツ</a></li><li><a href="/apps/guide/hisho-exam/">秘書検定2級・3級の合格基準と勉強法｜2027年に受ける人の準備</a></li><li><a href="/apps/guide/hisho-keigo/">秘書検定の敬語・席次・慶弔の覚え方｜2級3級の頻出ポイント</a></li><li><a href="/apps/guide/fp3-exam/">FP3級の試験日程2026・2027年度｜CBT休止期間と合格基準</a></li><li><a href="/apps/guide/">学習ガイドの一覧</a></li></ul>
+</main>
+<footer>
+  <a href="/" class="footer-logo">St<span>.</span>Arkid</a>
+  <nav class="footer-nav" aria-label="フッターナビゲーション">
+    <a href="/apps/guide/">学習ガイド</a> <a href="/apps/">アプリ一覧</a> <a href="/company/">会社概要</a> <a href="/privacy">プライバシーポリシー</a>
+  </nav>
+  <div class="footer-copy">© 2026 St.Arkid. All rights reserved.</div>
+</footer>
+</body>
+</html>

@@ -6,6 +6,7 @@
 名前と一言は apps/index.html の一覧から取る。アプリを足したら一覧に載せ、GROUPS に入れて流し直す。
 使い方: python3 scripts/gen-related.py && python3 scripts/gen-sitemap.py
 """
+import json
 import re
 from pathlib import Path
 
@@ -63,8 +64,20 @@ def load_guides():
     return out
 
 
+def load_articles():
+    """解説記事（scripts/articles/）をアプリごとに集める。"""
+    d = ROOT / 'scripts/articles'
+    out = {}
+    for m in json.loads((d / '_meta.json').read_text())['articles']:
+        f = d / f'{m["slug"]}.json'
+        if f.exists():
+            for a in m['apps']:
+                out.setdefault(a, []).append((m['slug'], json.loads(f.read_text())['title']))
+    return out
+
+
 def main():
-    apps, guides = load_apps(), load_guides()
+    apps, guides, articles = load_apps(), load_guides(), load_articles()
     grouped = {a for g in GROUPS for a in g}
     assert grouped == set(apps), f'GROUPS と一覧の差: {grouped ^ set(apps)}'
     assert guides, 'gen-guides.py から PAGES を読めない'
@@ -81,6 +94,8 @@ def main():
                *(f'    <a href="{u}">{n}<span>{d}</span></a>' for u, n, d in EXTRA.get(slug, [])), '  </div>']
         for g, title in guides.get(slug, []):
             out.append(f'  <p>学習ガイド: <a href="../guide/{g}/">{title}</a></p>')
+        if slug in articles:
+            out += ['  <h2>解説記事</h2>', '  <ul>', *(f'    <li><a href="../guide/{s}/">{t}</a></li>' for s, t in articles[slug]), '  </ul>']
         out += ['  <h2>St.Arkid のほかのアプリ</h2>', '  <div class="others">', *map(card, rest), '  </div>', '  ' + END]
         f = ROOT / 'apps' / slug / 'index.html'
         h = f.read_text()
