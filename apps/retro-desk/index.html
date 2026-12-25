@@ -76,10 +76,18 @@
         },
         {
           "@type": "Question",
-          "name": "タイマー完了はバックグラウンドで通知されますか？",
+          "name": "タイマーが終わったら通知されますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "音とバイブはアプリを開いている間だけ作動します。アプリを閉じても終了時刻は覚えているので、開き直すと続きから確認できます。"
+            "text": "音とバイブはアプリを開いている間だけ作動します（バックグラウンドの通知はありません）。アプリを閉じても終了時刻は覚えているので、開き直すと続きから確認できます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Web 版はありますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ありません。iPhone・iPad・Android のアプリとして提供します。"
           }
         }
       ]
@@ -115,7 +123,7 @@
     }
   ]
 }
-  </script>
+</script>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -263,18 +271,22 @@
   <div lang="de" class="contact" style="margin-top:12px"><p><strong>Retro Desk</strong>（Deutsch）<br>Eine Uhr-, Pomodoro-Timer- und Haftnotizen-App im Retro-PC-Look von St.Arkid. Pixelziffern-Uhr in einem klassischen Fenster (12/24 Stunden, Sekunden optional, 3 Farbthemen); Pomodoro-Timer (25/5/15 Minuten oder individuell 1–180 Minuten, Ton und Vibration am Ende bei geöffneter App, heutige Fokus-Zähler, läuft nach dem Schließen der App weiter); Haftnotizen mit Text oder Checklisten (anheften, erledigen, 4 Farben, Löschen rückgängig, bis zu 60); und ein Tischuhr-Modus im Vollbild, hoch oder quer, bei dem der Bildschirm an bleibt. Komplett kostenlos, ohne Werbung, ohne In-App-Käufe, ohne Anmeldung, funktioniert offline. iPhone, iPad und Android.</p><p>App Store / Google Play: bald verfügbar<br><a href="support">Support & Kontakt</a> ・ <a href="privacy">Datenschutzerklärung</a> ・ <a href="terms">Nutzungsbedingungen</a></p></div>
   <div lang="ko" class="contact" style="margin-top:12px"><p><strong>레트로 데스크</strong>（한국어）<br>St.Arkid의 레트로 PC 감성 시계·포모도로 타이머·스티커 메모 앱. 옛날 PC 창 속 도트 숫자 시계(12/24시간, 초 표시 선택, 색상 테마 3종), 포모도로 타이머(25/5/15분 또는 1~180분 사용자 설정, 앱을 열어 둔 동안 시간이 되면 소리와 진동, 오늘의 집중 횟수 기록, 앱을 닫아도 이어서 진행), 텍스트·체크리스트 스티커 메모(고정, 완료, 4가지 색, 삭제 취소, 최대 60장), 세로·가로 전체 화면 탁상시계 모드(화면 켜짐 유지). 완전 무료, 광고 없음, 인앱 결제 없음, 가입 불필요, 오프라인 사용 가능. iPhone, iPad, Android.</p><p>App Store / Google Play: 곧 출시<br><a href="support">지원 및 문의</a> ・ <a href="privacy">개인정보 처리방침</a> ・ <a href="terms">이용약관</a></p></div>
   <div lang="zh-Hant" class="contact" style="margin-top:12px"><p><strong>復古桌面</strong>（繁體中文）<br>St.Arkid 的復古電腦風時鐘、番茄鐘計時器與便利貼應用程式。老式電腦視窗中的像素數字時鐘（12/24 小時制、可顯示秒數、3 種配色主題）；番茄鐘計時器（25/5/15 分鐘預設，或自訂 1～180 分鐘，App 開啟期間時間到會以聲音與震動提醒，記錄今日專注次數，關閉 App 後可接續計時）；文字或清單便利貼（釘選、完成、4 種顏色、可復原刪除、最多 60 張）；以及直式、橫式皆可的全螢幕座鐘模式，螢幕保持恆亮。完全免費、無廣告、無內購、無需註冊，可離線使用。支援 iPhone、iPad 與 Android。</p><p>App Store / Google Play：即將推出<br><a href="support">支援與聯絡</a> ・ <a href="privacy">隱私權政策</a> ・ <a href="terms">使用條款</a></p></div>
+  <!-- 関連アプリ: scripts/gen-related.py で生成 -->
+  <h2>関連するアプリ</h2>
+  <div class="others">
+    <a href="../posture-reminder/">せのび<span>姿勢・ストレッチの休憩通知</span></a>
+    <a href="../shuchu/">集中。<span>気が散るアプリをブロックして集中</span></a>
+    <a href="../dopagaki/">歩いてドパガキ<span>歩いた分だけスマホが使えるアプリ制限</span></a>
+    <a href="../study-dopagaki/">勉強してドパガキ<span>勉強するまでSNSも動画も開けない</span></a>
+    <a href="../urge-surf/">ひと呼吸。<span>衝動を波のようにやり過ごす</span></a>
+  </div>
   <h2>St.Arkid のほかのアプリ</h2>
   <div class="others">
-    <a href="../toride/">とりで陣取り<span>6×6 の盤で砦を建てて奪い合う</span></a>
-    <a href="../futari-mahjong/">サシ麻雀<span>CPU と 1 対 1 の 2 人麻雀</span></a>
-    <a href="../platelog/">PlateLog<span>撮るだけでカロリーとPFCを推定</span></a>
     <a href="../ippon-board/">大喜利IPPON!<span>みんなのスマホで大喜利を審査</span></a>
     <a href="../temoto-crm/">てもとCRM<span>ノーコードで作る、手元の顧客管理</span></a>
     <a href="../komemi/">Comemi<span>機内でもコメントと一緒に動画を</span></a>
-    <a href="../dopagaki/">歩いてドパガキ<span>歩いた分だけスマホが使えるアプリ制限</span></a>
     <a href="../mechanic-exam/">整備士3級 合格ドリル<span>三級自動車整備士（総合）の学科対策</span></a>
     <a href="../ad-alarm/">強制起床 - 広告を見ないと止まらない目覚まし<span>動画を1本見るまで鳴り続ける二度寝防止アラーム</span></a>
-    <a href="../shuchu/">集中。<span>気が散るアプリをブロックして集中</span></a>
     <a href="../kyotecount/">共テカウント<span>共通テストまでの残り日数と勉強法</span></a>
     <a href="../medical-wordbook/">医療英単語<span>医療系の英単語を効率よく学ぶ</span></a>
     <a href="../woradi/">WORaDi<span>単語帳 × AI</span></a>
@@ -291,16 +303,46 @@
     <a href="../carquiz/">クルマ通検定<span>車好きのための7ジャンル318問クイズ</span></a>
     <a href="../otoate/">イントロQ<span>出だし数秒で当てる早押し音楽クイズ</span></a>
     <a href="../daihon/">ダイホン<span>台本を読み上げて台詞を覚える</span></a>
-    <a href="../study-dopagaki/">勉強してドパガキ<span>勉強するまでSNSも動画も開けない</span></a>
     <a href="../wait/">待った。<span>衝動買いを冷却期間で防ぐ</span></a>
-    <a href="../urge-surf/">ひと呼吸。<span>衝動を波のようにやり過ごす</span></a>
+    <a href="../platelog/">PlateLog<span>撮るだけでカロリーとPFCを推定</span></a>
     <a href="../igakuAnki/">医学 暗記ドリル<span>解剖学・生理学の4択一問一答</span></a>
     <a href="../kangoKokushi/">看護師国試 一問一答ドリル<span>看護師国試を4択の一問一答で</span></a>
     <a href="../eitangoDrill/">英単語ドリル<span>英単語を4択で覚える。復習つき</span></a>
-    <a href="../todofukenKokki/">都道府県・国旗クイズ<span>県庁所在地・名産・国旗・首都を4択で</span></a>
-    <a href="../kuku-keisan/">九九・計算ドリル<span>小学1〜3年の九九・たし算・ひき算</span></a>
     <a href="../rekishiGoro/">歴史の年号 語呂合わせ<span>日本史・世界史の年号を語呂で暗記</span></a>
+    <a href="../kaigoFukushi/">介護福祉士 国試ドリル<span>パート合格対応・5択698問と模試</span></a>
+    <a href="../iryoJimu/">医療事務ドリル<span>レセプト・点数計算の練習問題</span></a>
+    <a href="../itPassport/">ITパスポート ドリル<span>iパス600問・本番形式の模試</span></a>
+    <a href="../hishoKentei/">秘書検定ドリル 2級・3級<span>5択632問と模試・敬語や席次の図つき</span></a>
+    <a href="../nandokuKanji/">難読漢字と四字熟語<span>大人の漢字クイズ・読みと意味</span></a>
+    <a href="../nanikiru/">何切る道場<span>麻雀の何切る問題・牌効率ドリル</span></a>
+    <a href="../kotowazaKids/">ことわざキッズ<span>小学生のことわざ・慣用句クイズ</span></a>
+    <a href="../medInterview/">医学部面接ドリル<span>質問200問と答え方の型で面接練習</span></a>
+    <a href="../kyotsuScore/">共テスコアノート<span>共通テスト模試の点数記録とボーダー比較</span></a>
+    <a href="../shoronbun/">小論文れんしゅう帳<span>お題150・字数カウント・原稿用紙</span></a>
+    <a href="../quitSmoke/">1本まって<span>吸いたい時にひと息・本数を記録</span></a>
+    <a href="../ai-kakeibo/">AI家計簿<span>レシートを撮るだけで家計簿に</span></a>
+    <a href="../gift-draw/">プレゼント交換くじ<span>誰が誰に贈るかをくじで決める</span></a>
+    <a href="../cardList/">カード送り先リスト<span>年賀状・クリスマスカードの送受信を管理</span></a>
+    <a href="../one-line-diary/">つづり<span>1日1行だけ書く日記</span></a>
+    <a href="../yoru-film/">よるフィルム<span>夜に撮って、朝に現像</span></a>
+    <a href="../pillLog/">のんだ記録<span>薬・サプリの飲み忘れ防止</span></a>
+    <a href="../gomi-no-hi/">きょうあすゴミ<span>今日と明日のゴミが分かる通知</span></a>
+    <a href="../futari-mahjong/">サシ麻雀<span>CPU と 1 対 1 の 2 人麻雀</span></a>
+    <a href="../wobble-tower/">ぐらぐらタワー<span>30 秒でどこまで高く積める？</span></a>
+    <a href="../typing-run/">タイピングラン<span>単語を打って、障害物をこわせ！</span></a>
+    <a href="../idle-lab/">放置ラボ 論文工場<span>研究者を雇って論文を量産しよう</span></a>
+    <a href="../toride/">とりで陣取り<span>6×6 の盤で砦を建てて奪い合う</span></a>
+    <a href="../game-hitofude/">ひと筆パズル<span>全マスを一筆でなぞる脳トレパズル</span></a>
+    <a href="../kanji-fusion/">漢字合体バトル<span>部首カードを合体して漢字で戦う</span></a>
+    <a href="../kuku-keisan/">九九・計算ドリル<span>小学1〜3年の九九・たし算・ひき算</span></a>
+    <a href="../todofukenKokki/">都道府県・国旗クイズ<span>県庁所在地・名産・国旗・首都を4択で</span></a>
+    <a href="../butaiura/">ぶたいうら<span>劇団・公演の制作をチームで管理</span></a>
+    <a href="../anniday/">Anniday（アニデイ）<span>記念日を「あと○日」「○日目」で数える</span></a>
+    <a href="../fridgeInventory/">冷蔵庫ノート<span>冷蔵庫の中身と賞味期限がひと目でわかる</span></a>
+    <a href="../anger-log/">6秒まって<span>怒りに気づいてひと息おく・記録</span></a>
+    <a href="../subscription-tracker/">サブスク家計簿<span>サブスクの合計と更新日を管理</span></a>
   </div>
+  <!-- /関連アプリ -->
 </main>
 <footer>
   <a href="../../" class="footer-logo">St<span>.</span>Arkid</a>

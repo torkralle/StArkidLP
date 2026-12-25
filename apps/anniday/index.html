@@ -61,15 +61,15 @@
           "name": "料金はかかりますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "基本無料です。バナー広告が 1 枠表示されます。Premium（自動更新サブスクリプション、7 日間の無料体験つき）に登録すると、広告オフ・プレミアムテーマ・写真背景の明るさ調整が使えます。"
+            "text": "基本無料です。バナー広告が 1 枠表示されます。Premium（自動更新サブスクリプション、7 日間の無料体験つき）に登録すると、広告オフ・プレミアムテーマ・写真背景の明るさ調整が使えます。価格は購入画面に表示されます。"
           }
         },
         {
           "@type": "Question",
-          "name": "データはどこに保存されますか？",
+          "name": "アカウント登録は必要ですか？データはどこに保存されますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "記念日・写真・設定は端末の中だけに保存し、当社のサーバーには送りません。アカウント登録も不要です。"
+            "text": "アカウント登録は不要です。記念日・写真・設定は端末の中だけに保存し、当社のサーバーには送りません。"
           }
         },
         {
@@ -77,7 +77,31 @@
           "name": "通知はいつ届きますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "記念日ごとに「当日」「1 日前」「1 週間前」を選べます。通知時刻は設定で変えられます。"
+            "text": "記念日ごとに「当日」「1 日前」「1 週間前」のオン・オフを選べます。通知する時刻は設定で変更できます。通知を受け取るには、端末の通知を許可してください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "写真はどこかに送られますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。記念日の背景に使う写真は、写真ライブラリから選んだものだけを使い、端末の外へは出しません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "機種変更するときはどうすればいいですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "設定から記念日のデータを JSON ファイルで書き出し、新しい端末で読み込んでください。クラウドでの自動同期はありません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Premium はどうやって解約しますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "App Store（iPhone・iPad）または Google Play（Android）の購読管理から解約できます。無料体験中に解約すれば課金されません。詳しくはサポートをご覧ください。"
           }
         }
       ]
@@ -113,7 +137,7 @@
     }
   ]
 }
-  </script>
+</script>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -271,11 +295,16 @@
   <div lang="ko" class="contact" style="margin-top:12px"><p><strong>Anniday</strong>（한국어）<br>St.Arkid의 기념일 카운트 앱. 기념일을 등록하면 "D-N" 또는 "N일째"를 한눈에 확인할 수 있고, 100일·1000일·반복 숫자·주년 같은 기념일 마일스톤을 자동으로 계산합니다. 당일·전날·1주 전 로컬 알림, 홈 화면 위젯, 카테고리, 고정, 정렬, 사진·색상 배경, 테마, JSON 백업을 지원합니다. 7개 언어. 계정 불필요, 사진을 포함한 모든 데이터는 기기에만 저장됩니다. 구글 애드몹 배너 광고 1개가 표시되는 무료 앱이며, 선택 사항인 Premium 자동 갱신 구독(7일 무료 체험, App Store / Google Play에서 관리)으로 광고 제거, 프리미엄 테마, 사진 밝기 조절을 이용할 수 있습니다. iPhone, iPad, Android.</p><p><a href="https://apps.apple.com/jp/app/id6845371240" rel="noopener">App Store</a> ・ Google Play: 곧 출시<br><a href="support">지원 및 문의</a> ・ <a href="privacy">개인정보 처리방침</a> ・ <a href="terms">이용약관</a></p></div>
   <div lang="zh-Hant" class="contact" style="margin-top:12px"><p><strong>Anniday</strong>（繁體中文）<br>St.Arkid 的紀念日倒數計日應用程式。登錄紀念日後，一眼就能看到「還有 N 天」或「第 N 天」，100 天、1000 天、重複數字與週年等里程碑會自動計算。支援當天、前一天、一週前的本機通知、主畫面小工具、分類、釘選、排序、照片或顏色背景、主題與 JSON 備份。支援 7 種語言。無需帳號，包含照片在內的所有資料僅儲存在裝置中。免費使用，顯示 1 個 Google AdMob 橫幅廣告；可選的 Premium 自動續訂訂閱（7 天免費試用，於 App Store / Google Play 管理）可關閉廣告，並提供進階主題與照片亮度調整。支援 iPhone、iPad 與 Android。</p><p><a href="https://apps.apple.com/jp/app/id6845371240" rel="noopener">App Store</a> ・ Google Play：即將推出<br><a href="support">支援與聯絡</a> ・ <a href="privacy">隱私權政策</a> ・ <a href="terms">使用條款</a></p></div>
 
+  <!-- 関連アプリ: scripts/gen-related.py で生成 -->
+  <h2>関連するアプリ</h2>
+  <div class="others">
+    <a href="../cardList/">カード送り先リスト<span>年賀状・クリスマスカードの送受信を管理</span></a>
+    <a href="../gift-draw/">プレゼント交換くじ<span>誰が誰に贈るかをくじで決める</span></a>
+    <a href="../yoru-film/">よるフィルム<span>夜に撮って、朝に現像</span></a>
+    <a href="../one-line-diary/">つづり<span>1日1行だけ書く日記</span></a>
+  </div>
   <h2>St.Arkid のほかのアプリ</h2>
   <div class="others">
-    <a href="../toride/">とりで陣取り<span>6×6 の盤で砦を建てて奪い合う</span></a>
-    <a href="../futari-mahjong/">サシ麻雀<span>CPU と 1 対 1 の 2 人麻雀</span></a>
-    <a href="../platelog/">PlateLog<span>撮るだけでカロリーとPFCを推定</span></a>
     <a href="../ippon-board/">大喜利IPPON!<span>みんなのスマホで大喜利を審査</span></a>
     <a href="../temoto-crm/">てもとCRM<span>ノーコードで作る、手元の顧客管理</span></a>
     <a href="../komemi/">Comemi<span>機内でもコメントと一緒に動画を</span></a>
@@ -302,14 +331,42 @@
     <a href="../study-dopagaki/">勉強してドパガキ<span>勉強するまでSNSも動画も開けない</span></a>
     <a href="../wait/">待った。<span>衝動買いを冷却期間で防ぐ</span></a>
     <a href="../urge-surf/">ひと呼吸。<span>衝動を波のようにやり過ごす</span></a>
+    <a href="../platelog/">PlateLog<span>撮るだけでカロリーとPFCを推定</span></a>
     <a href="../igakuAnki/">医学 暗記ドリル<span>解剖学・生理学の4択一問一答</span></a>
     <a href="../kangoKokushi/">看護師国試 一問一答ドリル<span>看護師国試を4択の一問一答で</span></a>
     <a href="../eitangoDrill/">英単語ドリル<span>英単語を4択で覚える。復習つき</span></a>
-    <a href="../todofukenKokki/">都道府県・国旗クイズ<span>県庁所在地・名産・国旗・首都を4択で</span></a>
-    <a href="../kuku-keisan/">九九・計算ドリル<span>小学1〜3年の九九・たし算・ひき算</span></a>
-    <a href="../retro-desk/">レトロデスク<span>ドット風ポモドーロで集中、置き時計にも</span></a>
     <a href="../rekishiGoro/">歴史の年号 語呂合わせ<span>日本史・世界史の年号を語呂で暗記</span></a>
+    <a href="../kaigoFukushi/">介護福祉士 国試ドリル<span>パート合格対応・5択698問と模試</span></a>
+    <a href="../iryoJimu/">医療事務ドリル<span>レセプト・点数計算の練習問題</span></a>
+    <a href="../itPassport/">ITパスポート ドリル<span>iパス600問・本番形式の模試</span></a>
+    <a href="../hishoKentei/">秘書検定ドリル 2級・3級<span>5択632問と模試・敬語や席次の図つき</span></a>
+    <a href="../nandokuKanji/">難読漢字と四字熟語<span>大人の漢字クイズ・読みと意味</span></a>
+    <a href="../nanikiru/">何切る道場<span>麻雀の何切る問題・牌効率ドリル</span></a>
+    <a href="../kotowazaKids/">ことわざキッズ<span>小学生のことわざ・慣用句クイズ</span></a>
+    <a href="../medInterview/">医学部面接ドリル<span>質問200問と答え方の型で面接練習</span></a>
+    <a href="../kyotsuScore/">共テスコアノート<span>共通テスト模試の点数記録とボーダー比較</span></a>
+    <a href="../shoronbun/">小論文れんしゅう帳<span>お題150・字数カウント・原稿用紙</span></a>
+    <a href="../quitSmoke/">1本まって<span>吸いたい時にひと息・本数を記録</span></a>
+    <a href="../ai-kakeibo/">AI家計簿<span>レシートを撮るだけで家計簿に</span></a>
+    <a href="../posture-reminder/">せのび<span>姿勢・ストレッチの休憩通知</span></a>
+    <a href="../pillLog/">のんだ記録<span>薬・サプリの飲み忘れ防止</span></a>
+    <a href="../gomi-no-hi/">きょうあすゴミ<span>今日と明日のゴミが分かる通知</span></a>
+    <a href="../futari-mahjong/">サシ麻雀<span>CPU と 1 対 1 の 2 人麻雀</span></a>
+    <a href="../wobble-tower/">ぐらぐらタワー<span>30 秒でどこまで高く積める？</span></a>
+    <a href="../typing-run/">タイピングラン<span>単語を打って、障害物をこわせ！</span></a>
+    <a href="../idle-lab/">放置ラボ 論文工場<span>研究者を雇って論文を量産しよう</span></a>
+    <a href="../toride/">とりで陣取り<span>6×6 の盤で砦を建てて奪い合う</span></a>
+    <a href="../game-hitofude/">ひと筆パズル<span>全マスを一筆でなぞる脳トレパズル</span></a>
+    <a href="../kanji-fusion/">漢字合体バトル<span>部首カードを合体して漢字で戦う</span></a>
+    <a href="../kuku-keisan/">九九・計算ドリル<span>小学1〜3年の九九・たし算・ひき算</span></a>
+    <a href="../todofukenKokki/">都道府県・国旗クイズ<span>県庁所在地・名産・国旗・首都を4択で</span></a>
+    <a href="../retro-desk/">レトロデスク<span>ドット風ポモドーロで集中、置き時計にも</span></a>
+    <a href="../butaiura/">ぶたいうら<span>劇団・公演の制作をチームで管理</span></a>
+    <a href="../fridgeInventory/">冷蔵庫ノート<span>冷蔵庫の中身と賞味期限がひと目でわかる</span></a>
+    <a href="../anger-log/">6秒まって<span>怒りに気づいてひと息おく・記録</span></a>
+    <a href="../subscription-tracker/">サブスク家計簿<span>サブスクの合計と更新日を管理</span></a>
   </div>
+  <!-- /関連アプリ -->
 </main>
 <footer>
   <a href="../../" class="footer-logo">St<span>.</span>Arkid</a>
