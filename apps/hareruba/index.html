@@ -150,6 +150,11 @@
     th { background: var(--card); color: var(--white); }
     .table-wrap { overflow-x: auto; }
     ol { color: var(--gray-light); font-size: 15px; padding-left: 1.6em; margin: 8px 0; }
+    .others { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px; margin-top: 12px; }
+    .others a { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; color: var(--white); text-decoration: none; font-size: 14px; }
+    .others a:hover { border-color: var(--accent); }
+    .others span { display: block; font-size: 12px; color: var(--gray); }
+    .notice { background: var(--card); border: 1px solid var(--accent); border-radius: 12px; padding: 14px 18px; margin-top: 16px; }
   </style>
   <meta name="google-adsense-account" content="ca-pub-1468496302380146">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1468496302380146" crossorigin="anonymous"></script>
@@ -164,6 +169,8 @@
   <p class="eyebrow">App</p>
   <h1>ハレルバ</h1>
   <p class="lead">店内の空き壁を広告枠にして、広告主に月額で貸し出せるマッチングサービス（日本国内向け）。</p>
+  <p class="notice"><strong>準備中です。</strong>アプリはまだ公開していません。いまは、見本データで動く Web デモで画面と流れを試せます（実際の申込みや支払いはできません）。</p>
+  <p><a href="https://hareruba-demo.netlify.app" rel="noopener">Web デモを試す →</a></p>
   <h2>掲載者（店舗など）の使い方</h2>
   <ol><li>メールアドレスに届くリンクからログインし、空き壁の写真・場所・料金の目安を入力して枠を登録します。</li><li>当社の審査が終わると、枠が公開されます。QR つきの募集紙 PDF を出して、店内でも募集できます。</li><li>広告主から申込みが届いたら、内容を確認して承認します。承認すると契約が成立します。</li><li>売上は、当社が手数料を差し引いて Stripe を通じて送金します。手数料はサービス内に表示します。</li></ol>
   <h2>広告主の使い方</h2>
@@ -175,6 +182,79 @@
   <details><summary>途中で解約できますか？</summary><p>契約画面から解約できます。次の更新日で契約が終わり、それまでは掲載が続きます。期間の途中での日割りの返金はありません。</p></details>
   <h2>リンク</h2>
   <ul><li><a href="https://hareruba-demo.netlify.app" rel="noopener">Web 版（デモ）を見る</a></li><li><a href="support">サポート</a></li><li><a href="terms">利用規約</a></li><li><a href="privacy">プライバシーポリシー</a></li><li><a href="delete">アカウントの削除</a></li></ul>
+  <!-- 関連アプリ: scripts/gen-related.py で生成 -->
+  <h2>関連するアプリ</h2>
+  <div class="others">
+    <a href="../butaiura/">ぶたいうら<span>劇団・公演の制作をチームで管理</span></a>
+    <a href="../daihon/">ダイホン<span>台本を読み上げて台詞を覚える</span></a>
+    <a href="../temoto-crm/">てもとCRM<span>ノーコードで作る、手元の顧客管理</span></a>
+  </div>
+  <h2>St.Arkid のほかのアプリ</h2>
+  <div class="others">
+    <a href="../ippon-board/">大喜利IPPON!<span>みんなのスマホで大喜利を審査</span></a>
+    <a href="../komemi/">Comemi<span>機内でもコメントと一緒に動画を</span></a>
+    <a href="../dopagaki/">歩いてドパガキ<span>歩いた分だけスマホが使えるアプリ制限</span></a>
+    <a href="../mechanic-exam/">整備士3級 合格ドリル<span>三級自動車整備士（総合）の学科対策</span></a>
+    <a href="../ad-alarm/">強制起床 - 広告を見ないと止まらない目覚まし<span>動画を1本見るまで鳴り続ける二度寝防止アラーム</span></a>
+    <a href="../shuchu/">集中。<span>気が散るアプリをブロックして集中</span></a>
+    <a href="../kyotecount/">共テカウント<span>共通テストまでの残り日数と勉強法</span></a>
+    <a href="../medical-wordbook/">医療英単語<span>医療系の英単語を効率よく学ぶ</span></a>
+    <a href="../woradi/">WORaDi<span>単語帳 × AI</span></a>
+    <a href="../offline-eigo/">オフライン英語<span>機内でも使える端末内AIの英会話</span></a>
+    <a href="../silent-camera/">板書ノート<span>授業ごとに自動でノート整理・Face ID保護</span></a>
+    <a href="../interval/">インターバル。<span>筋トレ・HIIT・タバタ用タイマー</span></a>
+    <a href="../nemurimix/">ねむりミックス<span>睡眠音を重ねて、やさしく起きる</span></a>
+    <a href="../menkyoGakka/">普通免許 学科ドリル<span>仮免・本免の学科を○×で対策</span></a>
+    <a href="../kikenbutsuOtsu4/">危険物乙4 合格ドリル<span>乙4の3科目155問を演習・模試</span></a>
+    <a href="../kanjiDrill/">漢字ドリル<span>級別4択で毎日練習できる漢字ドリル</span></a>
+    <a href="../fp3Drill/">FP3級 合格ドリル<span>3級FP学科を一問一答と模試で対策</span></a>
+    <a href="../takkenDrill/">宅建 一問一答ドリル<span>○×で覚える宅建士の試験対策</span></a>
+    <a href="../tourokuHanbaisha/">登録販売者 試験ドリル<span>登録販売者試験の対策・模試・復習</span></a>
+    <a href="../carquiz/">クルマ通検定<span>車好きのための7ジャンル318問クイズ</span></a>
+    <a href="../otoate/">イントロQ<span>出だし数秒で当てる早押し音楽クイズ</span></a>
+    <a href="../study-dopagaki/">勉強してドパガキ<span>勉強するまでSNSも動画も開けない</span></a>
+    <a href="../wait/">待った。<span>衝動買いを冷却期間で防ぐ</span></a>
+    <a href="../urge-surf/">ひと呼吸。<span>衝動を波のようにやり過ごす</span></a>
+    <a href="../platelog/">PlateLog<span>撮るだけでカロリーとPFCを推定</span></a>
+    <a href="../igakuAnki/">医学 暗記ドリル<span>解剖学・生理学の4択一問一答</span></a>
+    <a href="../kangoKokushi/">看護師国試 一問一答ドリル<span>看護師国試を4択の一問一答で</span></a>
+    <a href="../eitangoDrill/">英単語ドリル<span>英単語を4択で覚える。復習つき</span></a>
+    <a href="../rekishiGoro/">歴史の年号 語呂合わせ<span>日本史・世界史の年号を語呂で暗記</span></a>
+    <a href="../kaigoFukushi/">介護福祉士 国試ドリル<span>パート合格対応・5択698問と模試</span></a>
+    <a href="../iryoJimu/">医療事務ドリル<span>レセプト・点数計算の練習問題</span></a>
+    <a href="../itPassport/">ITパスポート ドリル<span>iパス600問・本番形式の模試</span></a>
+    <a href="../hishoKentei/">秘書検定ドリル 2級・3級<span>5択632問と模試・敬語や席次の図つき</span></a>
+    <a href="../nandokuKanji/">難読漢字と四字熟語<span>大人の漢字クイズ・読みと意味</span></a>
+    <a href="../nanikiru/">何切る道場<span>麻雀の何切る問題・牌効率ドリル</span></a>
+    <a href="../kotowazaKids/">ことわざキッズ<span>小学生のことわざ・慣用句クイズ</span></a>
+    <a href="../medInterview/">医学部面接ドリル<span>質問200問と答え方の型で面接練習</span></a>
+    <a href="../kyotsuScore/">共テスコアノート<span>共通テスト模試の点数記録とボーダー比較</span></a>
+    <a href="../shoronbun/">小論文れんしゅう帳<span>お題150・字数カウント・原稿用紙</span></a>
+    <a href="../quitSmoke/">1本まって<span>吸いたい時にひと息・本数を記録</span></a>
+    <a href="../ai-kakeibo/">AI家計簿<span>レシートを撮るだけで家計簿に</span></a>
+    <a href="../gift-draw/">プレゼント交換くじ<span>誰が誰に贈るかをくじで決める</span></a>
+    <a href="../cardList/">カード送り先リスト<span>年賀状・クリスマスカードの送受信を管理</span></a>
+    <a href="../one-line-diary/">つづり<span>1日1行だけ書く日記</span></a>
+    <a href="../yoru-film/">よるフィルム<span>夜に撮って、朝に現像</span></a>
+    <a href="../posture-reminder/">せのび<span>姿勢・ストレッチの休憩通知</span></a>
+    <a href="../pillLog/">のんだ記録<span>薬・サプリの飲み忘れ防止</span></a>
+    <a href="../gomi-no-hi/">きょうあすゴミ<span>今日と明日のゴミが分かる通知</span></a>
+    <a href="../futari-mahjong/">サシ麻雀<span>CPU と 1 対 1 の 2 人麻雀</span></a>
+    <a href="../wobble-tower/">ぐらぐらタワー<span>30 秒でどこまで高く積める？</span></a>
+    <a href="../typing-run/">タイピングラン<span>単語を打って、障害物をこわせ！</span></a>
+    <a href="../idle-lab/">放置ラボ 論文工場<span>研究者を雇って論文を量産しよう</span></a>
+    <a href="../toride/">とりで陣取り<span>6×6 の盤で砦を建てて奪い合う</span></a>
+    <a href="../game-hitofude/">ひと筆パズル<span>全マスを一筆でなぞる脳トレパズル</span></a>
+    <a href="../kanji-fusion/">漢字合体バトル<span>部首カードを合体して漢字で戦う</span></a>
+    <a href="../kuku-keisan/">九九・計算ドリル<span>小学1〜3年の九九・たし算・ひき算</span></a>
+    <a href="../todofukenKokki/">都道府県・国旗クイズ<span>県庁所在地・名産・国旗・首都を4択で</span></a>
+    <a href="../retro-desk/">レトロデスク<span>ドット風ポモドーロで集中、置き時計にも</span></a>
+    <a href="../anniday/">Anniday（アニデイ）<span>記念日を「あと○日」「○日目」で数える</span></a>
+    <a href="../fridgeInventory/">冷蔵庫ノート<span>冷蔵庫の中身と賞味期限がひと目でわかる</span></a>
+    <a href="../anger-log/">6秒まって<span>怒りに気づいてひと息おく・記録</span></a>
+    <a href="../subscription-tracker/">サブスク家計簿<span>サブスクの合計と更新日を管理</span></a>
+  </div>
+  <!-- /関連アプリ -->
   <p>運営: 株式会社St.Arkid</p>
 </main>
 

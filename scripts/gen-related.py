@@ -36,7 +36,7 @@ GROUPS = [
     # みんなで遊ぶ・動画と音楽
     ['ippon-board', 'otoate', 'komemi', 'carquiz', 'gift-draw'],
     # 舞台・仕事の管理
-    ['butaiura', 'daihon', 'temoto-crm'],
+    ['butaiura', 'daihon', 'temoto-crm', 'hareruba'],
 ]
 # 一覧の外にあるページへのリンク（関連するアプリの末尾に足す）
 EXTRA = {a: [('../theater-practice', '舞台稽古', 'ブラウザで相手役のセリフを読み上げる練習ツール')] for a in ('daihon', 'butaiura')}
