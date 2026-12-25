@@ -48,6 +48,13 @@ APPS = {
     'carquiz': ('クルマ通検定', 'メカ・名車など7ジャンル318問のクイズ'),
 }
 
+# 解説記事（scripts/articles/）。gen-articles.py が作る。ここでは一覧と分野ページからのリンクに使う
+_ART = ROOT / 'scripts/articles'
+_META = json.loads((_ART / '_meta.json').read_text())
+ARTICLES = [dict(m, **json.loads((_ART / f'{m["slug"]}.json').read_text())) for m in _META['articles'] if (_ART / f'{m["slug"]}.json').exists()]
+FIELD_GROUPS = {'shikaku': ('qual',), 'eigo': ('lang',), 'iryo-kaigo': ('med',), 'it': (), 'menkyo': ('car',)}
+FIELD_EXTRA = {'it': ('itpass-exam', 'itpass-keisan')}
+
 STUDYING = ('スタディング', '宅建士・FP・ITパスポート・登録販売者・簿記などのオンライン講座。無料で試せる講座がある', 'https://studying.jp/')
 AGAROOT = ('アガルートアカデミー', '宅建・FP などのオンライン講座', 'https://www.agaroot.jp/')
 UCAN = ('ユーキャン', '登録販売者・危険物取扱者・秘書検定・医療事務・介護福祉士などの通信講座', 'https://www.u-can.co.jp/')
@@ -257,6 +264,9 @@ for slug, p in PAGES.items():
     m.append('  <h2>よくある質問</h2>'); m += [f'  <details><summary>{q}</summary><p>{a}</p></details>' for q, a in p['faq']]
     if p.get('src'):
         m.append('  <h2>参考にした公式情報</h2>\n  <ul class="g-src">' + ''.join(f'<li><a href="{u}" rel="noopener" target="_blank">{n}</a></li>' for n, u in p['src']) + '</ul>')
+    arts = [a for a in ARTICLES if a['group'] in FIELD_GROUPS[slug] or a['slug'] in FIELD_EXTRA.get(slug, ())]
+    if arts:
+        m.append('  <h2>くわしい解説記事</h2>\n  <ul>' + ''.join(f'<li><a href="/apps/guide/{a["slug"]}/">{a["title"]}</a></li>' for a in arts) + '</ul>')
     m.append('  <h2>ほかの分野</h2>\n  <ul>' + ''.join(f'<li><a href="/apps/guide/{s}/">{q["title"]}</a></li>' for s, q in PAGES.items() if s != slug) + '</ul>')
     graph = [{'@type': 'Article', 'headline': p['title'], 'description': p['desc'], 'url': url, 'inLanguage': 'ja', 'datePublished': '2026-12-24', 'dateModified': UPDATED,
               'image': 'https://st.arkid.jp/ogp.png', 'author': {'@id': 'https://st.arkid.jp/#organization'},
@@ -265,9 +275,29 @@ for slug, p in PAGES.items():
     d = ROOT / 'apps/guide' / slug; d.mkdir(parents=True, exist_ok=True)
     (d / 'index.html').write_text(shell(url, p['title'], p['desc'], f'<a href="/apps/guide/">学習ガイド</a> › {p["title"]}', '\n'.join(m), graph))
 
-desc = '資格試験、英語、看護・介護・医療事務、IT、運転免許の5分野について、試験の形式、勉強の進め方、講座やサービスの選び方をまとめた学習ガイドです。'
+desc = '資格試験、英語、看護・介護・医療事務、IT、運転免許の5分野について、試験の形式、勉強の進め方、講座やサービスの選び方をまとめた学習ガイドです。試験日程や暗記、集中のコツの解説記事もあります。'
 main = '  <p class="eyebrow">Study Guide</p>\n  <h1>学習ガイド<small>分野別の勉強の進め方とサービスの選び方</small></h1>\n  <p class="lead">学習アプリを作っている St.Arkid が、試験の形式と、講座やサービスを選ぶときの見方を分野ごとにまとめました。</p>\n  <div class="g-cards">' + ''.join(
     f'<a class="g-card" href="/apps/guide/{s}/"><img src="/apps/{p["apps"][0]}/icon.webp" width="56" height="56" alt=""><div><b>{p["title"]}</b><span>{p["sub"]}</span></div></a>' for s, p in PAGES.items()) + '</div>'
+for g, name in _META['groups'].items():
+    arts = [a for a in ARTICLES if a['group'] == g]
+    if arts:
+        main += f'\n  <h2>{name}の解説記事</h2>\n  <div class="g-cards">' + ''.join(
+            f'<a class="g-card" href="/apps/guide/{a["slug"]}/"><div><b>{a["title"]}</b><span>{a["sub"]}</span></div></a>' for a in arts) + '</div>'
 (ROOT / 'apps/guide/index.html').write_text(shell(BASE, '学習ガイド｜分野別の勉強の進め方とサービスの選び方', desc, '学習ガイド', main,
     [{'@type': 'CollectionPage', 'name': '学習ガイド', 'description': desc, 'url': BASE, 'inLanguage': 'ja'}, crumb_ld(TOP)]))
-print(len(PAGES) + 1, 'pages')
+# アプリ一覧（apps/index.html）の学習ガイドの下に、解説記事へのリンクを入れる
+_S, _E = '<!-- 解説記事: scripts/gen-guides.py で生成 -->', '<!-- /解説記事 -->'
+_f = ROOT / 'apps/index.html'
+_h = _f.read_text()
+if ARTICLES:
+    _li = ''.join(f'\n      <details style="border-bottom:1px solid rgba(255,255,255,.12);padding:12px 0"><summary style="cursor:pointer;font-size:15px">{name}の解説記事</summary><ul style="margin:8px 0 0;padding-left:20px;font-size:14px;line-height:2">'
+                  + ''.join(f'<li><a href="guide/{a["slug"]}/" style="color:inherit">{a["title"]}</a></li>' for a in ARTICLES if a['group'] == g) + '</ul></details>'
+                  for g, name in _META['groups'].items() if any(a['group'] == g for a in ARTICLES))
+    _new = f'{_S}\n    <div style="margin-top:24px">{_li}\n    </div>\n    {_E}'
+    if _S in _h:
+        _h = re.sub(re.escape(_S) + '.*?' + re.escape(_E), lambda _: _new, _h, flags=re.S)
+    else:
+        _i = _h.index('</div>', _h.rindex('href="guide/menkyo/"')) + len('</div>')
+        _h = _h[:_i] + '\n    ' + _new + _h[_i:]
+    _f.write_text(_h)
+print(len(PAGES) + 1, 'guide pages')
