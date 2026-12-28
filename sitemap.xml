@@ -367,8 +367,58 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://st.arkid.jp/apps/guide/app-block-iphone/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/bansho-satsuei/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://st.arkid.jp/apps/guide/eigo/</loc>
     <lastmod>2026-12-24</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/eikaiwa-hitori/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/eiken-exam/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/eitango-oboekata/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/fp3-exam/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/fp3-keisan/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/hisho-exam/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/hisho-keigo/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/igakubu-mensetsu/</loc>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -377,8 +427,83 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://st.arkid.jp/apps/guide/iryojimu-exam/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/iryojimu-tensu/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://st.arkid.jp/apps/guide/it/</loc>
     <lastmod>2026-12-24</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/itpass-exam/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/itpass-keisan/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/kaigo-exam/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/kaigo-part/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/kango-exam/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/kango-hisshu/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/kankaku-hanpuku/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/kanken-exam/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/kanken-yojijukugo/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/kintore-kyukei/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/kyotsu-chokuzen/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/kyotsu-exam/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/kyotsu-jikosaiten/</loc>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -387,8 +512,88 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://st.arkid.jp/apps/guide/menkyo-gakka/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/menkyo-hikkake/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/nidone-boushi/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/otsu4-anki/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/otsu4-exam/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/rekishi-nengo/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/seibishi3-exam/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://st.arkid.jp/apps/guide/shikaku/</loc>
     <lastmod>2026-12-24</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/shoronbun-kakikata/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/smartphone-shuchu/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/tabata-timer/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/takken-exam/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/takken-schedule/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/tangocho-app/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/touroku-dai3sho/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/touroku-exam/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://st.arkid.jp/apps/guide/voice-lifelog/</loc>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.6</priority>
   </url>
   <url>

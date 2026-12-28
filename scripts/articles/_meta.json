@@ -1,0 +1,355 @@
+{
+ "groups": {
+  "qual": "資格試験",
+  "med": "医療・介護の試験",
+  "car": "免許・整備士",
+  "lang": "漢字・英語",
+  "juken": "大学受験",
+  "tool": "集中・記録・習慣"
+ },
+ "articles": [
+  {
+   "slug": "otsu4-exam",
+   "group": "qual",
+   "apps": [
+    "kikenbutsuOtsu4"
+   ],
+   "topic": "乙4の試験日程（2026年度後半〜2027年度の調べ方）・合格ライン・勉強法・アプリ比較"
+  },
+  {
+   "slug": "otsu4-anki",
+   "group": "qual",
+   "apps": [
+    "kikenbutsuOtsu4"
+   ],
+   "topic": "乙4の性質・消火と法令の覚え方（第1〜第4石油類、指定数量、引火点、倍数計算の例題）"
+  },
+  {
+   "slug": "itpass-exam",
+   "group": "qual",
+   "apps": [
+    "itPassport"
+   ],
+   "topic": "ITパスポートの2027年日程（年末年始の休止・再開・4月以降の制度変更）・合格ライン・勉強法・アプリ比較"
+  },
+  {
+   "slug": "itpass-keisan",
+   "group": "qual",
+   "apps": [
+    "itPassport"
+   ],
+   "topic": "ITパスポートの計算問題の解き方（損益分岐点・稼働率・2進数・アローダイアグラムを例題で）"
+  },
+  {
+   "slug": "touroku-exam",
+   "group": "qual",
+   "apps": [
+    "tourokuHanbaisha"
+   ],
+   "topic": "登録販売者の2026年度実績と2027年度日程の調べ方・合格基準・勉強法・アプリ比較"
+  },
+  {
+   "slug": "touroku-dai3sho",
+   "group": "qual",
+   "apps": [
+    "tourokuHanbaisha"
+   ],
+   "topic": "登録販売者 第3章「主な医薬品とその作用」の覚え方"
+  },
+  {
+   "slug": "hisho-exam",
+   "group": "qual",
+   "apps": [
+    "hishoKentei"
+   ],
+   "topic": "秘書検定2級・3級の2027年日程・合格基準・勉強法・アプリ比較"
+  },
+  {
+   "slug": "hisho-keigo",
+   "group": "qual",
+   "apps": [
+    "hishoKentei",
+    "temoto-crm"
+   ],
+   "topic": "秘書検定の敬語・席次・慶弔の覚え方"
+  },
+  {
+   "slug": "fp3-exam",
+   "group": "qual",
+   "apps": [
+    "fp3Drill"
+   ],
+   "topic": "FP3級の2026-2027年日程（CBTと休止期間）・合格ライン・勉強法・アプリ比較"
+  },
+  {
+   "slug": "fp3-keisan",
+   "group": "qual",
+   "apps": [
+    "fp3Drill"
+   ],
+   "topic": "FP3級の計算問題（6つの係数・建蔽率と容積率・退職所得控除を例題で）"
+  },
+  {
+   "slug": "takken-exam",
+   "group": "qual",
+   "apps": [
+    "takkenDrill"
+   ],
+   "topic": "宅建の2027年度試験の日程見込み・合格点の推移・勉強法・アプリ比較"
+  },
+  {
+   "slug": "takken-schedule",
+   "group": "qual",
+   "apps": [
+    "takkenDrill",
+    "shuchu"
+   ],
+   "topic": "宅建の独学スケジュール（4分野の配点と、1月・4月・7月から始める場合の計画）"
+  },
+  {
+   "slug": "kango-exam",
+   "group": "med",
+   "apps": [
+    "kangoKokushi"
+   ],
+   "topic": "第116回看護師国試（2027年2月）の日程・合格基準・勉強法・アプリ比較"
+  },
+  {
+   "slug": "kango-hisshu",
+   "group": "med",
+   "apps": [
+    "kangoKokushi",
+    "igakuAnki"
+   ],
+   "topic": "看護師国試の必修問題で8割を取る対策と直前1か月の計画"
+  },
+  {
+   "slug": "kaigo-exam",
+   "group": "med",
+   "apps": [
+    "kaigoFukushi"
+   ],
+   "topic": "第39回介護福祉士国試（2027年1月）の日程・合格基準・勉強法・アプリ比較"
+  },
+  {
+   "slug": "kaigo-part",
+   "group": "med",
+   "apps": [
+    "kaigoFukushi"
+   ],
+   "topic": "介護福祉士のパート合格の仕組みと受け方の選び方"
+  },
+  {
+   "slug": "iryojimu-exam",
+   "group": "med",
+   "apps": [
+    "iryoJimu"
+   ],
+   "topic": "医療事務の主な資格の違いと2026-2027年日程・合格ライン・勉強法・アプリ比較"
+  },
+  {
+   "slug": "iryojimu-tensu",
+   "group": "med",
+   "apps": [
+    "iryoJimu"
+   ],
+   "topic": "診療報酬の点数計算とレセプトの基本（令和8年度改定に注意、例題は点数を仮の値と明記）"
+  },
+  {
+   "slug": "igakubu-mensetsu",
+   "group": "med",
+   "apps": [
+    "medInterview",
+    "shoronbun"
+   ],
+   "topic": "医学部面接の質問例と答え方の型・MMI・準備の進め方"
+  },
+  {
+   "slug": "menkyo-gakka",
+   "group": "car",
+   "apps": [
+    "menkyoGakka"
+   ],
+   "topic": "普通免許の学科試験（仮免・本免）の合格ライン・受け方・勉強法・アプリ比較"
+  },
+  {
+   "slug": "menkyo-hikkake",
+   "group": "car",
+   "apps": [
+    "menkyoGakka",
+    "carquiz"
+   ],
+   "topic": "学科試験のひっかけ問題の見抜き方と、間違えやすい標識・数字"
+  },
+  {
+   "slug": "seibishi3-exam",
+   "group": "car",
+   "apps": [
+    "mechanic-exam"
+   ],
+   "topic": "自動車整備士3級（総合）の2026-2027年日程・合格基準・受験資格・勉強法・アプリ比較"
+  },
+  {
+   "slug": "kanken-exam",
+   "group": "lang",
+   "apps": [
+    "kanjiDrill",
+    "nandokuKanji"
+   ],
+   "topic": "漢検の2026-2027年日程・級別の合格ライン・勉強法・アプリ比較"
+  },
+  {
+   "slug": "kanken-yojijukugo",
+   "group": "lang",
+   "apps": [
+    "nandokuKanji",
+    "kanjiDrill"
+   ],
+   "topic": "四字熟語と難読漢字の覚え方（由来・分類・例文で覚える）"
+  },
+  {
+   "slug": "eiken-exam",
+   "group": "lang",
+   "apps": [
+    "eitangoDrill",
+    "offline-eigo"
+   ],
+   "topic": "英検の2026-2027年日程・合格の目安（CSEスコア）・勉強法・アプリ比較"
+  },
+  {
+   "slug": "eitango-oboekata",
+   "group": "lang",
+   "apps": [
+    "eitangoDrill",
+    "typing-run",
+    "woradi"
+   ],
+   "topic": "英単語の覚え方（例文・音・間隔反復の使い分け）"
+  },
+  {
+   "slug": "eikaiwa-hitori",
+   "group": "lang",
+   "apps": [
+    "offline-eigo"
+   ],
+   "topic": "英会話をひとりで練習する方法（AI相手の話し方、圏外での使い方）"
+  },
+  {
+   "slug": "kyotsu-exam",
+   "group": "juken",
+   "apps": [
+    "kyotsuScore",
+    "kyotecount"
+   ],
+   "topic": "共通テスト2027（令和9年度）の日程・科目と配点・勉強法・アプリ比較"
+  },
+  {
+   "slug": "kyotsu-jikosaiten",
+   "group": "juken",
+   "apps": [
+    "kyotsuScore"
+   ],
+   "topic": "共通テストの自己採点からボーダー比較・出願先を決めるまで（傾斜配点の計算例）"
+  },
+  {
+   "slug": "kyotsu-chokuzen",
+   "group": "juken",
+   "apps": [
+    "kyotecount",
+    "kyotsuScore"
+   ],
+   "topic": "共通テスト直前1か月〜前日・当日の過ごし方と持ち物"
+  },
+  {
+   "slug": "rekishi-nengo",
+   "group": "juken",
+   "apps": [
+    "rekishiGoro"
+   ],
+   "topic": "日本史・世界史の年号の覚え方（語呂合わせと流れの組み合わせ方）"
+  },
+  {
+   "slug": "shoronbun-kakikata",
+   "group": "juken",
+   "apps": [
+    "shoronbun"
+   ],
+   "topic": "小論文の書き方（型・字数配分・原稿用紙の使い方・練習手順）"
+  },
+  {
+   "slug": "smartphone-shuchu",
+   "group": "tool",
+   "apps": [
+    "shuchu",
+    "study-dopagaki"
+   ],
+   "topic": "勉強中にスマホを触ってしまうときの対策"
+  },
+  {
+   "slug": "app-block-iphone",
+   "group": "tool",
+   "apps": [
+    "shuchu"
+   ],
+   "topic": "iPhoneでアプリを制限する方法（標準のスクリーンタイムとブロックアプリの違い）"
+  },
+  {
+   "slug": "tabata-timer",
+   "group": "tool",
+   "apps": [
+    "interval"
+   ],
+   "topic": "タバタ式・HIITのやり方とタイマーの設定例"
+  },
+  {
+   "slug": "kintore-kyukei",
+   "group": "tool",
+   "apps": [
+    "interval"
+   ],
+   "topic": "筋トレのセット間の休憩時間の決め方と計り方"
+  },
+  {
+   "slug": "tangocho-app",
+   "group": "tool",
+   "apps": [
+    "woradi"
+   ],
+   "topic": "自分専用の単語帳をアプリで作る方法（カードの作り方・AI下書きの確認）"
+  },
+  {
+   "slug": "kankaku-hanpuku",
+   "group": "tool",
+   "apps": [
+    "woradi",
+    "igakuAnki"
+   ],
+   "topic": "間隔反復と思い出す練習で覚える暗記の計画"
+  },
+  {
+   "slug": "voice-lifelog",
+   "group": "tool",
+   "apps": [
+    "dayvoice"
+   ],
+   "topic": "一日の音声を記録して振り返る方法と録音のマナー（DayVoice）"
+  },
+  {
+   "slug": "bansho-satsuei",
+   "group": "tool",
+   "apps": [
+    "silent-camera"
+   ],
+   "topic": "板書・スライドをきれいに撮って授業ごとに整理する方法（撮影許可のマナー含む）"
+  },
+  {
+   "slug": "nidone-boushi",
+   "group": "tool",
+   "apps": [
+    "ad-alarm",
+    "nemurimix"
+   ],
+   "topic": "二度寝を防ぐ起き方と目覚ましアプリの選び方"
+  }
+ ]
+}
