@@ -102,6 +102,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://st.arkid.jp/apps/game-kadomaru/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://st.arkid.jp/apps/gift-draw/</loc>
     <lastmod>2026-12-25</lastmod>
     <priority>0.6</priority>
